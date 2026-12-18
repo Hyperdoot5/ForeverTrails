@@ -19,7 +19,7 @@ faction Horde
 race Tauren
 levels 1-11
 zone Mulgore
-next forever-trails/barrens
+next forever-trails/horde
 
 # ---------------------------------------------------------------------------
 # Camp Narache

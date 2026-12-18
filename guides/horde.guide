@@ -1,0 +1,826 @@
+# Forever Trails: the shared Horde route, levels 11 to 37.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# Every race's starting guide leads here: Orc and Troll from Durotar, Tauren
+# from Mulgore, Undead by the zeppelin from Tirisfal. One guide, in parts:
+#   1. The Barrens (11-20): Crossroads loops, Ratchet, the Sludge Fen.
+#   2. The southern Barrens (20-24): Camp Taurajo and Bael Modan.
+#   3. Stonetalon Mountains (22-26): Windshear Crag and Sun Rock Retreat.
+#   4. Ashenvale (25-28): Splintertree Post.
+#   5. Thousand Needles (28-32): Freewind Post and the Shimmering Flats.
+#   6. Desolace (31-37): the caravans, the centaurs and Shadowprey.
+# A character that opens this guide already past level 20 starts at the part
+# for its level (the jumps in the first step).
+
+guide forever-trails/horde
+title Forever Trails: Horde 11-37
+faction Horde
+race Orc, Troll, Tauren, Undead
+levels 11-37
+zone The Barrens
+
+step Where to start
+  tip Characters new to the Barrens start here. Characters already past level 20 are sent ahead to the part of the route for their level.
+  skipto desolace when level>=31
+  skipto needles when level>=28
+  skipto ashenvale when level>=25
+  skipto stonetalon when level>=22
+  skipto southbarrens when level>=20
+  level 11
+
+# ===========================================================================
+# The Barrens, levels 11-20
+# ===========================================================================
+
+step Far Watch Post
+  only Orc,Troll
+  tip The outpost stands on the hill just past the bridge.
+  turnin 840
+  accept 842
+  turnin 809
+
+step North from Camp Taurajo
+  only Tauren
+  tip Follow the road north out of Camp Taurajo to the Crossroads.
+  goto 52.0,31.0 "The Crossroads" r 30
+
+step East to the Crossroads
+  only Undead
+  tip Follow the road from the river west to the Crossroads.
+  goto 52.0,31.0 "The Crossroads" r 30
+
+step The Crossroads
+  turnin 842 only Orc,Troll
+  turnin 886 only Tauren
+  accept 844
+  accept 869
+  accept 871
+  accept 5041
+  accept 848
+  accept 1492
+  accept 870
+  accept 867
+  sethome "The Crossroads"
+  getfp "Crossroads"
+
+# ---------------------------------------------------------------------------
+# Loop 1: north-east of the Crossroads
+# ---------------------------------------------------------------------------
+
+step Razormane and the supply crates
+  tip The quilboar camps line the road north-east of town; the crates sit in the camp by the road fork.
+  kill 3267 x8 quest 871.1
+  kill 3268 x8 quest 871.2
+  kill 3265 x3 quest 871.3
+  collect 12708 quest 5041.1
+  collect 5087 x7 quest 844.1
+
+step The Crossroads
+  turnin 871
+  turnin 5041
+  turnin 844
+  accept 872
+  accept 845
+
+step Kreenig and his guards
+  tip Kreenig Snarlsnout holds the same camp as the crates, now with tougher guards.
+  kill 3269 x8 quest 872.1
+  kill 3266 x8 quest 872.2
+  collect 5063 quest 872.3
+
+# ---------------------------------------------------------------------------
+# Loop 2: the north-west
+# ---------------------------------------------------------------------------
+
+step Regthar Deathgate
+  tip His tower is west of the Crossroads, on the way out to the Kolkar.
+  accept 855
+  accept 850
+
+step Kolkar camp and the Forgotten Pools
+  tip The centaur camp and the pools are next to each other; the mushrooms grow at the water's edge.
+  collect 5030 x15 quest 855.1
+  collect 5022 quest 850.1
+  complete 870
+  collect 5012 x4 quest 848.1
+
+step Vrang Wildgore
+  accept 95494
+  accept 95507
+
+step Lions, traps, raptors and harpies
+  tip The lions and traps are around Vrang's camp; Sunscale raptors and zhevra roam the grass between there and the Witchwing harpies to the west.
+  collect 269715 x6 quest 95494.1
+  collect 269719 x8 quest 95507.1
+  collect 5062 x12 quest 869.1
+  collect 5086 x4 quest 845.1
+  collect 5064 x8 quest 867.1
+  collect 4926
+  accept 819
+
+step Vrang and Walton
+  turnin 95494
+  turnin 95507
+  accept 95495
+  turnin 95495
+  accept 95621
+
+step Corporal Adamore
+  tip Adamore and his patrol camp just south of Walton.
+  collect 270151 quest 95621.1
+
+step Walton
+  turnin 95621
+
+step Makaba Flathoof
+  tip Her camp is on the far west edge of the plain, past the Kolkar; the Grimtotem raiders are just north of it.
+  accept 6548
+
+step Grimtotem raiders
+  kill 11910 x8 quest 6548.1
+  kill 11911 x6 quest 6548.2
+
+step Makaba Flathoof
+  turnin 6548
+
+step Regthar Deathgate
+  turnin 855
+  turnin 850
+  accept 851
+
+step The Crossroads
+  turnin 869
+  turnin 870
+  turnin 848
+  turnin 867
+  turnin 845
+  turnin 872
+  accept 877
+  accept 875
+  accept 903
+
+# ---------------------------------------------------------------------------
+# Loop 3: the Stagnant Oasis, Ratchet and the coast
+# ---------------------------------------------------------------------------
+
+step Stagnant Oasis
+  tip The fissure bubbles at the north side of the oasis, south-east of the Crossroads.
+  interact 3737 quest 877.1
+  collect 5096 x7 quest 903.1
+  collect 5023 quest 851.1 -- Verog walks the Kolkar camp on the oasis' west shore
+
+step Ratchet
+  getfp "Ratchet"
+  turnin 1492
+  turnin 819
+  accept 887
+  accept 895
+  accept 97253
+  accept 894
+
+step The pirate shore
+  tip The Southsea camps run south along the coast from Ratchet. Longshore is in the last camp.
+  kill 3381 x12 quest 887.1
+  kill 3382 x6 quest 887.2
+  collect 5084 quest 895.1
+  collect 277331 x5 quest 97253.1
+
+step Ratchet
+  turnin 887
+  accept 890
+  turnin 890
+  accept 892
+  turnin 892
+  turnin 895
+  turnin 97253
+
+# ---------------------------------------------------------------------------
+# Loop 4: the Sludge Fen and back to the Crossroads
+# ---------------------------------------------------------------------------
+
+step The Crossroads
+  turnin 877
+  turnin 903
+  accept 880
+  accept 881
+
+step Echeyakee
+  tip Echeyakee prowls the grass north-east of the Crossroads, near the Sludge Fen road.
+  collect 5100 quest 881.1
+
+step The Sludge Fen console
+  tip The control console is on the platform in the middle of the fen.
+  turnin 894
+  accept 900
+  interact 4072 quest 900.1
+  interact 61936 quest 900.2
+  interact 61935 quest 900.3
+  turnin 900
+  accept 901
+  collect 5089 quest 901.1
+  turnin 901
+
+step Witchwing lieutenants
+  tip The lieutenants are the Witchwing Slayers on the hill tops west of Vrang's camp.
+  collect 5065 x6 quest 875.1
+
+step Regthar Deathgate
+  turnin 851
+  accept 852
+
+step Lushwater Oasis
+  tip The altered snapjaws live in the oasis south-west of the Crossroads; Hezrul holds the Kolkar camp on its east bank.
+  collect 5098 x8 quest 880.1
+  collect 5025 quest 852.1
+
+step Regthar Deathgate
+  turnin 852
+
+step The Crossroads
+  turnin 875
+  turnin 880
+  turnin 881
+  accept 905
+  accept 4921
+
+# ---------------------------------------------------------------------------
+# Loop 5: south to Camp Taurajo
+# ---------------------------------------------------------------------------
+
+step Raptor nests and a fallen orc
+  tip The three nests are close together south of the Crossroads; the beaten corpse lies further south by the road.
+  interact 6907 quest 905.1
+  interact 6908 quest 905.2
+  interact 6906 quest 905.3
+  talk 10668 quest 4921.1
+
+step The Crossroads
+  turnin 905
+  accept 3261
+  turnin 4921
+  accept 95774
+
+step Razormane raiders
+  tip The raiders camp along the road between the corpse and Camp Taurajo.
+  collect 277277 x4 quest 95774.1
+
+step Camp Taurajo
+  turnin 3261
+  accept 882
+  getfp "Camp Taurajo"
+  sethome "Camp Taurajo"
+
+step Fly to the Crossroads
+  fly "Crossroads"
+
+step The Crossroads
+  turnin 95774
+
+step Ishamuhale
+  tip The great raptor hunts north-east of the Crossroads, near the road to Ratchet.
+  collect 5101 quest 882.1
+
+step Hearth to Camp Taurajo
+  hearth "Camp Taurajo"
+
+step Camp Taurajo, finish
+  turnin 882
+  level 20
+  train class
+
+# ===========================================================================
+# The southern Barrens, levels 20-24
+# ===========================================================================
+
+step Camp Taurajo
+  label southbarrens
+  tip Mangletooth is the caged quilboar in the middle of camp; Tatternack is at the forge.
+  getfp "Camp Taurajo"
+  sethome "Camp Taurajo"
+  accept 878
+  accept 893
+  accept 6382
+
+step Bristleback camps
+  tip The quilboar camps sit on the plain west of the road between Taurajo and Lushwater Oasis. The water seekers stay near the pools, the geomancers further north.
+  kill 3260 x6 quest 878.1
+  kill 3261 x12 quest 878.2
+  kill 3263 x12 quest 878.3
+
+step Mangletooth
+  turnin 878
+  accept 5052
+
+step A blood shard
+  tip Back to the nearest Bristleback camp: the geomancers and thornweavers carry the shards.
+  collect 5075 quest 5052.1
+
+step Mangletooth
+  turnin 5052
+  accept 879
+
+# ---------------------------------------------------------------------------
+# South of Taurajo
+# ---------------------------------------------------------------------------
+
+step Sulhasa and Gann
+  tip Both camp beside the road south of Taurajo.
+  accept 98093
+  accept 843
+
+step Hecklefangs and stormhides
+  tip The hyenas and thunder lizards roam the grass west of the road.
+  kill 4128 x7 quest 98093.1
+  kill 3238 x7 quest 98093.2
+
+step Razormane camps
+  tip The Razormane hold the hills south-west of the road. Kuz, Nak and Lok each lead one camp.
+  collect 5093 quest 893.1
+  collect 5092 quest 893.2
+  collect 5094 quest 893.3
+  collect 5074 quest 879.1
+  collect 5073 quest 879.2
+  collect 5072 quest 879.3
+
+step Bael Modan
+  tip The excavators work the pit; Khazgorm walks among them. The general's strongbox is in the fort on the east side of the dig.
+  kill 3374 x15 quest 843.1
+  kill 3375 x5 quest 843.2
+  collect 5006 quest 843.3
+
+step Gann Stonespire
+  turnin 98093
+  turnin 843
+  accept 846
+
+step Bael'dun soldiers
+  tip The soldiers and riflemen guard the fort. Each one can carry any of the three parts. Stay until you reach level 22. The general's strongbox is inside.
+  collect 5017 x6 quest 846.1
+  collect 5018 x6 quest 846.2
+  collect 5019 x6 quest 846.3
+  level 22
+
+step The Tear of the Moons
+  tip Feegly, an exiled gnome, hides at the edge of Bael Modan. The general's strongbox is inside the fort.
+  accept 857
+  collect 5038 quest 857.1
+  turnin 857
+
+step Gann Stonespire
+  turnin 846
+  accept 849
+
+step The flying machine
+  tip The machine sits in the middle of the dig.
+  interact 3644 quest 849.1
+
+step Gann Stonespire
+  turnin 849
+
+# ---------------------------------------------------------------------------
+# Back to Taurajo
+# ---------------------------------------------------------------------------
+
+step Camp Taurajo
+  turnin 893
+  turnin 879
+  accept 906
+  train class
+
+# ===========================================================================
+# Stonetalon Mountains, levels 22-26
+# ===========================================================================
+
+step Ready for Stonetalon
+  tip Stonetalon expects level 22. If you are not there yet, hunt whatever is nearby until you are.
+  level 22
+
+step Fly to the Crossroads
+  label stonetalon
+  zone The Barrens
+  fly "Crossroads"
+
+step Thork
+  when onquest 906
+  zone The Barrens
+  turnin 906
+
+step West out of the Barrens
+  zone The Barrens
+  tip Take the road west from the Crossroads into the hills.
+  goto 34.0,27.5 "The road west into Stonetalon" r 30
+
+step Malaka'jin
+  zone Stonetalon Mountains
+  goto 71.0,92.0 "Malaka'jin" r 30
+
+# ---------------------------------------------------------------------------
+# Windshear Crag
+# ---------------------------------------------------------------------------
+
+step Piznik
+  tip The goblin miner works the mine on the crag north of Malaka'jin. Keep him alive while he mines.
+  accept 1090
+  complete 1090 @71.87,60.0
+  turnin 1090
+  accept 1092
+
+step Ziz Fizziks
+  tip His hut is west along the crag.
+  turnin 1092
+
+# ---------------------------------------------------------------------------
+# Sun Rock Retreat
+# ---------------------------------------------------------------------------
+
+step Sun Rock Retreat
+  getfp "Sun Rock Retreat"
+  sethome "Sun Rock Retreat"
+  accept 6282
+  accept 86576
+  accept 6393
+  accept 6301
+  accept 1087
+  train class
+
+step Gaea seeds
+  tip The seeds lie under the trees in the valley north of Sun Rock.
+  collect 16205 x10 quest 6301.1
+
+step The Talon Den
+  tip The druids and their followers hold the grove at the far north end of the mountains.
+  kill 4057 x4 quest 1087.1
+  kill 4053 x4 quest 1087.2
+  kill 4051 x4 quest 1087.3
+
+step Sun Rock Retreat
+  turnin 6301
+  accept 6381
+  turnin 1087
+
+step Bloodfury harpies and the Charred Vale
+  tip The harpies nest on the ridges west of Sun Rock, above the burned vale. The flame spirits roam the vale itself, and the dirt mounds are scattered across it.
+  kill 4022 x7 quest 6282.1
+  kill 4025 x7 quest 6282.2
+  kill 4024 x7 quest 6282.3
+  kill 4023 x7 quest 6282.4
+  collect 277936 x15 quest 86576.1
+  collect 16312 x10 quest 6393.1
+  interact 177929 quest 6381.1
+
+step Sun Rock Retreat
+  turnin 6282
+  turnin 6393
+  turnin 6381
+  turnin 86576
+  train class
+
+# ---------------------------------------------------------------------------
+# On to Ashenvale
+# ---------------------------------------------------------------------------
+
+step The Talondeep Path
+  tip The tunnel starts in the north-east of the mountains.
+  goto 78.5,42.5 "The Talondeep Path" r 20
+
+step Out of the tunnel
+  zone Ashenvale
+  goto 42.0,71.0 "Out of the Talondeep Path" r 25
+
+# ===========================================================================
+# Ashenvale, levels 25-28
+# ===========================================================================
+
+step Ready for Ashenvale
+  tip Ashenvale expects level 25. If you are not there yet, hunt whatever is nearby until you are.
+  level 25
+
+step Va'xug Firefure
+  label ashenvale
+  tip The warlock camps in the woods north of the tunnel.
+  accept 98251
+
+step Stags and bears
+  tip The stags and bears roam the forest all around his camp.
+  kill 3817 x6 quest 98251.1
+  kill 3809 x6 quest 98251.2
+
+step Va'xug Firefure
+  turnin 98251
+  accept 98252
+  complete 98252
+
+step The Eye of Kilrogg
+  turnin 98252
+
+# ---------------------------------------------------------------------------
+# Splintertree Post
+# ---------------------------------------------------------------------------
+
+step Splintertree Post
+  tip Follow the road east. The post is on the hill in the east of the forest.
+  getfp "Splintertree Post"
+  sethome "Splintertree Post"
+  accept 6441
+  accept 25
+  accept 6503
+  train class
+
+step Senani Thunderheart
+  when onquest 6382
+  tip She is in Splintertree Post.
+  turnin 6382
+
+step Torek
+  tip He waits with his raiders south of the post.
+  accept 6544
+
+step The outrunners and Silverwing Outpost
+  tip The outrunners patrol the woods south of Splintertree. Torek's raiders storm the outpost beyond them: stay with them until it falls.
+  kill 12856 x9 quest 6503.1
+  complete 6544
+
+step Splintertree Post
+  turnin 6503
+  turnin 6544
+
+step The Xavian satyrs
+  tip The satyrs camp in the hills north-east of Splintertree.
+  collect 5481 x16 quest 6441.1
+
+step Splintertree Post
+  turnin 6441
+  train class
+
+# ---------------------------------------------------------------------------
+# The west
+# ---------------------------------------------------------------------------
+
+step Mystral Lake
+  tip The befouled elementals rise from the lake back towards the tunnel. The gazebo stands on its shore, looking over the Alliance outpost.
+  kill 3917 x12 quest 25.1
+  complete 25 @48.9,69.6
+
+step Ruul Snowhoof
+  tip Ruul is caged in the Thistlefur camp in the north. Free him and walk with him out of the furbolg camps.
+  accept 6482
+  complete 6482
+
+step Splintertree Post
+  turnin 25
+  turnin 6482
+  train class
+
+step Fly to Camp Taurajo
+  fly "Camp Taurajo"
+
+# ===========================================================================
+# Thousand Needles, levels 28-32
+# ===========================================================================
+
+step Ready for Thousand Needles
+  tip Thousand Needles expects level 28. If you are not there yet, hunt whatever is nearby until you are.
+  level 28
+
+step South to the Great Lift
+  label needles
+  zone The Barrens
+  tip Follow the road south from Camp Taurajo to the edge of the Barrens.
+  goto 44.3,91.5 "The Great Lift" r 30
+
+step Brave Moonhorn
+  zone The Barrens
+  tip He guards the top of the Great Lift.
+  accept 4542
+
+step Down the Great Lift
+  zone Thousand Needles
+  goto 32.2,22.6 "The foot of the Great Lift" r 25
+
+step Lakota Windsong
+  tip She is held on the rise east of the lift. Walk her out to safety.
+  accept 4904
+  complete 4904
+
+# ---------------------------------------------------------------------------
+# Freewind Post
+# ---------------------------------------------------------------------------
+
+step Freewind Post
+  tip Freewind Post sits on the mesas in the middle of the canyon; the lift up is on the north side.
+  getfp "Freewind Post"
+  sethome "Freewind Post"
+  turnin 4904
+  turnin 4542
+  accept 4841
+  accept 5147
+  accept 4821
+  accept 4767
+  accept 98069
+  accept 98070
+  train class
+
+step Galak centaurs and Arnak
+  tip The centaurs camp along the canyon north of Freewind. Arnak Grimtotem waits on the rise past their camp, near where you found Lakota.
+  kill 4094 x12 quest 4841.1
+  kill 4093 x10 quest 4841.2
+  kill 4096 x6 quest 4841.3
+  collect 12884 quest 5147.1
+
+step Freewind Post
+  turnin 4841
+  turnin 5147
+  train class
+
+# ---------------------------------------------------------------------------
+# The western loop
+# ---------------------------------------------------------------------------
+
+step The Alien Egg
+  tip The egg lies in a nest on the canyon floor west of Freewind.
+  collect 12467 quest 4821.1
+
+step Darkcloud Pinnacle
+  tip The harpies nest on the mesa to the west; their stolen crates lie among the nests.
+  kill 4100 x5 quest 98070.1
+  kill 4101 x5 quest 98070.2
+  kill 4104 x5 quest 98070.3
+  collect 279383 x8 quest 98069.1
+
+step Highperch
+  tip The wyvern eggs sit in the nests across the high ground in the far west. Pao'ka is caught among them: lead him back to Camp E'thok.
+  collect 12356 x10 quest 4767.1
+  accept 4770
+  complete 4770
+
+step Camp E'thok
+  tip Motega Firemane camps in the north-west.
+  turnin 4770
+
+step Freewind Post
+  turnin 4821
+  turnin 4767
+  turnin 98069
+  turnin 98070
+  train class
+
+# ---------------------------------------------------------------------------
+# The Shimmering Flats
+# ---------------------------------------------------------------------------
+
+step The Mirage Raceway
+  tip The goblin and gnome racing teams share the camp in the middle of the flats.
+  accept 1104
+  accept 1105
+  accept 1110
+  accept 1175
+
+step The salt flats
+  tip Everything you need roams the flats around the raceway; the rocket car wreckage is scattered along the track.
+  collect 5794 x6 quest 1104.1
+  collect 5795 x9 quest 1105.1
+  collect 5798 x30 quest 1110.1
+  kill 4147 x10 quest 1175.1
+  kill 4151 x10 quest 1175.2
+  kill 4150 x6 quest 1175.3
+
+step The Mirage Raceway
+  turnin 1104
+  turnin 1105
+  turnin 1110
+  turnin 1175
+
+step Back to Freewind Post
+  hearth "Freewind Post"
+
+# ===========================================================================
+# Desolace, levels 31-37
+# ===========================================================================
+
+step Ready for Desolace
+  tip Desolace expects level 31. If you are not there yet, hunt whatever is nearby until you are.
+  level 31
+
+step Fly to the Crossroads
+  label desolace
+  zone The Barrens
+  fly "Crossroads"
+
+step West out of the Barrens
+  zone The Barrens
+  tip From the Crossroads take the road west into the hills.
+  goto 34.0,27.5 "The road west into Stonetalon" r 30
+
+step Malaka'jin
+  zone Stonetalon Mountains
+  goto 71.0,92.0 "Malaka'jin" r 30
+
+step The Webwinder Path
+  zone Stonetalon Mountains
+  tip Follow the canyon road west along the south of the mountains.
+  goto 33.0,80.5 "The Webwinder Path to Desolace" r 30
+
+step Into Desolace
+  zone Desolace
+  goto 55.0,7.0 "Into Desolace" r 30
+
+# ---------------------------------------------------------------------------
+# The north
+# ---------------------------------------------------------------------------
+
+step Azore Aldamort
+  tip His tower, Ethel Rethor, stands on the cliffs west of the road.
+  accept 5741
+
+step Thunder Axe Fortress
+  tip The Burning Blade hold the fortress by the road south. The seer keeps to the inner courtyard.
+  collect 15750 quest 5741.1
+
+step Azore Aldamort
+  turnin 5741
+  accept 6027
+
+# ---------------------------------------------------------------------------
+# The east
+# ---------------------------------------------------------------------------
+
+step Cork Gizelton
+  tip The caravan waits on the road north of the Kolkar village. Walk with it south past the centaurs.
+  accept 5821
+  complete 5821
+
+step Smeed Scrabblescrew
+  tip The caravan stops at Smeed's camp, east of Ghost Walker Post.
+  turnin 5821
+
+step Ghost Walker Post
+  accept 1367
+  accept 93225
+
+step Kolkar Village
+  tip The centaurs fill the village east of the road.
+  collect 254432 x5 quest 93225.1
+
+step Ghost Walker Post
+  turnin 93225
+
+step Warug
+  tip The Magram village is in the south-east; Warug waits at its edge.
+  turnin 1367
+  accept 1369
+
+step The Valley of Spears
+  tip The Tears of Theradras glitter in the far south-west, near the Gelkis.
+  collect 6083 x3 quest 1369.1
+
+# ---------------------------------------------------------------------------
+# Shadowprey Village and the coast
+# ---------------------------------------------------------------------------
+
+step Shadowprey Village
+  tip The village is on the west coast.
+  getfp "Shadowprey Village"
+  sethome "Shadowprey Village"
+  accept 6142
+
+
+step Drysnap crawlers
+  tip The crabs crawl along the shore south of the village. Hunt them until you reach level 32.
+  level 32
+
+step Drulzegar Skraghook
+  tip He stands by the huts in Shadowprey Village.
+  accept 6143
+
+step The northern coast
+  tip The reef crawlers and clams line the shore; the naga hold the coast further north. Lord Kragaru is at the far north end of their camps.
+  collect 15924 x10 quest 6142.1
+  kill 4714 x7 quest 6143.1
+  kill 4711 x7 quest 6143.2
+  kill 4712 x5 quest 6143.3
+  collect 15803 quest 6027.1
+
+step Azore Aldamort
+  turnin 6027
+
+step Shadowprey Village
+  turnin 6142
+  turnin 6143
+  train class
+
+# ---------------------------------------------------------------------------
+# Back east
+# ---------------------------------------------------------------------------
+
+step Rigger Gizelton
+  tip The second caravan waits on the road south of the Kodo Graveyard. Walk it past the Mannoroc Coven.
+  accept 5943
+  complete 5943
+
+step Smeed Scrabblescrew
+  turnin 5943
+
+step Warug
+  turnin 1369

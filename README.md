@@ -16,24 +16,33 @@ guides; it is not made by Polestar.
 ## What's in it
 
 A Horde leveling route for Orc, Troll, Tauren and Undead characters from
-level 1 to the mid 30s, staying in Kalimdor:
+level 1 to the mid 30s, staying in Kalimdor. Pick your race's starting
+guide; it leads into one shared guide that takes every race the rest of the
+way.
 
 | Guide | Levels | Where |
 |---|---|---|
 | Durotar (Orc and Troll) | 1-12 | Valley of Trials, Razor Hill, Sen'jin and the Echo Isles, west and north Durotar, two short Orgrimmar stops |
 | Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
-| Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops (fields, the west, Agamand Mills, Scarlet camps, Linnea's camp), then the zeppelin to Orgrimmar |
-| The Barrens (Horde) | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
-| The Southern Barrens | 20-24 | Camp Taurajo: the Bristleback camps, the southern Razormane, Bael Modan |
+| Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops, then the zeppelin to Orgrimmar |
+| Forever Trails: Horde 11-37 | 11-37 | The shared route, in six parts (below) |
+
+The shared guide's parts:
+
+| Part | Levels | Where |
+|---|---|---|
+| The Barrens | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
+| The southern Barrens | 20-24 | Camp Taurajo: the Bristleback camps, the southern Razormane, Bael Modan |
 | Stonetalon Mountains | 22-26 | Windshear Crag, Sun Rock Retreat, the Talon Den, the Bloodfury harpies and the Charred Vale |
 | Ashenvale | 25-28 | Va'xug's hunt, Splintertree Post, Silverwing Outpost, the Xavian satyrs, Mystral Lake, Ruul |
 | Thousand Needles | 28-32 | Freewind Post, the Galak, Darkcloud Pinnacle, Highperch, the Shimmering Flats |
 | Desolace | 31-37 | Azore and the Burning Blade, the Gizelton caravans, the Kolkar and the Magram, Shadowprey and the naga coast |
 
-The three starting guides lead into the Barrens guide, and each guide after
-it hands over to the next. Undead characters skip Silverpine Forest and take
-the zeppelin to Orgrimmar instead. A character that is already past level 20
-can pick its guide from the table in `/polestar guides`.
+A character that opens the shared guide already past level 20 is sent
+straight to the part for its level (20: the southern Barrens, 22:
+Stonetalon, 25: Ashenvale, 28: Thousand Needles, 31: Desolace). Undead
+characters skip Silverpine Forest and take the zeppelin to Orgrimmar
+instead.
 
 ## Credits and licence
 
