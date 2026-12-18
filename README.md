@@ -15,8 +15,8 @@ guides; it is not made by Polestar.
 
 ## What's in it
 
-A Horde leveling route for Orc, Troll, Tauren and Undead characters, staying
-in Kalimdor:
+A Horde leveling route for Orc, Troll, Tauren and Undead characters from
+level 1 to the mid 30s, staying in Kalimdor:
 
 | Guide | Levels | Where |
 |---|---|---|
@@ -24,10 +24,16 @@ in Kalimdor:
 | Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
 | Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops (fields, the west, Agamand Mills, Scarlet camps, Linnea's camp), then the zeppelin to Orgrimmar |
 | The Barrens (Horde) | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
+| The Southern Barrens | 20-24 | Camp Taurajo: the Bristleback camps, the southern Razormane, Bael Modan |
+| Stonetalon Mountains | 22-26 | Windshear Crag, Sun Rock Retreat, the Talon Den, the Bloodfury harpies and the Charred Vale |
+| Ashenvale | 25-28 | Va'xug's hunt, Splintertree Post, Silverwing Outpost, the Xavian satyrs, Mystral Lake, Ruul |
+| Thousand Needles | 28-32 | Freewind Post, the Galak, Darkcloud Pinnacle, Highperch, the Shimmering Flats |
+| Desolace | 31-37 | Azore and the Burning Blade, the Gizelton caravans, the Kolkar and the Magram, Shadowprey and the naga coast |
 
-All three starting guides lead into the Barrens guide. Undead characters
-skip Silverpine Forest and take the zeppelin to Orgrimmar instead. After
-level 20 the Barrens guide hands over to Polestar's own Barrens guide.
+The three starting guides lead into the Barrens guide, and each guide after
+it hands over to the next. Undead characters skip Silverpine Forest and take
+the zeppelin to Orgrimmar instead. A character that is already past level 20
+can pick its guide from the table in `/polestar guides`.
 
 ## Credits and licence
 

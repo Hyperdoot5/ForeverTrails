@@ -20,7 +20,7 @@ faction Horde
 race Orc, Troll, Tauren, Undead
 levels 11-20
 zone The Barrens
-next forever/horde/02-the-barrens
+next forever-trails/barrens-south
 
 # ---------------------------------------------------------------------------
 # Arrival

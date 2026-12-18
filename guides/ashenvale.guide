@@ -1,0 +1,95 @@
+# Forever Trails: Ashenvale, levels 25 to 28.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# Out of the Talondeep Path, Va'xug's hunt on the way, then Splintertree
+# Post as the hub: south (the outrunners and Torek's assault), east (the
+# Xavian satyrs) and one long trip west (Mystral Lake and Ruul). Then fly
+# south for Thousand Needles.
+
+guide forever-trails/ashenvale
+title Ashenvale (Horde)
+faction Horde
+race Orc, Troll, Tauren, Undead
+levels 25-28
+zone Ashenvale
+next forever-trails/thousand-needles
+
+# ---------------------------------------------------------------------------
+# Va'xug Firefure
+# ---------------------------------------------------------------------------
+
+step Va'xug Firefure
+  tip The warlock camps in the woods north of the tunnel.
+  accept 98251
+
+step Stags and bears
+  tip The stags and bears roam the forest all around his camp.
+  kill 3817 x6 quest 98251.1
+  kill 3809 x6 quest 98251.2
+
+step Va'xug Firefure
+  turnin 98251
+  accept 98252
+  complete 98252
+
+step The Eye of Kilrogg
+  turnin 98252
+
+# ---------------------------------------------------------------------------
+# Splintertree Post
+# ---------------------------------------------------------------------------
+
+step Splintertree Post
+  tip Follow the road east. The post is on the hill in the east of the forest.
+  getfp "Splintertree Post"
+  sethome "Splintertree Post"
+  turnin 6382
+  accept 6441
+  accept 25
+  accept 6503
+  train class
+
+step Torek
+  tip He waits with his raiders south of the post.
+  accept 6544
+
+step The outrunners and Silverwing Outpost
+  tip The outrunners patrol the woods south of Splintertree. Torek's raiders storm the outpost beyond them: stay with them until it falls.
+  kill 12856 x9 quest 6503.1
+  complete 6544
+
+step Splintertree Post
+  turnin 6503
+  turnin 6544
+
+step The Xavian satyrs
+  tip The satyrs camp in the hills north-east of Splintertree.
+  collect 5481 x16 quest 6441.1
+
+step Splintertree Post
+  turnin 6441
+  train class
+
+# ---------------------------------------------------------------------------
+# The west
+# ---------------------------------------------------------------------------
+
+step Mystral Lake
+  tip The befouled elementals rise from the lake back towards the tunnel. The gazebo stands on its shore, looking over the Alliance outpost.
+  kill 3917 x12 quest 25.1
+  complete 25 @48.9,69.6
+
+step Ruul Snowhoof
+  tip Ruul is caged in the Thistlefur camp in the north. Free him and walk with him out of the furbolg camps.
+  accept 6482
+  complete 6482
+
+step Splintertree Post
+  turnin 25
+  turnin 6482
+  train class
+
+step Fly to Camp Taurajo
+  fly "Camp Taurajo"

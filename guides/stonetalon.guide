@@ -1,0 +1,112 @@
+# Forever Trails: Stonetalon Mountains, levels 22 to 26.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# West from the Crossroads into Stonetalon by Malaka'jin, the goblins of
+# Windshear Crag, then Sun Rock Retreat as the hub: a northern loop (Gaea
+# seeds, the Talon Den) and a western one (the Bloodfury harpies, the flame
+# spirits, the Charred Vale mounds). Out through the Talondeep Path to
+# Ashenvale.
+
+guide forever-trails/stonetalon
+title Stonetalon Mountains (Horde)
+faction Horde
+race Orc, Troll, Tauren, Undead
+levels 22-26
+zone Stonetalon Mountains
+next forever-trails/ashenvale
+
+# ---------------------------------------------------------------------------
+# The way in
+# ---------------------------------------------------------------------------
+
+step Fly to the Crossroads
+  zone The Barrens
+  fly "Crossroads"
+
+step Thork
+  zone The Barrens
+  turnin 906
+
+step West out of the Barrens
+  zone The Barrens
+  tip Take the road west from the Crossroads into the hills.
+  goto 34.0,27.5 "The road west into Stonetalon" r 30
+
+step Malaka'jin
+  zone Stonetalon Mountains
+  goto 71.0,92.0 "Malaka'jin" r 30
+
+# ---------------------------------------------------------------------------
+# Windshear Crag
+# ---------------------------------------------------------------------------
+
+step Piznik
+  tip The goblin miner works the mine on the crag north of Malaka'jin. Keep him alive while he mines.
+  accept 1090
+  complete 1090 @71.87,60.0
+  turnin 1090
+  accept 1092
+
+step Ziz Fizziks
+  tip His hut is west along the crag.
+  turnin 1092
+
+# ---------------------------------------------------------------------------
+# Sun Rock Retreat
+# ---------------------------------------------------------------------------
+
+step Sun Rock Retreat
+  getfp "Sun Rock Retreat"
+  sethome "Sun Rock Retreat"
+  accept 6282
+  accept 86576
+  accept 6393
+  accept 6301
+  accept 1087
+  train class
+
+step Gaea seeds
+  tip The seeds lie under the trees in the valley north of Sun Rock.
+  collect 16205 x10 quest 6301.1
+
+step The Talon Den
+  tip The druids and their followers hold the grove at the far north end of the mountains.
+  kill 4057 x4 quest 1087.1
+  kill 4053 x4 quest 1087.2
+  kill 4051 x4 quest 1087.3
+
+step Sun Rock Retreat
+  turnin 6301
+  accept 6381
+  turnin 1087
+
+step Bloodfury harpies and the Charred Vale
+  tip The harpies nest on the ridges west of Sun Rock, above the burned vale. The flame spirits roam the vale itself, and the dirt mounds are scattered across it.
+  kill 4022 x7 quest 6282.1
+  kill 4025 x7 quest 6282.2
+  kill 4024 x7 quest 6282.3
+  kill 4023 x7 quest 6282.4
+  collect 277936 x15 quest 86576.1
+  collect 16312 x10 quest 6393.1
+  interact 177929 quest 6381.1
+
+step Sun Rock Retreat
+  turnin 6282
+  turnin 6393
+  turnin 6381
+  turnin 86576
+  train class
+
+# ---------------------------------------------------------------------------
+# On to Ashenvale
+# ---------------------------------------------------------------------------
+
+step The Talondeep Path
+  tip The tunnel starts in the north-east of the mountains.
+  goto 78.5,42.5 "The Talondeep Path" r 20
+
+step Out of the tunnel
+  zone Ashenvale
+  goto 42.0,71.0 "Out of the Talondeep Path" r 25
