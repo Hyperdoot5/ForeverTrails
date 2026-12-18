@@ -439,6 +439,7 @@ step Sun Rock Retreat
   accept 6393
   accept 6301
   accept 1087
+  accept 6562
   train class
 
 step Gaea seeds
@@ -473,3 +474,19 @@ step Sun Rock Retreat
   turnin 86576
   train class
 
+# ---------------------------------------------------------------------------
+# West to the Zoram Strand, where Polestar's Ashenvale guide begins
+# ---------------------------------------------------------------------------
+
+step The Talondeep Path
+  tip The tunnel starts in the north-east of the mountains.
+  goto 78.5,42.5 "The Talondeep Path" r 20
+
+step Out of the tunnel
+  zone Ashenvale
+  goto 42.0,71.0 "Out of the Talondeep Path" r 25
+
+step Zoram'gar Outpost
+  zone Ashenvale
+  tip Keep to the road west, past the Alliance town, down to the coast. The next guide flies here, so learn the flight point.
+  getfp "Zoram'gar Outpost"
