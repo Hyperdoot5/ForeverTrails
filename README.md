@@ -16,16 +16,17 @@ guides; it is not made by Polestar.
 ## What's in it
 
 A Horde leveling route for Orc, Troll, Tauren and Undead characters from
-level 1 to the mid 30s, staying in Kalimdor. Pick your race's starting
-guide; it leads into one shared guide that takes every race the rest of the
-way.
+level 1 to 25, in Kalimdor. Pick your race's starting guide; it leads into
+one shared guide for every race. At level 25 the shared guide hands over to
+Polestar's own Horde guides (Ashenvale onward), which take you to level 60.
 
 | Guide | Levels | Where |
 |---|---|---|
 | Durotar (Orc and Troll) | 1-12 | Valley of Trials, Razor Hill, Sen'jin and the Echo Isles, west and north Durotar, two short Orgrimmar stops |
 | Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
 | Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops, then the zeppelin to Orgrimmar |
-| Forever Trails: Horde 11-38 | 11-38 | The shared route, in nine parts (below) |
+| Forever Trails: Horde 11-25 | 11-25 | The shared route, in three parts (below) |
+| Polestar's own Horde guides | 25-60 | Not part of this addon: the shared guide's `next` leads into them |
 
 The shared guide's parts:
 
@@ -34,17 +35,11 @@ The shared guide's parts:
 | The Barrens | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
 | The southern Barrens | 20-24 | Camp Taurajo: the Bristleback camps, the southern Razormane, Bael Modan |
 | Stonetalon Mountains | 22-25 | Windshear Crag, Sun Rock Retreat, the Talon Den, the Bloodfury harpies and the Charred Vale |
-| Ashenvale | 25-28 | Va'xug's hunt, Splintertree Post, Silverwing Outpost, the Xavian satyrs, Mystral Lake, Ruul |
-| Hillsbrad Foothills | 28-30 | Tarren Mill, the elixirs, the Battle of Hillsbrad, Durnholde Keep |
-| Thousand Needles | 30-31 | Freewind Post, the Galak, Darkcloud Pinnacle, Highperch, the Shimmering Flats |
-| Stranglethorn Vale | 31-34 | Grom'gol, Nesingwary's hunts, the Bloodscalp, the Vile Reef, the Mosh'Ogg |
-| Desolace | 34-36 | Azore and the Burning Blade, Rackmore's treasure, the Gizelton caravans, the Kodo Graveyard, the Kolkar and the Magram, Shadowprey and the naga coast |
-| Stranglethorn Vale again | 36-38 | Sin'Dall, the Gurubashi legend, the Brinescale naga, the jungle stalkers |
 
 A character that opens the shared guide already past level 20 is sent
 straight to the part for its level (20: the southern Barrens, 22:
-Stonetalon, 25: Ashenvale, 28: Hillsbrad, 30: Thousand Needles, 31:
-Stranglethorn, 34: Desolace, 36: Stranglethorn again). Undead
+Stonetalon). A character already past 25 can open Polestar's own guide for
+its level instead. Undead
 characters skip Silverpine Forest and take the zeppelin to Orgrimmar
 instead.
 
@@ -56,8 +51,9 @@ instead.
   **Questie** and **QuestieDB** (https://github.com/Questie, GPL-3.0), read
   through Polestar's reference data. Thanks to the Questie team.
 - Built with **Polestar**'s guide compiler and tools
-  (https://github.com/Polestar-Guides/polestar, GPL-3.0). Polestar's own
-  route was used only as a benchmark to compare against.
+  (https://github.com/Polestar-Guides/polestar, GPL-3.0). From level 25
+  the shared guide hands over to Polestar's own guides with `next`; none of
+  their text is copied here. Polestar's route was also used as a benchmark.
 - Quest levels and XP were checked against the game's own client tables.
 
 Licence: GPL-3.0-only (see `LICENSE`). The built addon also carries the
