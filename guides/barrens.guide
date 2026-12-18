@@ -113,9 +113,21 @@ step Corporal Adamore
 step Walton
   turnin 95621
 
+step Makaba Flathoof
+  tip Her camp is on the far west edge of the plain, past the Kolkar; the Grimtotem raiders are just north of it.
+  accept 6548
+
+step Grimtotem raiders
+  kill 11910 x8 quest 6548.1
+  kill 11911 x6 quest 6548.2
+
+step Makaba Flathoof
+  turnin 6548
+
 step Regthar Deathgate
   turnin 855
   turnin 850
+  accept 851
 
 step The Crossroads
   turnin 869
@@ -136,6 +148,7 @@ step Stagnant Oasis
   tip The fissure bubbles at the north side of the oasis, south-east of the Crossroads.
   interact 3737 quest 877.1
   collect 5096 x7 quest 903.1
+  collect 5023 quest 851.1 -- Verog walks the Kolkar camp on the oasis' west shore
 
 step Ratchet
   getfp "Ratchet"
@@ -188,18 +201,70 @@ step The Sludge Fen console
   collect 5089 quest 901.1
   turnin 901
 
-
 step Witchwing lieutenants
   tip The lieutenants are the Witchwing Slayers on the hill tops west of Vrang's camp.
   collect 5065 x6 quest 875.1
 
-step Oasis snapjaws
-  tip The altered snapjaws live in the oasis south-west of the Crossroads.
-  collect 5098 x8 quest 880.1
+step Regthar Deathgate
+  turnin 851
+  accept 852
 
-step The Crossroads, finish
+step Lushwater Oasis
+  tip The altered snapjaws live in the oasis south-west of the Crossroads; Hezrul holds the Kolkar camp on its east bank.
+  collect 5098 x8 quest 880.1
+  collect 5025 quest 852.1
+
+step Regthar Deathgate
+  turnin 852
+
+step The Crossroads
   turnin 875
   turnin 880
   turnin 881
+  accept 905
+  accept 4921
+
+# ---------------------------------------------------------------------------
+# Loop 5: south to Camp Taurajo
+# ---------------------------------------------------------------------------
+
+step Raptor nests and a fallen orc
+  tip The three nests are close together south of the Crossroads; the beaten corpse lies further south by the road.
+  interact 6907 quest 905.1
+  interact 6908 quest 905.2
+  interact 6906 quest 905.3
+  talk 10668 quest 4921.1
+
+step The Crossroads
+  turnin 905
+  accept 3261
+  turnin 4921
+  accept 95774
+
+step Razormane raiders
+  tip The raiders camp along the road between the corpse and Camp Taurajo.
+  collect 277277 x4 quest 95774.1
+
+step Camp Taurajo
+  turnin 3261
+  accept 882
+  getfp "Camp Taurajo"
+  sethome "Camp Taurajo"
+
+step Fly to the Crossroads
+  fly "Crossroads"
+
+step The Crossroads
+  turnin 95774
+
+step Ishamuhale
+  tip The great raptor hunts north-east of the Crossroads, near the road to Ratchet.
+  collect 5101 quest 882.1
+
+step Hearth to Camp Taurajo
+  hearth "Camp Taurajo"
+
+step Camp Taurajo, finish
+  turnin 882
   level 20
   train class
