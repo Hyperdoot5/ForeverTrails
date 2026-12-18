@@ -1,4 +1,4 @@
-# Forever Trails: the shared Horde route, levels 11 to 37.
+# Forever Trails: the shared Horde route, levels 11 to 38.
 # Written for this pack from the quest data (Questie / QuestieDB, read
 # through Polestar's reference data). The route and every line of text are
 # our own.
@@ -7,24 +7,30 @@
 # from Mulgore, Undead by the zeppelin from Tirisfal. One guide, in parts:
 #   1. The Barrens (11-20): Crossroads loops, Ratchet, the Sludge Fen.
 #   2. The southern Barrens (20-24): Camp Taurajo and Bael Modan.
-#   3. Stonetalon Mountains (22-26): Windshear Crag and Sun Rock Retreat.
+#   3. Stonetalon Mountains (22-25): Windshear Crag and Sun Rock Retreat.
 #   4. Ashenvale (25-28): Splintertree Post.
-#   5. Thousand Needles (28-32): Freewind Post and the Shimmering Flats.
-#   6. Desolace (31-37): the caravans, the centaurs and Shadowprey.
+#   5. Hillsbrad Foothills (28-30): Tarren Mill and the Battle of Hillsbrad.
+#   6. Thousand Needles (30-31): Freewind Post and the Shimmering Flats.
+#   7. Stranglethorn Vale (31-34): Grom'gol and Nesingwary's hunts.
+#   8. Desolace (34-36): the caravans, the centaurs and Shadowprey.
+#   9. Stranglethorn Vale again (36-38): Nesingwary's last hunts.
 # A character that opens this guide already past level 20 starts at the part
 # for its level (the jumps in the first step).
 
 guide forever-trails/horde
-title Forever Trails: Horde 11-37
+title Forever Trails: Horde 11-38
 faction Horde
 race Orc, Troll, Tauren, Undead
-levels 11-37
+levels 11-38
 zone The Barrens
 
 step Where to start
   tip Characters new to the Barrens start here. Characters already past level 20 are sent ahead to the part of the route for their level.
-  skipto desolace when level>=31
-  skipto needles when level>=28
+  skipto stranglethorn2 when level>=36
+  skipto desolace when level>=34
+  skipto stranglethorn when level>=31
+  skipto needles when level>=30
+  skipto hillsbrad when level>=28
   skipto ashenvale when level>=25
   skipto stonetalon when level>=22
   skipto southbarrens when level>=20
@@ -573,16 +579,167 @@ step Splintertree Post
   turnin 6482
   train class
 
+step Fly to Orgrimmar
+  fly "Orgrimmar"
+
+step The zeppelin tower
+  zone Durotar
+  tip Leave Orgrimmar by the front gate. Take the zeppelin to Tirisfal Glades.
+  goto 50.8,13.5 "The zeppelin tower" r 15
+
+# ===========================================================================
+# Hillsbrad Foothills, levels 28-30
+# ===========================================================================
+
+step Ready for Hillsbrad
+  tip Hillsbrad expects level 27. If you are not there yet, hunt whatever is nearby until you are.
+  level 27
+
+step Off the zeppelin
+  label hillsbrad
+  zone Tirisfal Glades
+  goto 60.7,58.9 "The Tirisfal zeppelin tower" r 20
+
+step The Sepulcher
+  zone Silverpine Forest
+  tip Follow the road south from the towers, past Undercity, into Silverpine Forest. The Sepulcher is the Forsaken camp off the road in the middle of the forest.
+  getfp "The Sepulcher"
+
+step South to Hillsbrad
+  zone Hillsbrad Foothills
+  tip Keep to the road south through Silverpine. It turns east into Hillsbrad; follow it through the foothills to Tarren Mill in the north-east.
+  goto 20.0,47.0 "Into Hillsbrad" r 30
+
+step Tarren Mill
+  tip The Forsaken hold the town in the hills in the north-east.
+  getfp "Tarren Mill"
+  sethome "Tarren Mill"
+  accept 496
+  accept 501
+  accept 527
+  accept 498
+  accept 509
+  accept 567
+  train class
+
+step Bears and creepers
+  tip The gray bears and the moss creepers live in the woods just west of Tarren Mill.
+  collect 3476 x10 quest 496.1
+  collect 3477 quest 496.2
+
+step Tarren Mill
+  turnin 496
+  accept 499
+  turnin 499
+
+# ---------------------------------------------------------------------------
+# The Battle of Hillsbrad
+# ---------------------------------------------------------------------------
+
+step Hillsbrad Fields
+  tip The farms spread over the fields in the middle of the foothills. The mountain lions prowl the slopes on the way there. The four people on the poster are all in the fields and the town hall.
+  collect 3496 x10 quest 501.1
+  kill 2266 x6 quest 527.1
+  kill 2360 x6 quest 527.2
+  kill 232 quest 527.3
+  kill 2403 quest 527.4
+  kill 2448 quest 567.1
+  kill 2449 quest 567.2
+  kill 2450 quest 567.3
+  kill 2451 quest 567.4
+
+step Tarren Mill
+  turnin 527
+  accept 528
+  turnin 501
+  accept 502
+  turnin 567
+
+step The peasants
+  tip The peasants work the fields around the town hall. Stanley is in a farmhouse at the north edge of the fields.
+  kill 2267 x15 quest 528.1
+  turnin 502
+
+step Tarren Mill
+  turnin 528
+  accept 529
+
+step The smithy
+  tip The smithy stands by the town hall. The iron shipment is in crates beside it.
+  kill 2404 quest 529.1
+  kill 2265 x4 quest 529.2
+  collect 3564 quest 529.3
+
+step Tarren Mill
+  turnin 529
+  accept 532
+
+step The town hall
+  tip The magistrate and the councilmen are in and around the town hall; the proclamation and the registry are inside.
+  kill 2335 quest 532.1
+  kill 2387 x5 quest 532.2
+  interact 1761 quest 532.3
+  collect 3657 quest 532.4
+
+step Tarren Mill
+  turnin 532
+  accept 539
+
+step The Azurelode Mine
+  tip The miners work the mine in the south-west of the fields; Foreman Bonds stands at its mouth.
+  kill 2305 quest 539.1
+  kill 2269 x10 quest 539.2
+
+# ---------------------------------------------------------------------------
+# The east and south
+# ---------------------------------------------------------------------------
+
+step Mudsnout blossoms
+  tip The blossoms grow on the hills in the south-east of the foothills.
+  collect 3502 x6 quest 509.1
+
+step The Rescue
+  tip The prisoners are chained in Durnholde Keep, east of Tarren Mill. Unlock both.
+  interact 1721 quest 498.1
+  interact 1722 quest 498.2
+
+step Tarren Mill
+  turnin 539
+  turnin 498
+  turnin 509
+  train class
+
+# ---------------------------------------------------------------------------
+# Back to Kalimdor
+# ---------------------------------------------------------------------------
+
+step Fly to the Sepulcher
+  fly "The Sepulcher"
+
+step The zeppelin towers
+  zone Tirisfal Glades
+  tip Follow the road north out of Silverpine to the towers south-east of Undercity, and take the zeppelin to Orgrimmar.
+  goto 60.7,58.9 "The zeppelin tower" r 15
+
+step Off the zeppelin
+  zone Durotar
+  goto 50.8,13.5 "The Orgrimmar zeppelin tower" r 20
+
+step Into Orgrimmar
+  zone Orgrimmar
+  tip The flight master is on the tower in the Valley of Strength.
+  goto 45.3,63.8 "The flight master" r 15
+
 step Fly to Camp Taurajo
   fly "Camp Taurajo"
 
 # ===========================================================================
-# Thousand Needles, levels 28-32
+# Thousand Needles, levels 30-31
 # ===========================================================================
 
 step Ready for Thousand Needles
-  tip Thousand Needles expects level 28. If you are not there yet, hunt whatever is nearby until you are.
-  level 28
+  tip Thousand Needles expects level 30. If you are not there yet, hunt whatever is nearby until you are.
+  level 30
 
 step South to the Great Lift
   label needles
@@ -696,17 +853,183 @@ step Back to Freewind Post
   hearth "Freewind Post"
 
 # ===========================================================================
-# Desolace, levels 31-37
+# Stranglethorn Vale, levels 31-34
+# ===========================================================================
+
+step Ready for Stranglethorn
+  tip Stranglethorn expects level 31. If you are not there yet, hunt whatever is nearby until you are.
+  level 31
+
+step Fly to Orgrimmar
+  label stranglethorn
+  fly "Orgrimmar"
+
+step Orgrimmar
+  zone Orgrimmar
+  tip Nazgrel stands in Thrall's hall. Craven Drok is in the Cleft of Shadow and Keldran waits in the Valley of Honor. Train while you are in the city.
+  accept 1361 npc 3230
+  accept 1431
+  turnin 1431
+  accept 1432
+  train class
+
+step The zeppelin tower
+  zone Durotar
+  tip Leave Orgrimmar by the front gate. The towers stand just outside: take the zeppelin to Grom'gol.
+  goto 50.7,12.9 "The zeppelin tower" r 15
+
+step Grom'gol Base Camp
+  zone Stranglethorn Vale
+  tip The zeppelin lands at the orc camp on the west side of the vale.
+  getfp "Grom'gol"
+  sethome "Grom'gol Base Camp"
+  accept 581
+  accept 596
+  accept 629
+
+step Nesingwary's camp
+  tip Follow the road north out of Grom'gol. The hunters' camp sits in the clearing at the north edge of the vale.
+  accept 583
+  turnin 583
+  accept 185
+  accept 190
+  accept 194
+
+# ---------------------------------------------------------------------------
+# The northern jungle
+# ---------------------------------------------------------------------------
+
+step Young tigers and panthers
+  tip The young tigers prowl just west of the camp; the young panthers lie in the brush south of it.
+  kill 681 x10 quest 185.1
+  kill 683 x10 quest 190.1
+
+step The Bloodscalp
+  tip The trolls hold the ruins west of the road. Their scouts and warriors carry both the tusks and the necklaces; the raptors run among the ruins.
+  kill 685 x10 quest 194.1
+  collect 3901 x9 quest 581.1
+  collect 3915 x25 quest 596.1
+
+step Nesingwary's camp
+  turnin 185
+  turnin 190
+  turnin 194
+  accept 186
+  accept 191
+  accept 195
+
+step Tigers and panthers
+  tip The grown tigers hunt west of the camp, the panthers further south along the road.
+  kill 682 x10 quest 186.1
+  kill 736 x10 quest 191.1
+
+step Nesingwary's camp
+  turnin 186
+  turnin 191
+  accept 187
+  accept 192
+
+step Elder tigers
+  tip The elder tigers keep to the hills south of the camp.
+  kill 1085 x10 quest 187.1
+
+step Nesingwary's camp
+  turnin 187
+
+# ---------------------------------------------------------------------------
+# Grom'gol and the coast
+# ---------------------------------------------------------------------------
+
+step Grom'gol Base Camp
+  turnin 581
+  accept 582
+  turnin 596
+
+step Level 33
+  tip The commander at Grom'gol has work for level 33. Hunt the raptors in the hills around the camp until you get there.
+  level 33
+
+step Commander Aggro'gosh
+  tip He stands in the middle of Grom'gol.
+  accept 568
+
+step The Vile Reef
+  tip The reef lies off the coast west of Grom'gol. The tablet shard rests on the sea floor among the ruins.
+  collect 4094 quest 629.1
+
+step Lashtail raptors
+  tip The raptors roam the hills around Grom'gol.
+  kill 686 x10 quest 195.1
+  kill 686 x15 quest 568.1
+
+step Grom'gol Base Camp
+  turnin 629
+  turnin 568
+  accept 569
+  accept 570
+  accept 97453
+
+step The Mosh'Ogg camp
+  tip The ogres camp in the hills east of Grom'gol.
+  kill 1142 x10 quest 569.1
+  kill 1144 x5 quest 569.2
+
+step Carnivorous weeds
+  tip The weeds grow along the river just east of Grom'gol.
+  kill 269175 x6 quest 97453.1
+
+step Shadowmaw panthers
+  tip The panthers and tigresses stalk the jungle south of the ogres.
+  kill 684 x10 quest 192.1
+  collect 3838 x8 quest 570.1
+  collect 3839 quest 570.2
+
+step Bloodscalp headhunters
+  tip The headhunters guard the ruins of Zul'Kunda in the far north-west.
+  collect 1532 x20 quest 582.1
+
+step Nesingwary's camp
+  turnin 192
+  turnin 195
+
+step Grom'gol Base Camp
+  turnin 569
+  turnin 570
+  turnin 97453
+  turnin 582
+
+step Back to Orgrimmar
+  zone Stranglethorn Vale
+  tip Take the zeppelin from the tower at Grom'gol back to Orgrimmar.
+  goto 31.4,29.9 "The Grom'gol zeppelin tower" r 15
+
+step Off the zeppelin
+  zone Durotar
+  goto 50.7,12.9 "The Orgrimmar zeppelin tower" r 20
+
+# ===========================================================================
+# Desolace, levels 34-36
 # ===========================================================================
 
 step Ready for Desolace
-  tip Desolace expects level 31. If you are not there yet, hunt whatever is nearby until you are.
-  level 31
+  tip Desolace expects level 34. If you are not there yet, hunt whatever is nearby until you are.
+  level 34
+
+step Into Orgrimmar
+  label desolace
+  zone Orgrimmar
+  tip The flight master is on the tower in the Valley of Strength.
+  goto 45.3,63.8 "The flight master" r 15
+  train class
 
 step Fly to the Crossroads
-  label desolace
-  zone The Barrens
   fly "Crossroads"
+
+step Regthar Deathgate
+  when onquest 1361
+  tip He stands at the guard tower on the hill north-west of the Crossroads.
+  turnin 1361
+  accept 1362
 
 step West out of the Barrens
   zone The Barrens
@@ -734,17 +1057,17 @@ step Azore Aldamort
   tip His tower, Ethel Rethor, stands on the cliffs west of the road.
   accept 5741
 
+step Rackmore's log
+  tip The castaway's log lies on the ground a little south-west of Azore's tower.
+  accept 6161
+
 step Thunder Axe Fortress
   tip The Burning Blade hold the fortress by the road south. The seer keeps to the inner courtyard.
   collect 15750 quest 5741.1
 
-step Azore Aldamort
-  turnin 5741
-  accept 6027
-
-# ---------------------------------------------------------------------------
-# The east
-# ---------------------------------------------------------------------------
+step Bibbly F'utzbuckle
+  tip The goblin camps on the road east of the fortress.
+  accept 5501
 
 step Cork Gizelton
   tip The caravan waits on the road north of the Kolkar village. Walk with it south past the centaurs.
@@ -754,26 +1077,75 @@ step Cork Gizelton
 step Smeed Scrabblescrew
   tip The caravan stops at Smeed's camp, east of Ghost Walker Post.
   turnin 5821
+  accept 5561
 
 step Ghost Walker Post
+  tip The Horde camp stands west of Smeed, in the middle of Desolace.
+  turnin 1432
+  accept 1433
+  turnin 1433
+  accept 1435
   accept 1367
+  accept 1368
   accept 93225
 
+step Felgur Twocuts
+  when onquest 1362
+  tip He is in Ghost Walker Post.
+  turnin 1362
+  accept 1365
+
+step The Kodo Graveyard
+  tip The bones lie all over the graveyard west of Ghost Walker. Hornizz Brimbuzzle camps at its east edge.
+  collect 13703 x10 quest 5501.1
+  accept 6134
+
+step Kodo Roundup
+  tip Use the Kodo Kombobulator on an aged kodo in the graveyard and it follows you: walk it to Smeed, east of Ghost Walker, and do it five times.
+  use 13892 quest 5561.1 @51.0,58.5
+
+# ---------------------------------------------------------------------------
+# The centaurs
+# ---------------------------------------------------------------------------
+
 step Kolkar Village
-  tip The centaurs fill the village east of the road.
+  tip The centaurs fill the village east of Ghost Walker.
   collect 254432 x5 quest 93225.1
+
+step Khan Dez'hepah
+  when onquest 1365
+  tip The khan rides near the north end of the village.
+  collect 6066 quest 1365.1
 
 step Ghost Walker Post
   turnin 93225
+
+step Felgur Twocuts
+  when onquest 1365
+  turnin 1365
+  accept 1366
+
+step Centaur ears
+  when onquest 1366
+  tip Back to the Kolkar village: every centaur may carry an ear.
+  collect 6067 x15 quest 1366.1
 
 step Warug
   tip The Magram village is in the south-east; Warug waits at its edge.
   turnin 1367
   accept 1369
 
+step The Magram graves
+  tip The centaur spectres drift around the burial ground south of the Magram village.
+  collect 15849 x8 quest 6134.1
+
 step The Valley of Spears
   tip The Tears of Theradras glitter in the far south-west, near the Gelkis.
   collect 6083 x3 quest 1369.1
+
+step Uthek the Wise
+  tip The Gelkis camp is just north of the tears.
+  turnin 1368
 
 # ---------------------------------------------------------------------------
 # Shadowprey Village and the coast
@@ -784,35 +1156,51 @@ step Shadowprey Village
   getfp "Shadowprey Village"
   sethome "Shadowprey Village"
   accept 6142
-
+  accept 6143
+  accept 5381
+  train class
 
 step Drysnap crawlers
-  tip The crabs crawl along the shore south of the village. Hunt them until you reach level 32.
-  level 32
-
-step Drulzegar Skraghook
-  tip He stands by the huts in Shadowprey Village.
-  accept 6143
+  tip The crabs crawl along the shore south of the village. One of them carries Rackmore's silver key.
+  collect 15878 quest 6161.1
 
 step The northern coast
-  tip The reef crawlers and clams line the shore; the naga hold the coast further north. Lord Kragaru is at the far north end of their camps.
+  tip The reef crawlers and clams line the shore; the naga hold the coast further north.
   collect 15924 x10 quest 6142.1
   kill 4714 x7 quest 6143.1
   kill 4711 x7 quest 6143.2
   kill 4712 x5 quest 6143.3
+  collect 15881 quest 6161.2
+
+step Azore Aldamort
+  turnin 5741
+  accept 6027
+
+step Lord Kragaru
+  tip He keeps to the far north end of the naga camps.
   collect 15803 quest 6027.1
+  turnin 6161
 
 step Azore Aldamort
   turnin 6027
 
-step Shadowprey Village
-  turnin 6142
-  turnin 6143
-  train class
+step Thunder Axe Fortress again
+  tip The augurs and reavers inside the fortress carry the gems. The demon spirit haunts the ruins just north of the fortress.
+  collect 6435 x15 quest 1435.1
+  collect 13542 quest 5381.1
 
-# ---------------------------------------------------------------------------
-# Back east
-# ---------------------------------------------------------------------------
+step Bibbly F'utzbuckle
+  turnin 5501
+
+step Ghost Walker Post
+  turnin 1435
+
+step Felgur Twocuts
+  when onquest 1366
+  turnin 1366
+
+step Hornizz Brimbuzzle
+  turnin 6134
 
 step Rigger Gizelton
   tip The second caravan waits on the road south of the Kodo Graveyard. Walk it past the Mannoroc Coven.
@@ -821,6 +1209,80 @@ step Rigger Gizelton
 
 step Smeed Scrabblescrew
   turnin 5943
+  turnin 5561
 
 step Warug
   turnin 1369
+
+step Back to Shadowprey Village
+  hearth "Shadowprey Village"
+  turnin 6142
+  turnin 6143
+  turnin 5381
+  accept 5581
+
+step The Mannoroc Coven
+  tip The portal guardians stand by the fel portals in the coven, in the south of Desolace.
+  kill 11937 x6 quest 5581.1
+
+step Shadowprey Village
+  turnin 5581
+  train class
+
+# ===========================================================================
+# Stranglethorn Vale again, levels 36-38
+# ===========================================================================
+
+step Fly to Orgrimmar
+  label stranglethorn2
+  zone Desolace
+  goto 21.6,74.0 "The Shadowprey flight master" r 10
+  fly "Orgrimmar"
+
+step The zeppelin tower again
+  zone Durotar
+  tip Leave Orgrimmar by the front gate and take the zeppelin to Grom'gol once more.
+  goto 50.7,12.9 "The zeppelin tower" r 15
+
+step Grom'gol Base Camp
+  zone Stranglethorn Vale
+  tip Mok'thardin and Kin'weelay have more work now.
+  accept 572
+  accept 95748
+  sethome "Grom'gol Base Camp"
+
+step Nesingwary's camp
+  tip The hunters have one last round of trophies for you.
+  accept 188
+  accept 196
+
+step Sin'Dall
+  tip The great tiger lairs on the hill just south-west of the camp.
+  collect 3879 quest 188.1
+
+step Nesingwary's camp
+  turnin 188
+
+step The fall of Gurubashi
+  tip The old tablet stands in the troll ruins of Zul'Kunda, in the far north-west.
+  collect 2007 quest 95748.1
+
+step Grom'gol Base Camp
+  turnin 95748
+  accept 95773
+
+step Brinescale naga
+  tip The naga raid the shore west of Grom'gol.
+  collect 270305 x10 quest 95773.1
+
+step Jungle stalkers
+  tip The stalkers hunt the jungle south of Grom'gol, past the Kurzen camp.
+  kill 687 x10 quest 196.1
+  collect 3863 x10 quest 572.1
+
+step Grom'gol Base Camp
+  turnin 95773
+  turnin 572
+
+step Nesingwary's camp
+  turnin 196

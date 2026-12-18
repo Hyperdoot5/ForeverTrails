@@ -25,7 +25,7 @@ way.
 | Durotar (Orc and Troll) | 1-12 | Valley of Trials, Razor Hill, Sen'jin and the Echo Isles, west and north Durotar, two short Orgrimmar stops |
 | Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
 | Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops, then the zeppelin to Orgrimmar |
-| Forever Trails: Horde 11-37 | 11-37 | The shared route, in six parts (below) |
+| Forever Trails: Horde 11-38 | 11-38 | The shared route, in nine parts (below) |
 
 The shared guide's parts:
 
@@ -33,14 +33,18 @@ The shared guide's parts:
 |---|---|---|
 | The Barrens | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
 | The southern Barrens | 20-24 | Camp Taurajo: the Bristleback camps, the southern Razormane, Bael Modan |
-| Stonetalon Mountains | 22-26 | Windshear Crag, Sun Rock Retreat, the Talon Den, the Bloodfury harpies and the Charred Vale |
+| Stonetalon Mountains | 22-25 | Windshear Crag, Sun Rock Retreat, the Talon Den, the Bloodfury harpies and the Charred Vale |
 | Ashenvale | 25-28 | Va'xug's hunt, Splintertree Post, Silverwing Outpost, the Xavian satyrs, Mystral Lake, Ruul |
-| Thousand Needles | 28-32 | Freewind Post, the Galak, Darkcloud Pinnacle, Highperch, the Shimmering Flats |
-| Desolace | 31-37 | Azore and the Burning Blade, the Gizelton caravans, the Kolkar and the Magram, Shadowprey and the naga coast |
+| Hillsbrad Foothills | 28-30 | Tarren Mill, the elixirs, the Battle of Hillsbrad, Durnholde Keep |
+| Thousand Needles | 30-31 | Freewind Post, the Galak, Darkcloud Pinnacle, Highperch, the Shimmering Flats |
+| Stranglethorn Vale | 31-34 | Grom'gol, Nesingwary's hunts, the Bloodscalp, the Vile Reef, the Mosh'Ogg |
+| Desolace | 34-36 | Azore and the Burning Blade, Rackmore's treasure, the Gizelton caravans, the Kodo Graveyard, the Kolkar and the Magram, Shadowprey and the naga coast |
+| Stranglethorn Vale again | 36-38 | Sin'Dall, the Gurubashi legend, the Brinescale naga, the jungle stalkers |
 
 A character that opens the shared guide already past level 20 is sent
 straight to the part for its level (20: the southern Barrens, 22:
-Stonetalon, 25: Ashenvale, 28: Thousand Needles, 31: Desolace). Undead
+Stonetalon, 25: Ashenvale, 28: Hillsbrad, 30: Thousand Needles, 31:
+Stranglethorn, 34: Desolace, 36: Stranglethorn again). Undead
 characters skip Silverpine Forest and take the zeppelin to Orgrimmar
 instead.
 
