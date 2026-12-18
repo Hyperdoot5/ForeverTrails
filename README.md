@@ -1,0 +1,67 @@
+# Forever Trails
+
+A community addon for Polestar, the leveling guide addon for World of
+Warcraft: Forever, by Hyperdoot5. It is a separate addon with Hyperdoot5's own
+guides; it is not made by Polestar.
+
+## For players
+
+1. Install Polestar first.
+2. Download `PolestarPack_ForeverTrails-<version>.zip` from this project's releases and unzip
+   it into the game's `Interface/AddOns/` folder, next to `Polestar`.
+3. Restart the game. Its guides appear in Polestar's guide menu
+   (`/polestar guides`) under Community guides; Options > Community guides
+   (`/polestar packs`) turns the addon on or off.
+
+## What's in it (pilot)
+
+A Horde leveling route for Orc and Troll characters, staying in Kalimdor:
+
+| Guide | Levels | Where |
+|---|---|---|
+| Durotar (Orc and Troll) | 1-12 | Valley of Trials, Razor Hill, Sen'jin and the Echo Isles, west and north Durotar, two short Orgrimmar stops |
+| The Barrens (Orc and Troll) | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
+
+After level 20 the Barrens guide hands over to Polestar's own Barrens guide.
+
+## Credits and licence
+
+- Route and guide text: Hyperdoot5. The guide text is our own: nothing is
+  copied from Polestar's guides.
+- Quest givers, objectives, prerequisites and places come from
+  **Questie** and **QuestieDB** (https://github.com/Questie, GPL-3.0), read
+  through Polestar's reference data. Thanks to the Questie team.
+- Built with **Polestar**'s guide compiler and tools
+  (https://github.com/Polestar-Guides/polestar, GPL-3.0). Polestar's own
+  route was used only as a benchmark to compare against.
+- Quest levels and XP were checked against the game's own client tables.
+
+Licence: GPL-3.0-only (see `LICENSE`). The built addon also carries the
+notices of the reference data the compiler puts in it.
+
+This addon is supported by Hyperdoot5, not by Polestar: report its problems
+here.
+
+## For authors
+
+This addon is built from a pack: a folder with a `pack.json` and `.guide`
+files. This pack was started with `polestar new`, which needs an empty folder: for
+your next pack, run `polestar new` first and `git init` in the folder after
+(a folder holding only `.git` counts as not empty).
+
+You need Node 24 or newer, Lua 5.1 and a Polestar clone with `npm link`
+run in it (`polestar doctor` checks all of it), and `forge` built in the
+clone (`cargo build --release -p forge` in its `rust/`) on your PATH. From
+this folder:
+
+- `polestar find <text>`: look up quest, NPC, object, item and guide ids, and
+  the inn and flight point names `sethome`, `hearth`, `getfp` and `fly` take.
+- `forge guide lint`: check the guides (in VS Code: the default build task).
+- `polestar playtest`: play every guide to the end in the real addon.
+- `polestar dev`: copy the pack into the game's AddOns folder while you work.
+- `forge release pack`: write the release zip to `dist/`.
+
+Polestar's source describes the guide format on one page in
+docs/GUIDE_CHEATSHEET.md, in full in docs/GUIDE_FORMAT.md, and packs in
+docs/GUIDE_PACKS.md (what a community addon is, what the tools require, what is asked
+of authors) and docs/PACKS.md (the full handbook). The guides are in `guides/`.

@@ -1,0 +1,205 @@
+# Forever Trails: the Barrens, levels 11 to 20, following our Durotar guide.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# The idea: stay in Kalimdor. Instead of a zeppelin trip to another
+# continent at 12, the Barrens is done in four loops out of the Crossroads,
+# with Ratchet as the second hub:
+#   1. North-east of the Crossroads (Razormane, supply crates).
+#   2. The north-west: Regthar's centaurs, the Forgotten Pools, Vrang's
+#      lions and traps, Chen's keg and the Witchwing harpies, all close
+#      together.
+#   3. South-east to Ratchet by the Stagnant Oasis; the pirate coast.
+#   4. North to the Sludge Fen, then back to the Crossroads to finish 20.
+
+guide forever-trails/barrens
+title The Barrens (Orc and Troll)
+faction Horde
+race Orc, Troll
+levels 11-20
+zone The Barrens
+next forever/horde/02-the-barrens
+
+# ---------------------------------------------------------------------------
+# Arrival
+# ---------------------------------------------------------------------------
+
+step Far Watch Post
+  tip The outpost stands on the hill just past the bridge.
+  turnin 840
+  accept 842
+  turnin 809
+
+step The Crossroads
+  turnin 842
+  accept 844
+  accept 869
+  accept 871
+  accept 5041
+  accept 848
+  accept 1492
+  accept 870
+  accept 867
+  sethome "The Crossroads"
+  getfp "Crossroads"
+
+# ---------------------------------------------------------------------------
+# Loop 1: north-east of the Crossroads
+# ---------------------------------------------------------------------------
+
+step Razormane and the supply crates
+  tip The quilboar camps line the road north-east of town; the crates sit in the camp by the road fork.
+  kill 3267 x8 quest 871.1
+  kill 3268 x8 quest 871.2
+  kill 3265 x3 quest 871.3
+  collect 12708 quest 5041.1
+  collect 5087 x7 quest 844.1
+
+step The Crossroads
+  turnin 871
+  turnin 5041
+  turnin 844
+  accept 872
+  accept 845
+
+step Kreenig and his guards
+  tip Kreenig Snarlsnout holds the same camp as the crates, now with tougher guards.
+  kill 3269 x8 quest 872.1
+  kill 3266 x8 quest 872.2
+  collect 5063 quest 872.3
+
+# ---------------------------------------------------------------------------
+# Loop 2: the north-west
+# ---------------------------------------------------------------------------
+
+step Regthar Deathgate
+  tip His tower is west of the Crossroads, on the way out to the Kolkar.
+  accept 855
+  accept 850
+
+step Kolkar camp and the Forgotten Pools
+  tip The centaur camp and the pools are next to each other; the mushrooms grow at the water's edge.
+  collect 5030 x15 quest 855.1
+  collect 5022 quest 850.1
+  complete 870
+  collect 5012 x4 quest 848.1
+
+step Vrang Wildgore
+  accept 95494
+  accept 95507
+
+step Lions, traps, raptors and harpies
+  tip The lions and traps are around Vrang's camp; Sunscale raptors and zhevra roam the grass between there and the Witchwing harpies to the west.
+  collect 269715 x6 quest 95494.1
+  collect 269719 x8 quest 95507.1
+  collect 5062 x12 quest 869.1
+  collect 5086 x4 quest 845.1
+  collect 5064 x8 quest 867.1
+  collect 4926
+  accept 819
+
+step Vrang and Walton
+  turnin 95494
+  turnin 95507
+  accept 95495
+  turnin 95495
+  accept 95621
+
+step Corporal Adamore
+  tip Adamore and his patrol camp just south of Walton.
+  collect 270151 quest 95621.1
+
+step Walton
+  turnin 95621
+
+step Regthar Deathgate
+  turnin 855
+  turnin 850
+
+step The Crossroads
+  turnin 869
+  turnin 870
+  turnin 848
+  turnin 867
+  turnin 845
+  turnin 872
+  accept 877
+  accept 875
+  accept 903
+
+# ---------------------------------------------------------------------------
+# Loop 3: the Stagnant Oasis, Ratchet and the coast
+# ---------------------------------------------------------------------------
+
+step Stagnant Oasis
+  tip The fissure bubbles at the north side of the oasis, south-east of the Crossroads.
+  interact 3737 quest 877.1
+  collect 5096 x7 quest 903.1
+
+step Ratchet
+  getfp "Ratchet"
+  turnin 1492
+  turnin 819
+  accept 887
+  accept 895
+  accept 97253
+  accept 894
+
+step The pirate shore
+  tip The Southsea camps run south along the coast from Ratchet. Longshore is in the last camp.
+  kill 3381 x12 quest 887.1
+  kill 3382 x6 quest 887.2
+  collect 5084 quest 895.1
+  collect 277331 x5 quest 97253.1
+
+step Ratchet
+  turnin 887
+  accept 890
+  turnin 890
+  accept 892
+  turnin 892
+  turnin 895
+  turnin 97253
+
+# ---------------------------------------------------------------------------
+# Loop 4: the Sludge Fen and back to the Crossroads
+# ---------------------------------------------------------------------------
+
+step The Crossroads
+  turnin 877
+  turnin 903
+  accept 880
+  accept 881
+
+step Echeyakee
+  tip Echeyakee prowls the grass north-east of the Crossroads, near the Sludge Fen road.
+  collect 5100 quest 881.1
+
+step The Sludge Fen console
+  tip The control console is on the platform in the middle of the fen.
+  turnin 894
+  accept 900
+  interact 4072 quest 900.1
+  interact 61936 quest 900.2
+  interact 61935 quest 900.3
+  turnin 900
+  accept 901
+  collect 5089 quest 901.1
+  turnin 901
+
+
+step Witchwing lieutenants
+  tip The lieutenants are the Witchwing Slayers on the hill tops west of Vrang's camp.
+  collect 5065 x6 quest 875.1
+
+step Oasis snapjaws
+  tip The altered snapjaws live in the oasis south-west of the Crossroads.
+  collect 5098 x8 quest 880.1
+
+step The Crossroads, finish
+  turnin 875
+  turnin 880
+  turnin 881
+  level 20
+  train class
