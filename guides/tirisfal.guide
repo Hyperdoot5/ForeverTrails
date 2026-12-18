@@ -1,0 +1,302 @@
+# Forever Trails: Tirisfal Glades, levels 1 to 11, for Undead characters.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# Route in short:
+#   1. Deathknell: zombies, scavengers and bats, the rattlecages, Night
+#      Web's Hollow and the Solliden farm Scarlets.
+#   2. Brill as the hub, with four short loops: the fields just round the
+#      village, the west (pumpkins, darkhounds, the Crusader's Outpost),
+#      the Agamand Mills to the north, and the Scarlet camps to the south.
+#   3. A last trip east to Deathguard Linnea's camp, then the zeppelin to
+#      Orgrimmar. Instead of Silverpine Forest, Undead characters join the
+#      pack's Barrens route at the Crossroads.
+
+guide forever-trails/tirisfal
+title Tirisfal Glades (Undead)
+faction Horde
+race Undead
+levels 1-11
+zone Tirisfal Glades
+next forever-trails/barrens
+
+# ---------------------------------------------------------------------------
+# Deathknell
+# ---------------------------------------------------------------------------
+
+step Undertaker Mordo
+  tip He is waiting at the crypt where you rise.
+  accept 363
+
+step Shadow Priest Sarvis
+  tip He stands at the bottom of the hill in Deathknell.
+  turnin 363
+  accept 364
+  accept 1470 only Warlock
+  train class
+
+step The Mindless Ones
+  tip The zombies shamble around the graveyard north of the village.
+  kill 1501 x8 quest 364.1
+  kill 1502 x8 quest 364.2
+
+step Deathknell
+  turnin 364
+  accept 3095 only Warrior
+  turnin 3095 only Warrior
+  accept 3096 only Rogue
+  turnin 3096 only Rogue
+  accept 3097 only Priest
+  turnin 3097 only Priest
+  accept 3098 only Mage
+  turnin 3098 only Mage
+  accept 3099 only Warlock
+  turnin 3099 only Warlock
+  accept 98601 only Paladin
+  turnin 98601 only Paladin
+  accept 3901
+  accept 376
+  train class
+
+step Rattlecages, scavengers and duskbats
+  tip The skeletons fill the field north of the village; the scavengers and bats are on the slopes round it.
+  kill 1890 x12 quest 3901.1
+  collect 6281 x3 quest 1470.1 only Warlock
+  collect 3265 x6 quest 376.1
+  collect 3264 x6 quest 376.2
+
+step Deathknell
+  turnin 3901
+  turnin 376
+  turnin 1470 only Warlock
+  accept 3902
+  accept 380
+  accept 6395
+  accept 98389
+  train class
+
+step Supplies and Marla's grave
+  tip The equipment boxes lie around the houses. The grave is in the little cemetery on the hill above the village.
+  collect 11127 x6 quest 3902.1
+  interact 178090 quest 6395.1
+
+step Deathknell
+  turnin 3902
+  turnin 6395
+
+step Night Web's Hollow
+  tip The cave is west of Deathknell. Free the webbed Forsaken as you clear the spiders.
+  kill 1504 x10 quest 380.1
+  kill 1505 x8 quest 380.2
+  kill 271961 x6 quest 98389.1
+
+step Deathknell
+  turnin 380
+  accept 381
+  turnin 98389
+
+step Solliden Farmstead
+  tip The Scarlet converts and initiates hold the farm east of Deathknell.
+  collect 3266 x12 quest 381.1
+
+step Executor Arren
+  turnin 381
+  accept 382
+
+step Meven Korgal
+  tip He walks the farm with the Scarlets.
+  collect 2885 quest 382.1
+
+step Executor Arren
+  turnin 382
+  accept 383
+  accept 96656
+  train class
+
+# ---------------------------------------------------------------------------
+# The road to Brill
+# ---------------------------------------------------------------------------
+
+step Calvin Montague
+  tip He is in the cottage by the road out of Deathknell.
+  accept 8
+
+step Deathguard Simmer and Gordo
+  tip Both stand on the road east. The gloom weed grows by the road beyond them.
+  accept 365
+  accept 5481
+  collect 12737 x3 quest 5481.1
+
+step Brill
+  turnin 383
+  accept 427
+  accept 99134
+  accept 99141
+  turnin 8
+  turnin 5481
+  accept 5482
+  turnin 96656
+  accept 96607
+  complete 96607
+  turnin 96607
+  accept 86784
+  accept 358
+  accept 404
+  collect 286200 quest 99141.1 npc 1496
+  accept 367
+  sethome "Brill"
+  train class
+
+# ---------------------------------------------------------------------------
+# Round Brill
+# ---------------------------------------------------------------------------
+
+step Deathguard Linnea's camp
+  tip Take the road south-east from Brill past the zeppelin towers.
+  talk 1495 quest 99134.1
+  collect 286201 quest 99141.2 npc 251001
+
+step The fields west of Brill
+  tip The rotting dead wander the fields by the road; dry branches lie under the trees.
+  collect 2855 x7 quest 404.1
+  collect 279991 x6 quest 86784.1
+
+step Brill
+  turnin 99134
+  turnin 404
+  accept 426
+  turnin 86784
+  accept 375
+
+# ---------------------------------------------------------------------------
+# The west loop
+# ---------------------------------------------------------------------------
+
+step Gordo
+  collect 286202 quest 99141.3 npc 10666
+
+step Darkhounds and duskbats
+  tip The darkhounds roam the hills north of the road; the bats fly over the same slopes.
+  collect 2858 x5 quest 367.1
+  collect 2876 x5 quest 375.1
+
+step The pumpkin patch and the Crusader's Outpost
+  tip The pumpkins grow in the fields past the Scarlet outpost. Bareth Dawnstone is held inside it: lead him out.
+  collect 2846 x10 quest 365.1
+  kill 1535 x10 quest 427.1
+  accept 99144
+  complete 99144
+
+step Brill
+  tip Buy the coarse thread from Abigail Shiel, the trade goods vendor.
+  collect 2320 quest 375.2 @61.0,52.4
+  turnin 99141
+  turnin 365
+  accept 407
+  turnin 407
+  turnin 427
+  accept 370
+  accept 374
+  turnin 367
+  turnin 375
+  turnin 99144
+  accept 354
+  accept 362
+  accept 398
+  train class
+
+# ---------------------------------------------------------------------------
+# The Agamand Mills
+# ---------------------------------------------------------------------------
+
+step The Agamand Mills
+  tip The mills are north of Brill. The skeletons fill the yards; each of the four Agamands walks a different part of the grounds.
+  collect 3162 x5 quest 426.1
+  collect 3163 x3 quest 426.2
+  collect 2829 quest 354.1
+  collect 2828 quest 354.2
+  collect 2830 quest 354.3
+  collect 2831 quest 362.1
+
+step Gnolls and the doom weed
+  tip The Rot Hide gnolls dig in the fields east of the mills. Maggot Eye has his own camp at the north end; the doom weed grows nearby.
+  kill 1941 x8 quest 358.1
+  kill 1675 x5 quest 358.2
+  collect 2834 x8 quest 358.3
+  collect 13702 x10 quest 5482.1
+  collect 3635 quest 398.1
+
+step Brill
+  turnin 426
+  turnin 362
+  turnin 354
+  accept 355
+  turnin 355
+  turnin 358
+  accept 359
+  turnin 5482
+  accept 99142
+  turnin 398
+  train class
+
+# ---------------------------------------------------------------------------
+# The Scarlet camps south of Brill
+# ---------------------------------------------------------------------------
+
+step Scarlet camps
+  tip The missionaries and zealots camp on the lakeshore south of Brill. Captain Perrine keeps to the eastern camp.
+  kill 1537 x3 quest 370.2
+  kill 1536 x3 quest 370.3
+  kill 1662 quest 370.1
+  collect 2875 x10 quest 374.1
+
+step Brill
+  turnin 370
+  turnin 374
+
+# ---------------------------------------------------------------------------
+# The east, then the zeppelin
+# ---------------------------------------------------------------------------
+
+step Deathguard Linnea's camp
+  turnin 359
+  accept 360
+  accept 356
+
+step The ruins east of Linnea
+  tip The horrors and spirits haunt the ruins past the camp. The tomb weed grows among them.
+  kill 1529 x8 quest 356.1
+  kill 1532 x8 quest 356.2
+  collect 286204 x5 quest 99142.1
+
+step Deathguard Linnea's camp
+  turnin 356
+
+step Brill, last time
+  turnin 360
+  turnin 99142
+  train class
+
+step The zeppelin towers
+  tip Climb the tower south-east of Brill and take the zeppelin to Orgrimmar.
+  goto 60.7,58.9 "The zeppelin tower" r 15
+
+step Off the zeppelin
+  zone Durotar
+  goto 50.8,13.5 "The Orgrimmar zeppelin tower" r 20
+
+step Into Orgrimmar
+  goto 45.5,12.4 "Orgrimmar's front gate" r 25
+
+step Orgrimmar
+  zone Orgrimmar
+  getfp "Orgrimmar"
+
+step Out of Orgrimmar
+  goto 52.0,86.0 "Orgrimmar's front gate"
+
+step Into the Barrens
+  zone Durotar
+  tip Follow the road south from Orgrimmar and west over the river into the Barrens.
+  goto 35.4,42.1 "Into the Barrens" r 30

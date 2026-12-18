@@ -13,16 +13,21 @@ guides; it is not made by Polestar.
    (`/polestar guides`) under Community guides; Options > Community guides
    (`/polestar packs`) turns the addon on or off.
 
-## What's in it (pilot)
+## What's in it
 
-A Horde leveling route for Orc and Troll characters, staying in Kalimdor:
+A Horde leveling route for Orc, Troll, Tauren and Undead characters, staying
+in Kalimdor:
 
 | Guide | Levels | Where |
 |---|---|---|
 | Durotar (Orc and Troll) | 1-12 | Valley of Trials, Razor Hill, Sen'jin and the Echo Isles, west and north Durotar, two short Orgrimmar stops |
-| The Barrens (Orc and Troll) | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
+| Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
+| Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops (fields, the west, Agamand Mills, Scarlet camps, Linnea's camp), then the zeppelin to Orgrimmar |
+| The Barrens (Horde) | 11-20 | Crossroads loops, the north-west cluster, Ratchet and the coast, the Sludge Fen |
 
-After level 20 the Barrens guide hands over to Polestar's own Barrens guide.
+All three starting guides lead into the Barrens guide. Undead characters
+skip Silverpine Forest and take the zeppelin to Orgrimmar instead. After
+level 20 the Barrens guide hands over to Polestar's own Barrens guide.
 
 ## Credits and licence
 

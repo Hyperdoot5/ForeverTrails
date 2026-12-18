@@ -1,4 +1,5 @@
-# Forever Trails: the Barrens, levels 11 to 20, following our Durotar guide.
+# Forever Trails: the Barrens, levels 11 to 20, following our Durotar,
+# Mulgore and Tirisfal guides.
 # Written for this pack from the quest data (Questie / QuestieDB, read
 # through Polestar's reference data). The route and every line of text are
 # our own.
@@ -14,9 +15,9 @@
 #   4. North to the Sludge Fen, then back to the Crossroads to finish 20.
 
 guide forever-trails/barrens
-title The Barrens (Orc and Troll)
+title The Barrens (Horde)
 faction Horde
-race Orc, Troll
+race Orc, Troll, Tauren, Undead
 levels 11-20
 zone The Barrens
 next forever/horde/02-the-barrens
@@ -26,13 +27,25 @@ next forever/horde/02-the-barrens
 # ---------------------------------------------------------------------------
 
 step Far Watch Post
+  only Orc,Troll
   tip The outpost stands on the hill just past the bridge.
   turnin 840
   accept 842
   turnin 809
 
+step North from Camp Taurajo
+  only Tauren
+  tip Follow the road north out of Camp Taurajo to the Crossroads.
+  goto 52.0,31.0 "The Crossroads" r 30
+
+step East to the Crossroads
+  only Undead
+  tip Follow the road from the river west to the Crossroads.
+  goto 52.0,31.0 "The Crossroads" r 30
+
 step The Crossroads
-  turnin 842
+  turnin 842 only Orc,Troll
+  turnin 886 only Tauren
   accept 844
   accept 869
   accept 871
