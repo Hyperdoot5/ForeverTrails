@@ -53,8 +53,8 @@ dungeons in or next to the zone the route is in at that level are here.
 - **11-25.** When your race's starting guide ends, the route choice offers
   the shared route with or without dungeons. The version with dungeons adds
   Wailing Caverns and Blackfathom Deeps.
-- **30-59.** Open "Dungeons on the way 30-59" in a second tab beside
-  Polestar's guides. In route order it has the pick-ups, the runs and the
+- **30-59.** "Dungeons on the way 30-59" goes in a second tab beside
+  Polestar's guides (see Switching guides). In route order it has the pick-ups, the runs and the
   hand-ins for the Excavation Site, Razorfen Kraul, Dalaran, the Drowned
   City, Krol'dok Stronghold, Uldaman, the Scarlet Monastery, Razorfen Downs,
   Zul'Farrak, Maraudon, Blackrock Depths, the Sunken Temple and Blackmaw
@@ -65,6 +65,20 @@ guides say so at each run, and the companion gives its rough extra time.
 
 Dungeons are slower than questing alone in Polestar's simulator. Run them for
 the gear and the company, not for speed.
+
+## Switching guides
+
+- **At 25** our route ends at Zoram'gar Outpost and Polestar's own guides go
+  on to 60. When a leveling guide ends, a window offers the next one: click
+  Start and it loads in the same tab. To skip the window, set "When a leveling
+  guide ends" to "Continue automatically" in Polestar's settings.
+- **For dungeons from 30 on,** pick "Dungeons on the way 30-59" in the guide
+  menu, under Community guides, Forever Trails, and click "Open in new tab".
+- **Back and forth.** Play your leveling guide. Every stop in the dungeon
+  guide starts with a "Next" step that names the level and the place where
+  your leveling guide should be. When you are there, switch tabs, tick that
+  step and do the stop, then switch back. Click a tab to switch, or type
+  `/polestar tab 1` and `/polestar tab 2`.
 
 ## Credits and licence
 

@@ -491,3 +491,9 @@ step Zoram'gar Outpost
   zone Ashenvale
   tip Keep to the road west, past the Alliance town, down to the coast. The next guide flies here, so learn the flight point.
   getfp "Zoram'gar Outpost"
+
+step Before you go on
+  zone Ashenvale
+  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
+  tip Want dungeons later? Pick "Dungeons on the way 30-59" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
+  task "I know how to go on"

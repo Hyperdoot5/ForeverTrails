@@ -607,3 +607,9 @@ step Je'neu and the globe
   zone Ashenvale
   when onquest 6922
   turnin 6922
+
+step Before you go on
+  zone Ashenvale
+  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
+  tip For the later dungeons, pick "Dungeons on the way 30-59" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
+  task "I know how to go on"
