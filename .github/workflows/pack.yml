@@ -14,6 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Check that the tag is the pack's version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: test "$GITHUB_REF_NAME" = "v$(jq -r .version pack.json)"
       - uses: actions/setup-node@v5
         with:
           node-version: 24
@@ -92,4 +95,31 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+          # A tag like v0.3.0-beta1 is a pre-release, so the last full version stays "Latest".
+          PRERELEASE: ${{ contains(github.ref_name, '-') }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes --prerelease="$PRERELEASE"
+
+  # Off until the repository variable CF_PROJECT_ID is set (the number on the CurseForge project
+  # page). It also needs the secret CF_API_KEY, a CurseForge API token.
+  curseforge:
+    if: startsWith(github.ref, 'refs/tags/v') && vars.CF_PROJECT_ID != ''
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: pack
+          path: dist
+      - name: Upload to CurseForge
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_PROJECT_ID: ${{ vars.CF_PROJECT_ID }}
+        run: |
+          unzip -q -o dist/*.zip -d "$RUNNER_TEMP/built"
+          node .github/scripts/curseforge.mjs dist/*.zip "$RUNNER_TEMP/built/PolestarPack_ForeverTrails/PolestarPack_ForeverTrails.toc" CHANGELOG.md "$GITHUB_REF_NAME"
