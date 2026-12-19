@@ -1,0 +1,1910 @@
+# Horde the fun way, levels 25 to 40: Ashenvale to the pirates of Booty Bay.
+# Picked and ordered for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The text is our own.
+
+guide forever-trails/fun-horde-2
+title Forever Trails: Horde, the fun way, part two
+pitch The great hunts, the pirates and a treasure map.
+pro Escorts, hunts and named enemies
+pro Nothing with terrible drop luck
+con Slower than the solo route
+faction Horde
+race Orc, Troll, Tauren, Undead
+levels 25-40
+next forever/horde/40-50/01-stranglethorn-vale
+zone Ashenvale
+
+step Where to start
+  tip The second half of the fun way: named beasts, escorts, treasure and a few good stories. Characters above the level of a zone are sent ahead.
+  skipto bay when level>=41
+  skipto riv when level>=40
+  skipto ara when level>=39
+  skipto bad when level>=39
+  skipto swa when level>=39
+  skipto stv when level>=38
+  skipto dus when level>=37
+  skipto fl2 when level>=36
+  skipto des when level>=35
+  skipto org when level>=34
+  skipto hi2 when level>=32
+  skipto fla when level>=30
+  skipto hil when level>=29
+  skipto can when level>=27
+  level 23
+
+# ===========================================================================
+# Ashenvale
+# ===========================================================================
+
+step Je'neu Sancrea
+  when onquest 6562
+  zone Ashenvale
+  turnin 6562
+
+step Karang Amakkar and Mitsuwa
+  label ash
+  zone Ashenvale
+  accept 216
+  accept 6462
+
+step Between a Rock and a Thistlefur and Troll Charm
+  tip The furbolgs fill the village between the den and the road. Shamans first: they heal.
+  tip The chests stand inside and around the Thistlefur den. Each opens without a fight, but their guards see you.
+  kill 3925 x12 quest 216.1
+  collect 16602 x8 quest 6462.1
+
+step Ruul Snowhoof
+  tip Ruul sits in a cage in the furbolg village.
+  accept 6482
+
+step Freedom to Ruul
+  tip Walk Ruul out of the furbolg camp and east along the road. The Thistlefur come at him twice, so keep close.
+  complete 6482 @38.53,37.32
+
+step Between a Rock and a Thistlefur
+  kill 3924 x12 quest 216.2
+
+step Karang Amakkar
+  turnin 216
+  accept 6621
+
+step On to Splintertree Post
+  goto 73.3,61.7 "Splintertree Post" r 30
+
+step Splintertree Post flight master
+  getfp "Splintertree Post"
+
+step Mastok Wrilehiss and Senani Thunderheart
+  accept 25
+  accept 6383
+  turnin 6383
+
+step Pixel
+  accept 6441
+
+step Kuray'bin
+  accept 6503
+
+step Ashenvale Outrunners
+  tip Sharptalon is a hippogryph, high in the woods south-east of Splintertree. His claw starts the next part of the hunt.
+  tip The outrunners are night elf scouts who slip through the trees south of Splintertree. Watch your back, they stealth.
+  collect 16305 @72.1,70.2
+  accept 2 item 16305
+  kill 12856 x9 quest 6503.1
+
+step Kuray'bin
+  turnin 6503
+
+step Torek
+  accept 6544
+
+step Torek's Assault
+  tip Torek storms Silverwing Outpost with his warriors. Let them take the first hits, and help with the last wave.
+  complete 6544 @64.65,75.35
+
+step King of the Foulweald
+  tip Plant the banner on the totem mound and hold it. The Foulweald come in waves, and their chief comes last.
+  collect 16976 quest 6621.1
+
+step Stonetalon Standstill
+  tip The elementals drift around Mystral Lake, and the gazebo is on the lake's island. The Befouled Water Globe can drop here too.
+  tip One of the lake's elementals, Tideress, carries the globe. It only drops while you have Mastok's quest.
+  kill 3917 x12 quest 25.1
+  complete 25 @48.92,69.56
+  collect 16408 @46,70
+  accept 1918 item 16408
+
+step Ursangous's Paw
+  tip Ursangous is an old bear, west of Mystral Lake. His paw starts the next part of the hunt.
+  collect 16303 @39.8,65.2
+  accept 23 item 16303
+
+step Shadumbra's Head
+  tip Shadumbra is a ghostly panther who hunts along the road east of Astranaar. Her head starts the next part of the hunt.
+  collect 16304 @54.4,54.9
+  accept 24 item 16304
+
+step Satyr Horns
+  tip The satyrs east of Splintertree. About two kills for each horn.
+  collect 5481 x16 quest 6441.1
+
+step Splintertree Post
+  turnin 25
+  turnin 1918
+  accept 824
+  turnin 6482
+  turnin 24
+  turnin 2
+  turnin 23
+  accept 247
+  turnin 247
+
+step Pixel and Ertog Ragetusk
+  turnin 6441
+  turnin 6544
+
+step Fly to Zoram'gar Outpost
+  fly "Zoram'gar Outpost"
+
+step Zoram'gar Outpost
+  turnin 6621
+  turnin 6462
+  turnin 824
+
+# ===========================================================================
+# Thunder Bluff and the Thousand Needles
+# ===========================================================================
+
+step Fly to Sun Rock Retreat
+  label can
+  fly "Sun Rock Retreat"
+
+step Maggran Earthbinder
+  zone Stonetalon Mountains
+  accept 5881
+
+step Into Mulgore
+  zone Mulgore
+  goto 41.6,3.8 "Into Mulgore" r 40
+
+step On to Thunder Bluff
+  zone Thunder Bluff
+  goto 46.7,49.9 "Thunder Bluff" r 30
+
+step Thunder Bluff flight master
+  getfp "Thunder Bluff"
+
+step Melor Stonehoof
+  accept 1131
+
+step To the Thunder Bluff flight master
+  goto 46.7,49.9 "The flight master" r 15
+
+step Fly to Camp Taurajo
+  fly "Camp Taurajo"
+
+step Into Thousand Needles
+  zone Thousand Needles
+  goto 31.9,24.2 "Into Thousand Needles" r 40
+
+step Assassination Note
+  tip A Galak messenger walks the canyon with the note. If you don't meet him, skip this and the next one.
+  collect 12564 @39.4,33.1 optional
+  accept 4881 item 12564 optional
+
+step Lakota Windsong
+  zone The Barrens
+  tip Lakota is held at the top of Darkcloud Pinnacle.
+  accept 4904
+
+step On to Free at Last
+  zone Thousand Needles
+  goto 30.9,37.1 "Free at Last" r 40
+
+step Free at Last
+  tip Lakota wants to be led off the pinnacle. Clear the bridges before you start.
+  complete 4904 @30.93,37.12
+
+step On to Brave Moonhorn
+  zone The Barrens
+  goto 44.2,92.2 "Brave Moonhorn" r 40
+
+step Brave Moonhorn and Grish Longrunner
+  accept 4542
+  turnin 5881
+
+step Into Thousand Needles
+  zone Thousand Needles
+  goto 31.9,24.2 "Into Thousand Needles" r 40
+
+step On to Freewind Post
+  goto 45,49.1 "Freewind Post" r 30
+
+step Freewind Post flight master
+  getfp "Freewind Post"
+
+step Cliffwatcher Longhorn and Hagar Lightninghoof
+  turnin 4542
+  accept 4841
+  accept 4821
+
+step Elu
+  accept 4767
+
+step Dorn Plainstalker
+  tip Dorn's test starts the moment you accept: you stand on a cliff afterwards.
+  accept 1149
+
+step Test of Faith
+  tip A test of faith: walk to the end of the wooden planks on the cliff and jump. You won't be hurt.
+  complete 1149 @26.43,32.93
+
+step Pacify the Centaur
+  tip The Galak camps are down in the canyon, north-east of Freewind Post. All three kinds share every camp.
+  kill 4093 x10 quest 4841.2
+
+step Pacify the Centaur
+  zone The Barrens
+  kill 4096 x6 quest 4841.3
+  kill 4094 x12 quest 4841.1
+
+step On to Alien Egg
+  zone Thousand Needles
+  goto 37.6,56.1 "Alien Egg" r 40
+
+step Alien Egg
+  tip One egg lies in one of a few nests on the canyon floor to the west.
+  collect 12467 quest 4821.1
+
+step Hagar Lightninghoof and Cliffwatcher Longhorn
+  turnin 4821
+  turnin 4841
+
+step Freewind Post
+  accept 98070
+  accept 98069
+  turnin 4904
+  accept 5064
+
+step Hagar Lightninghoof
+  accept 4865
+
+step Grimtotem Spying
+  tip Three iron chests, three notes, all in Grimtotem hands.
+  collect 12765 quest 5064.1
+  collect 12766 quest 5064.2
+  collect 12768 quest 5064.3
+
+step Pao'ka Swiftmountain
+  tip Pao'ka waits high up on Highperch.
+  accept 4770
+
+step Homeward Bound
+  tip Lead Pao'ka down from Highperch. Wyverns attack twice on the way.
+  complete 4770 @15.15,32.65
+
+step Wind Rider
+  tip The eggs are on the ledges of Highperch. Wyverns circle them, so take one ledge at a time.
+  collect 12356 x10 quest 4767.1
+
+step Kanati Greycloud
+  when onquest 4881
+  turnin 4881
+
+step Motega Firemane
+  turnin 4770
+
+step Kanati Greycloud
+  when turnedin 4881
+  accept 4966
+
+step Protect Kanati Greycloud
+  when onquest 4966
+  tip The assassins come for Kanati in his camp. Stand next to him and fight them off.
+  kill 10720 quest 4966.1
+
+step Kanati Greycloud
+  when complete 4966
+  turnin 4966
+
+step Motega Firemane
+  turnin 4865
+  accept 5062
+
+step Stop the Screeching and Stolen Freewind Supplies
+  tip The harpies of the Roost, in the west of the canyon. All three kinds nest together.
+  tip The crates lie between the harpies' nests.
+  kill 4101 x5 quest 98070.2
+  kill 4104 x5 quest 98070.3
+  collect 279383 x8 quest 98069.1
+  kill 4100 x5 quest 98070.1
+
+step Elu
+  turnin 4767
+
+step Freewind Post
+  accept 5147 object 176115
+  turnin 98069
+  turnin 98070
+  turnin 5064
+
+step Dorn Plainstalker
+  turnin 1149
+
+step On to WANTED: Arnak Grimtotem
+  zone The Barrens
+  goto 46.7,94.2 "WANTED: Arnak Grimtotem" r 40
+
+step WANTED: Arnak Grimtotem
+  tip Arnak holds Darkcloud Pinnacle with his Grimtotem. Cross the rope bridges and fight one camp at a time.
+  collect 12884 quest 5147.1
+
+step On to Steelsnap
+  zone Thousand Needles
+  goto 17.8,19.8 "Steelsnap" r 40
+
+step Steelsnap
+  tip Steelsnap is a hyena with a small pack, roaming the north-west of the canyon. Circle until you find him.
+  collect 5837 quest 1131.1
+
+step Sacred Fire
+  tip The agave grows on the canyon floor. The Grimtotem chests are on the same way.
+  collect 12732 x10 quest 5062.1
+
+step Cliffwatcher Longhorn
+  turnin 5147
+
+step Fly to Thunder Bluff
+  fly "Thunder Bluff"
+
+step Magatha Grimtotem
+  zone Thunder Bluff
+  turnin 5062
+
+step Melor Stonehoof
+  turnin 1131
+
+step On to Muln Earthfury
+  zone Mulgore
+  goto 33.4,22.6 "Muln Earthfury" r 40
+
+step Muln Earthfury
+  accept 96259
+
+step Yorn Grimtotem
+  accept 96260
+
+step Defending the Dead and Stronger than Steel
+  tip The spiders came down on the burial ground north of the post. Hatchlings come in packs.
+  tip The spinners carry the silk, a few kills for each piece. They share the burial ground with the other spiders.
+  kill 264079 x10 quest 96259.1
+  kill 264083 x5 quest 96259.2
+  collect 273181 x3 quest 96260.1
+
+step Yorn Grimtotem
+  turnin 96260
+
+step Muln Earthfury
+  turnin 96259
+
+# ===========================================================================
+# Hillsbrad
+# ===========================================================================
+
+step To the Thunder Bluff flight master
+  label hil
+  zone Thunder Bluff
+  goto 46.7,49.9 "The flight master" r 15
+
+step Fly to Orgrimmar
+  fly "Orgrimmar"
+
+step The zeppelin to Undercity
+  zone Durotar
+  tip Ride the zeppelin across the sea.
+  goto 50.8,13.5 "The zeppelin to Undercity" r 15
+
+step Off the zeppelin
+  zone Tirisfal Glades
+  goto 60.7,58.9 "Off the zeppelin at Undercity" r 25
+
+step Into Silverpine Forest
+  zone Silverpine Forest
+  goto 67.6,5.5 "Into Silverpine Forest" r 40
+
+step Into Alterac Mountains
+  zone Alterac Mountains
+  goto 28,42.9 "Into Alterac Mountains" r 40
+
+step Into Hillsbrad Foothills
+  zone Hillsbrad Foothills
+  goto 55.5,16.6 "Into Hillsbrad Foothills" r 40
+
+step Tarren Mill flight master
+  getfp "Tarren Mill"
+
+step Apothecary Lydon and Dangerous!
+  accept 509
+  accept 567 object 2008
+
+step Tarren Mill
+  accept 498
+  accept 549 object 1763
+  accept 527
+
+step Battle of Hillsbrad
+  tip The farms south-west of Tarren Mill. Kill Getz and Ray on sight: they walk between the fields.
+  kill 2266 x6 quest 527.1
+  kill 232 quest 527.3
+  kill 2360 x6 quest 527.2
+  kill 2403 quest 527.4
+
+step High Executor Darthalia
+  turnin 527
+  accept 528
+
+step Battle of Hillsbrad and Dangerous!
+  tip Peasants work the fields just outside Hillsbrad.
+  tip Four names from the poster, spread over the fields, the town and the mine.
+  kill 2267 x15 quest 528.1
+  kill 2451 quest 567.4
+
+step High Executor Darthalia
+  turnin 528
+  accept 529
+  accept 98094
+
+step Battle of Hillsbrad
+  tip Verringtan works at the smithy, with his iron beside him.
+  kill 2404 quest 529.1
+  kill 2265 x4 quest 529.2
+  collect 3564 quest 529.3
+
+step Deathstalker Masoj
+  turnin 98094
+  accept 98095
+
+step Valuable Vantages
+  tip Three lookouts around the foothills, one vial at each.
+  goto 74.1,73.4 "The southern vial" r 15
+  goto 71.6,30.2 "The northern vial" r 15
+  complete 98095 @27.8,38.3
+
+step Elixir of Agony
+  tip The blossoms grow in the murky ground east of Southshore. Stay off the road: the town's guards are Alliance.
+  collect 3502 x6 quest 509.1
+
+step Deathstalker Masoj
+  turnin 98095
+
+step The Rescue and WANTED: Syndicate Personnel
+  tip Two prisoners, two jailors, both inside Durnholde Keep. The keys drop from the jailors.
+  tip The Syndicate hold the ruined keep in the east. The prisoners are in the same place.
+  interact 1721 quest 498.1
+  kill 2261 x10 quest 549.2
+  kill 2260 x10 quest 549.1
+  interact 1722 quest 498.2
+
+step Tarren Mill
+  turnin 498
+  turnin 529
+  accept 532
+  accept 546
+
+step Apothecary Lydon
+  turnin 509
+  accept 513
+
+step Dangerous! and Battle of Hillsbrad
+  tip The town hall. The councilmen are inside with Burnside; burn the proclamation and take the registry.
+  kill 2448 quest 567.1
+  kill 2449 quest 567.2
+  kill 2335 quest 532.1
+  kill 2387 x5 quest 532.2
+  interact 1761 quest 532.3
+  collect 3657 quest 532.4
+
+step High Executor Darthalia
+  turnin 532
+  accept 539
+
+step On to Souvenirs of Death
+  goto 16,80.6 "Souvenirs of Death" r 40
+
+step Souvenirs of Death
+  tip Thirty skulls sound like a lot, but most humans in Hillsbrad carry one, and you fight them anyway.
+  collect 3692 x30 quest 546.1
+
+step Battle of Hillsbrad and Dangerous!
+  tip Azurelode Mine, in the south-west. Bonds is deep inside, so expect to fight your way back out.
+  kill 2305 quest 539.1
+  kill 2269 x10 quest 539.2
+  kill 2450 quest 567.3
+
+step High Executor Darthalia and Deathguard Samsa
+  turnin 567
+  turnin 549
+  turnin 539
+  turnin 546
+
+# ===========================================================================
+# The Shimmering Flats
+# ===========================================================================
+
+step Into Alterac Mountains
+  label fla
+  zone Alterac Mountains
+  goto 51.2,65.6 "Into Alterac Mountains" r 40
+
+step Into Silverpine Forest
+  zone Silverpine Forest
+  goto 80.9,36.4 "Into Silverpine Forest" r 40
+
+step Into Tirisfal Glades
+  zone Tirisfal Glades
+  goto 54.1,75.8 "Into Tirisfal Glades" r 40
+
+step Undercity flight master
+  zone Undercity
+  getfp "Undercity"
+
+step Master Apothecary Faranell
+  turnin 513
+
+step The zeppelin to Orgrimmar
+  zone Tirisfal Glades
+  tip Ride the zeppelin across the sea.
+  goto 60.7,58.9 "The zeppelin to Orgrimmar" r 15
+
+step Off the zeppelin
+  zone Durotar
+  goto 50.8,13.5 "Off the zeppelin at Orgrimmar" r 25
+
+step To the Orgrimmar flight master
+  zone Orgrimmar
+  goto 45.3,63.8 "The flight master" r 15
+
+step Fly to Freewind Post
+  fly "Freewind Post"
+
+step On to Kravel Koalbeard
+  zone Thousand Needles
+  goto 77.8,77.3 "Kravel Koalbeard" r 40
+
+step Kravel Koalbeard
+  accept 1110
+
+step Rocket Car Parts
+  tip The car parts are scattered over the whole salt flat. Pick them up between the beasts.
+  collect 5798 x30 quest 1110.1
+
+step Kravel Koalbeard and Fizzle Brassbolts
+  accept 5762
+  turnin 1110
+  accept 1104
+
+step Salt Flat Venom
+  tip Scorpids roam the same salt. Expect around twenty for the six stings.
+  collect 5794 x6 quest 1104.1
+
+step Fizzle Brassbolts
+  turnin 1104
+
+# ===========================================================================
+# Hillsbrad, Alterac and Arathi
+# ===========================================================================
+
+step To the Freewind Post flight master
+  label hi2
+  goto 45,49.1 "The flight master" r 15
+
+step Fly to Orgrimmar
+  fly "Orgrimmar"
+
+step The zeppelin to Undercity
+  zone Durotar
+  tip Ride the zeppelin across the sea.
+  goto 50.8,13.5 "The zeppelin to Undercity" r 15
+
+step Off the zeppelin
+  zone Tirisfal Glades
+  goto 60.7,58.9 "Off the zeppelin at Undercity" r 25
+
+step On to Undercity
+  zone Undercity
+  goto 63.8,49.5 "Undercity" r 40
+
+step Genavie Callow
+  accept 1164
+
+step Level 29
+  tip The next quest needs level 29. Hunt whatever is nearby until you get there.
+  level 29
+
+step Fly to Tarren Mill
+  fly "Tarren Mill"
+
+step Novice Thaivand
+  zone Hillsbrad Foothills
+  accept 552
+
+step On to Helcular's Revenge
+  zone Alterac Mountains
+  goto 41.7,94.6 "Helcular's Revenge" r 40
+
+step Helcular's Revenge
+  tip The yetis' cave is in the west of the foothills, just up the slope. The rod can take around fifteen yetis.
+  collect 3708 quest 552.1
+
+step On to Tarren Mill
+  zone Hillsbrad Foothills
+  goto 63.9,19.7 "Tarren Mill" r 40
+
+step Novice Thaivand
+  turnin 552
+  accept 553
+
+step On to Helcular's Revenge
+  zone Alterac Mountains
+  goto 37.6,66.2 "Helcular's Revenge" r 40
+
+step Helcular's Revenge
+  tip Two flames burn at the yeti cave, the third up in the mountains. Helcular's grave is in Southshore's graveyard, so run in, plant the rod and leave.
+  interact 1770 quest 553.3
+
+step On to Helcular's Revenge
+  zone Hillsbrad Foothills
+  goto 43.9,28.1 "Helcular's Revenge" r 40
+
+step Helcular's Revenge
+  interact 1768 quest 553.1
+  interact 1769 quest 553.2
+
+step Helcular's Grave
+  tip Plant the rod on the grave in the churchyard south of town. Southshore's guards will come, so don't stay.
+  turnin 553 object 1767
+
+step Level 30
+  tip The next quest needs level 30. Hunt whatever is nearby until you get there.
+  level 30
+
+step Keeper Bel'varil
+  accept 556
+
+step Into Alterac Mountains
+  zone Alterac Mountains
+  goto 51.2,65.6 "Into Alterac Mountains" r 40
+
+step Stone Tokens
+  tip The shield guards outside Dalaran carry the tokens, about one in two. Stay out of the guards' captain's way.
+  collect 3714 x10 quest 556.1
+
+step Into Hillsbrad Foothills
+  zone Hillsbrad Foothills
+  goto 55.5,16.6 "Into Hillsbrad Foothills" r 40
+
+step Keeper Bel'varil
+  turnin 556
+  accept 557
+
+step Into Alterac Mountains
+  zone Alterac Mountains
+  goto 51.2,65.6 "Into Alterac Mountains" r 40
+
+step Bracers of Binding
+  tip The bound elementals stand just outside the walls of Dalaran.
+  collect 3715 x4 quest 557.1
+
+step Into Hillsbrad Foothills
+  zone Hillsbrad Foothills
+  goto 55.5,16.6 "Into Hillsbrad Foothills" r 40
+
+step Keeper Bel'varil and Magus Wordeen Voidglare
+  turnin 557
+  accept 93680
+  accept 544
+
+step Into Alterac Mountains
+  zone Alterac Mountains
+  goto 51.2,65.6 "Into Alterac Mountains" r 40
+
+step Prison Break In and Key to the City
+  tip Four wardens of the Lordamere camp, each with one gem.
+  tip The footlocker is in the same camp as the wardens.
+  collect 3691 quest 544.1
+  collect 3689 quest 544.2
+  collect 3690 quest 544.3
+  collect 279469 quest 93680.1
+  collect 3688 quest 544.4
+
+step Into Hillsbrad Foothills
+  zone Hillsbrad Foothills
+  goto 55.5,16.6 "Into Hillsbrad Foothills" r 40
+
+step Magus Wordeen Voidglare
+  turnin 544
+  turnin 93680
+  accept 545
+
+step Into Alterac Mountains
+  zone Alterac Mountains
+  goto 51.2,65.6 "Into Alterac Mountains" r 40
+
+step Dalaran Patrols
+  tip The patrols walk outside Dalaran's wall. Stop the summoners before they call help.
+  kill 2358 x6 quest 545.1
+  kill 2359 x8 quest 545.2
+
+step Into Hillsbrad Foothills
+  zone Hillsbrad Foothills
+  goto 55.5,16.6 "Into Hillsbrad Foothills" r 40
+
+step Magus Wordeen Voidglare and Krusk
+  turnin 545
+  accept 533
+
+step Henchman Valik
+  zone Alterac Mountains
+  accept 535
+
+step Valik
+  tip The drunk is in the camp right next to Valik.
+  collect 3703 quest 535.1
+
+step Henchman Valik
+  turnin 535
+
+step Infiltration
+  tip Any of the footpads around the ruins can carry the letter.
+  collect 3601 quest 533.1
+
+step Krusk and Tallow
+  zone Hillsbrad Foothills
+  turnin 533
+  accept 676
+
+step Into Arathi Highlands
+  zone Arathi Highlands
+  goto 20.3,29.7 "Into Arathi Highlands" r 40
+
+step The Hammer May Fall
+  tip The Boulderfist ogres camp in and around the caves west of the crossroads.
+  kill 2564 x10 quest 676.2
+  kill 2562 x8 quest 676.1
+
+step To Steal From Thieves
+  tip The Dabyrie family on their farm in the middle of the highlands.
+  collect 5832 quest 1164.2
+  collect 5830 quest 1164.1
+  collect 5831 quest 1164.3
+
+step Hammerfall flight master
+  getfp "Hammerfall"
+
+step Gor'mul
+  accept 655
+
+step Tor'gan
+  turnin 655
+
+step Drum Fel
+  turnin 676
+  accept 677
+
+step Call to Arms
+  tip Witherbark Village, in the south. Doctors first: they heal.
+  kill 2554 x10 quest 677.1
+
+step Call to Arms
+  kill 2556 x10 quest 677.2
+  kill 2555 x8 quest 677.3
+
+step Drum Fel
+  turnin 677
+
+step Fly to Tarren Mill
+  fly "Tarren Mill"
+
+step Krusk
+  zone Hillsbrad Foothills
+  accept 1361
+
+# ===========================================================================
+# Orgrimmar and Thunder Bluff
+# ===========================================================================
+
+step Fly to Undercity
+  label org
+  fly "Undercity"
+
+step Genavie Callow
+  zone Undercity
+  turnin 1164
+
+step The zeppelin to Orgrimmar
+  zone Tirisfal Glades
+  tip Ride the zeppelin across the sea.
+  goto 60.7,58.9 "The zeppelin to Orgrimmar" r 15
+
+step Off the zeppelin
+  zone Durotar
+  goto 50.8,13.5 "Off the zeppelin at Orgrimmar" r 25
+
+step To the Orgrimmar flight master
+  zone Orgrimmar
+  goto 45.3,63.8 "The flight master" r 15
+
+step Fly to Crossroads
+  fly "Crossroads"
+
+step On to Regthar Deathgate
+  zone The Barrens
+  goto 45.3,28.4 "Regthar Deathgate" r 40
+
+step Regthar Deathgate
+  turnin 1361
+  accept 1362
+
+step Korran
+  accept 1145
+
+step Fly to Orgrimmar
+  fly "Orgrimmar"
+
+step On to Belgrom Rockmaul
+  zone Orgrimmar
+  goto 75.2,34.2 "Belgrom Rockmaul" r 40
+
+step Belgrom Rockmaul
+  turnin 1145
+  accept 1146
+
+step Craven Drok
+  accept 1431
+
+step Keldran
+  turnin 1431
+  accept 1432
+
+# ===========================================================================
+# Desolace
+# ===========================================================================
+
+step To the Orgrimmar flight master
+  label des
+  goto 45.3,63.8 "The flight master" r 15
+
+step Fly to Sun Rock Retreat
+  fly "Sun Rock Retreat"
+
+step Into Desolace
+  zone Desolace
+  goto 53.4,5.5 "Into Desolace" r 40
+
+step Rackmore's Log
+  accept 6161 object 177787
+
+step Claim Rackmore's Treasure!
+  tip A real treasure hunt. One key comes from the crabs on the beach, the other from the naga, and the chest is on the island.
+  collect 15878 quest 6161.1
+
+step Claim Rackmore's Treasure!
+  collect 15881 quest 6161.2
+
+step Rackmore's Chest
+  turnin 6161 object 177786
+
+step Azore Aldamort
+  accept 5741
+
+step Sceptre of Light
+  tip The seer stands on top of the burning tower. The way up is full of warlocks.
+  collect 15750 quest 5741.1
+
+step Felgur Twocuts and Gurda Wildmane
+  turnin 1362
+  accept 93225
+  accept 1365
+
+step Takata Steelblade
+  turnin 1432
+  accept 1434
+
+step Extinguished Campfire
+  tip The cold campfire is by the road.
+  accept 79229 object 417353
+
+step On to Shadowprey Village
+  goto 21.6,74 "Shadowprey Village" r 30
+
+step Shadowprey Village flight master
+  getfp "Shadowprey Village"
+
+step Aka'rai
+  accept 97265
+
+step Mai'Lahii
+  accept 6142
+
+step Clam Bait
+  tip The clams lie on the sea bed. Come up for air between two.
+  collect 15924 x10 quest 6142.1
+
+step Azore Aldamort
+  turnin 5741
+
+step Bibbly F'utzbuckle
+  turnin 79229
+
+step Cork Gizelton
+  tip Cork stands at the caravan's northern stop.
+  accept 5821
+
+step Bodyguard for Hire
+  tip The caravan stops at the Kolkar village on its round, and may take a while to come. Guard it past the centaurs.
+  complete 5821 @67.17,56.62
+
+step Hate the Hatefury and Befouled by Satyr
+  tip One of each kind of satyr. Shadowstalkers hide, so wait for them to come to you.
+  tip The satyrs of Sargeron, in the north-east. The whole valley counts for two quests.
+  kill 4672 quest 97265.4
+  kill 4670 quest 97265.5
+  kill 4673 x7 quest 1434.3
+
+step Hate the Hatefury and Befouled by Satyr
+  kill 4671 quest 97265.1
+  kill 4670 x7 quest 1434.1
+  kill 4675 quest 97265.2
+  kill 4675 x7 quest 1434.4
+  kill 4674 quest 97265.3
+
+step Befouled by Satyr
+  kill 4672 x7 quest 1434.2
+
+step Khan Dez'hepah
+  tip Khan Dez'hepah moves between the Kolkar tents in the east.
+  collect 6066 quest 1365.1
+
+step Smeed Scrabblescrew
+  turnin 5821
+  accept 5561
+
+step Felgur Twocuts
+  turnin 1365
+  accept 1366
+
+step Takata Steelblade
+  turnin 1434
+
+step Kodo Roundup
+  tip Find an old kodo, use the kombobulator and walk it to Smeed. One kodo at a time.
+  kill 4700 x5 quest 5561.1
+
+step Centaur Bounty and Carved Centaur Totems
+  tip The Kolkar camps in the east. Not every centaur has both ears left.
+  tip The totems come from the same Kolkar.
+  collect 6067 x15 quest 1366.1
+  collect 254432 x5 quest 93225.1
+
+step Smeed Scrabblescrew
+  turnin 5561
+
+step Felgur Twocuts and Gurda Wildmane
+  turnin 1366
+  turnin 93225
+
+step Aka'rai
+  turnin 97265
+
+step Mai'Lahii
+  turnin 6142
+
+step Level 32
+  tip The next quest needs level 32. Hunt whatever is nearby until you get there.
+  level 32
+
+step Drulzegar Skraghook
+  accept 6143
+
+step Roon Wildmane
+  accept 5763
+
+step Other Fish to Fry
+  tip Naga along the northern coast and on the island.
+  kill 4712 x5 quest 6143.3
+  kill 4711 x7 quest 6143.2
+  kill 4714 x7 quest 6143.1
+
+step On to Shadowprey Village
+  goto 23.3,72.9 "Shadowprey Village" r 40
+
+step Drulzegar Skraghook
+  turnin 6143
+
+step Rigger Gizelton
+  tip Rigger waits at the caravan's southern stop.
+  accept 5943
+
+step Gizelton Caravan
+  tip The same caravan, on its way south. It waits at its camp before it sets off past the Mannoroc demons.
+  complete 5943 @55.69,67.79
+
+step Smeed Scrabblescrew
+  turnin 5943
+
+step Level 33
+  tip The next quest needs level 33. Hunt whatever is nearby until you get there.
+  level 33
+
+step Bibbly F'utzbuckle
+  accept 5501
+
+step Bone Collector
+  tip The bones lie all over the kodo graveyard.
+  collect 13703 x10 quest 5501.1
+
+step Bibbly F'utzbuckle
+  turnin 5501
+  accept 79235
+
+# ===========================================================================
+# Back to the Flats
+# ===========================================================================
+
+step To the Thunder Bluff flight master
+  label fl2
+  zone Thunder Bluff
+  goto 46.7,49.9 "The flight master" r 15
+
+step Fly to Freewind Post
+  fly "Freewind Post"
+
+step On to Dorn Plainstalker
+  zone Thousand Needles
+  goto 54,41.5 "Dorn Plainstalker" r 40
+
+step Dorn Plainstalker
+  accept 1150
+
+step Moktar Krin
+  turnin 1146
+  accept 1147
+
+step The Swarm Grows and Parts of the Swarm
+  tip The silithid hive in the south-west of the flats. Searchers are outside, the others down in the tunnels.
+  tip Any silithid can drop the cracked carapace that starts this.
+  tip The same silithid carry all of it.
+  kill 4131 x5 quest 1147.3
+  kill 4130 x5 quest 1147.1
+  collect 5877 @69.9,85.7
+  accept 1148 item 5877
+  collect 5855 quest 1148.1
+  collect 5854 x5 quest 1148.2
+  collect 5853 x3 quest 1148.3
+  kill 4133 x5 quest 1147.2
+
+step Kravel Koalbeard
+  accept 1111
+
+step Pozzik
+  accept 1176
+
+step Load Lightening
+  tip Vultures circle the northern flats.
+  collect 5848 x10 quest 1176.1
+
+step Pozzik
+  turnin 1176
+  accept 1178
+
+step Trackmaster Zherin
+  accept 1175
+
+step A Bump in the Road
+  tip Basilisks, in three kinds: the young ones close to the raceway, the gazers in the far south.
+  kill 4151 x10 quest 1175.2
+  kill 4150 x6 quest 1175.3
+
+step To the Freewind Post flight master
+  goto 45,49.1 "The flight master" r 15
+
+step Fly to Ratchet
+  fly "Ratchet"
+
+step Gazlowe
+  zone The Barrens
+  turnin 1178
+  accept 1180
+
+step Wharfmaster Dizzywig
+  turnin 1111
+  accept 1112
+
+step Fly to Freewind Post
+  fly "Freewind Post"
+
+step On to Test of Endurance
+  zone Thousand Needles
+  goto 26.8,55.4 "Test of Endurance" r 40
+
+step Test of Endurance
+  tip Grenka is the harpy queen of the Roost, up among the nests.
+  collect 5843 quest 1150.1
+
+step Dorn Plainstalker
+  turnin 1150
+
+step Moktar Krin
+  turnin 1147
+
+step A Bump in the Road
+  kill 4147 x10 quest 1175.1
+
+step Kravel Koalbeard and Fizzle Brassbolts
+  turnin 1112
+  accept 1114
+  turnin 1114
+  accept 1115
+
+step Trackmaster Zherin
+  turnin 1175
+
+# ===========================================================================
+# Dustwallow Marsh
+# ===========================================================================
+
+step Into The Barrens
+  label dus
+  zone The Barrens
+  goto 44.2,91.2 "Into The Barrens" r 40
+
+step Into Dustwallow Marsh
+  zone Dustwallow Marsh
+  goto 30,47.1 "Into Dustwallow Marsh" r 40
+
+step Brackenwall Village flight master
+  getfp "Brackenwall Village"
+
+step Nazeer Bloodpike
+  accept 1201
+
+step On to Hoofprints
+  zone The Barrens
+  goto 50.9,78.7 "Hoofprints" r 40
+
+step Hoofprints and Black Shield
+  tip The hoofprints are on the burnt ground by the Shady Rest Inn.
+  tip The shield hangs in what is left of the inn.
+  tip The badge lies at the inn too.
+  accept 1268 object 21015
+  accept 1251 object 20992
+  accept 1269 object 21042
+
+step On to Brackenwall Village
+  zone Dustwallow Marsh
+  goto 36.4,31.9 "Brackenwall Village" r 40
+
+step Krog and Do'gol
+  turnin 1269
+  turnin 1251
+  turnin 1268
+  accept 1321
+  turnin 1321
+  accept 1322
+
+step Loose Dirt
+  tip The dirt is right beside Jarl's hut. It hides two things.
+  accept 1238 object 20985
+
+step Theramore Spies and The Black Shield
+  tip The spies sneak around Brackenwall itself. Watch for shapes between the trees.
+  tip Spiders, all around the south of the marsh. Expect around fifteen.
+  kill 4834 x9 quest 1201.1
+  collect 5959 x6 quest 1322.1
+
+step Nazeer Bloodpike
+  turnin 1201
+  accept 1202
+  turnin 1238
+
+step Ogron
+  accept 1273
+
+step Questioning Reethe
+  tip Reethe is on the road east of Brackenwall. Beat him and he talks.
+  talk 4980 quest 1273.1
+
+step On to The Theramore Docks
+  goto 71.5,51.2 "The Theramore Docks" r 40
+
+step The Theramore Docks
+  tip Swim around to Theramore's docks. The papers are in the captain's locker, and the guards are far too strong to fight.
+  collect 5882 quest 1202.1
+
+step Loose Dirt
+  accept 1239 object 20985
+
+step Do'gol and Krog
+  turnin 1322
+  accept 1323
+  turnin 1273
+  turnin 1323
+
+step Nazeer Bloodpike
+  turnin 1239
+  accept 1240
+  turnin 1202
+
+step Fly to Crossroads
+  fly "Crossroads"
+
+step Korran
+  zone The Barrens
+  turnin 1148
+  accept 1184
+
+# ===========================================================================
+# Stranglethorn Vale
+# ===========================================================================
+
+step Fly to Orgrimmar
+  label stv
+  fly "Orgrimmar"
+
+step On to Belgrom Rockmaul
+  zone Orgrimmar
+  goto 75.2,34.2 "Belgrom Rockmaul" r 40
+
+step Belgrom Rockmaul
+  turnin 1184
+
+step To the Orgrimmar flight master
+  goto 45.3,63.8 "The flight master" r 15
+
+step Fly to Ratchet
+  fly "Ratchet"
+
+step The boat to Booty Bay
+  zone The Barrens
+  tip Ride the boat across the sea.
+  goto 63.8,38.8 "The boat to Booty Bay" r 15
+
+step Off the boat
+  zone Stranglethorn Vale
+  goto 25.7,73.1 "Off the boat at Booty Bay" r 25
+
+step Booty Bay flight master
+  getfp "Booty Bay"
+
+step Wharfmaster Lozgil
+  turnin 1180
+  accept 1181
+
+step Booty Bay
+  turnin 1181
+  accept 1182
+  accept 201
+  turnin 79235
+  accept 79236
+  accept 605
+
+step Drizzlik
+  accept 575
+
+step On to Grom'gol
+  goto 32.5,29.3 "Grom'gol" r 30
+
+step Grom'gol flight master
+  getfp "Grom'gol"
+
+step Grom'gol
+  accept 568
+  accept 97453
+  accept 629
+
+step The Vile Reef
+  tip The tablets are under water, out on the reef. Murlocs guard them.
+  collect 4094 quest 629.1
+
+step Nimboya and Kin'weelay
+  accept 638
+  turnin 629
+  accept 95748
+
+step The Defense of Grom'gol
+  tip The same raptors Hemet wants.
+  kill 686 x15 quest 568.1
+
+step Barnil Stonepot and Hemet Nesingwary
+  accept 583
+  turnin 583
+  accept 185
+  accept 190
+
+step Tiger Mastery
+  tip Young tigers, right around the camp.
+  kill 681 x10 quest 185.1
+
+step Supply and Demand and Panther Mastery
+  tip Crocolisks, in the river by the camp.
+  tip Young panthers, on the east side of the camp.
+  collect 4053 x2 quest 575.1
+  kill 683 x10 quest 190.1
+
+step Hemet Nesingwary and Ajeck Rouack
+  accept 194
+  turnin 5762
+  turnin 185
+  accept 186
+  turnin 190
+  accept 191
+
+step Thoroughly Scavenged Supplies
+  tip The supplies stand on the shore, close to Nesingwary's camp.
+  accept 97328 object 661516
+
+step Raptor Mastery
+  tip Raptors on the slope north-west of the camp.
+  kill 685 x10 quest 194.1
+
+step Zimmix Sputterspark
+  accept 97329
+
+step Where's the Key?
+  tip Any Bloodscalp around the goblin's cage can carry the key.
+  collect 277957 quest 97329.1
+
+step Zimmix Sputterspark
+  turnin 97329
+  accept 97331
+
+step Zimmix's Great Escape
+  tip Get Zimmix out of the troll camp.
+  complete 97331 @26.8,11.4
+
+step The Gurubashi Legends of Old and Anything of Value
+  tip The book is in the sunken ruins off the northern coast.
+  tip The stolen cargo stands in the same camp.
+  collect 2007 quest 95748.1
+  collect 277953 x8 quest 97328.1
+
+step Tiger Mastery and Panther Mastery
+  tip Grown tigers now, on the west side of the river.
+  tip Panthers now, in the hills to the west.
+  kill 682 x10 quest 186.1
+  kill 736 x10 quest 191.1
+
+step Sir S. J. Erlgadin and Ajeck Rouack
+  turnin 191
+  accept 192
+  turnin 186
+  accept 187
+
+step Investigate the Camp
+  tip The hunters you are looking for camp in the far north.
+  complete 201 @35.65,10.59
+
+step Hemet Nesingwary
+  turnin 194
+  turnin 5763
+  accept 195
+
+step Wendel Mathers
+  tip Wendel is locked up beside Kurzen's camp.
+  accept 97047
+
+step The Cook in the Cage
+  tip Kurzen's camp is in the north-east. The colonel is at the bottom of his cave.
+  collect 216616 quest 97047.1
+  collect 216617 quest 97047.2
+
+step Wendel Mathers
+  turnin 97047
+  accept 97048
+
+step Panther Mastery
+  tip These are the dark ones, in the jungle east of Grom'gol. They stealth.
+  kill 684 x10 quest 192.1
+
+step Goblin Sponsorship
+  tip The blueprints are in a footlocker in the Venture camp on the lake.
+  collect 5852 quest 1182.1
+
+step Raptor Mastery and Tiger Mastery
+  tip Lashtails run between the camp and Grom'gol. Aggro'gosh wants them too.
+  tip The old tigers hunt a little further south.
+  kill 686 x10 quest 195.1
+  kill 1085 x10 quest 187.1
+
+step Weed Whacked
+  tip The weeds grow right around Grom'gol.
+  kill 269175 x6 quest 97453.1
+
+step Kin'weelay and Commander Aggro'gosh
+  turnin 95748
+  accept 95770
+  turnin 568
+  accept 569
+  accept 95773
+
+step Far Seer Mok'thardin
+  accept 570
+
+step Enemies in the Water and Locating the Lost City
+  tip Naga, along the coast by the ruins. Nearly three kills for each trident.
+  tip The old city lies under the sea. Finding its gate is enough, you don't go in.
+  collect 270305 x10 quest 95773.1
+  complete 95770 @22.07,27.47
+
+step Singing Blue Shards
+  tip Basilisks, in the hills along the east of the jungle. Expect around twenty-five.
+  collect 3918 x10 quest 605.1
+
+step Ajeck Rouack and Sir S. J. Erlgadin
+  turnin 187
+  accept 188
+  turnin 192
+
+step Tiger Mastery
+  tip Sin'Dall is the mother of them all, on a small hill south of the camp. Her cubs defend her.
+  collect 3879 quest 188.1
+
+step Ajeck Rouack and Hemet Nesingwary
+  turnin 188
+  turnin 195
+
+step The Defense of Grom'gol and Mok'thardin's Enchantment
+  tip The ogres' hill, just east of Grom'gol. Two levels of caves.
+  tip Shadowmaw panthers carry the claws, and a tigress near them the fang.
+  kill 1142 x10 quest 569.1
+  kill 1144 x5 quest 569.2
+  collect 3838 x8 quest 570.1
+  collect 3839 quest 570.2
+
+step Grom'gol
+  turnin 97453
+  turnin 570
+  turnin 95773
+  turnin 569
+
+step Kin'weelay
+  turnin 95770
+  turnin 1240
+
+step Fly to Booty Bay
+  fly "Booty Bay"
+
+step Drizzlik and Captain Aransas
+  turnin 575
+  turnin 97048
+
+step Cherry for Your Thoughts?
+  collect 4600 quest 79236.1 @27.04,77.17
+
+step Booty Bay
+  turnin 79236
+  accept 79242
+  turnin 1115
+  turnin 201
+  turnin 605
+  turnin 1182
+
+step Wharfmaster Lozgil
+  turnin 97328
+  turnin 97331
+
+# ===========================================================================
+# The Swamp of Sorrows
+# ===========================================================================
+
+step Fly to Grom'gol
+  label swa
+  fly "Grom'gol"
+
+step Into Duskwood
+  zone Duskwood
+  goto 44.5,87.5 "Into Duskwood" r 40
+
+step Into Deadwind Pass
+  zone Deadwind Pass
+  goto 33.1,36 "Into Deadwind Pass" r 40
+
+step Into Swamp of Sorrows
+  zone Swamp of Sorrows
+  goto 5.8,60.8 "Into Swamp of Sorrows" r 40
+
+step Pelluk and Magtoor
+  accept 93430
+  accept 1389
+  accept 93429
+
+step Stonard flight master
+  getfp "Stonard"
+
+step Dar
+  accept 698
+
+step Helgrum the Swift
+  accept 1418
+
+step Lack of Surplus
+  tip Crocolisks, in the water north of Stonard.
+  collect 6169 x8 quest 698.1
+
+step Tok'Kar
+  turnin 698
+
+step Galen Goodward
+  tip Galen is in a cage in the Fallow Sanctuary.
+  accept 1393
+
+step Galen's Escape
+  tip Galen sits in a cage in the middle of the village. Clear a way out before you open it.
+  complete 1393 @53.08,29.55
+
+step Draenethyst Crystals and Blood of My Blood
+  tip The crystals stand in the Fallow Sanctuary, among the Lost Ones.
+  tip The Lost Ones of the same village.
+  tip The fishermen stand along the water.
+  collect 6071 x6 quest 1389.1
+  kill 759 x10 quest 93429.1
+  collect 258530 quest 93430.1
+  collect 6196 @54.9,34.1
+  accept 1392 item 6196
+
+step Galen's Strongbox
+  turnin 1393 object 32569
+
+step Pelluk and Magtoor
+  turnin 93430
+  turnin 1389
+  turnin 1392
+  turnin 93429
+
+# ===========================================================================
+# The Badlands
+# ===========================================================================
+
+step Into Riverglades
+  label bad
+  zone Riverglades
+  goto 54.2,90.3 "Into Riverglades" r 40
+
+step Into Badlands
+  zone Badlands
+  goto 55,93 "Into Badlands" r 40
+
+step On to Kargath
+  goto 4.1,44.9 "Kargath" r 30
+
+step Kargath flight master
+  getfp "Kargath"
+
+step Mus'hale
+  accept 97663
+
+step Neeka Bloodscar
+  accept 1419
+
+step Supplies and Studies
+  tip The ogres took the supplies. The two stones are in the same ruins.
+  collect 278515 quest 97663.1
+
+step Rigglefuzz
+  accept 703
+
+step Barbecued Buzzard Wings
+  tip Buzzards, over the same ground.
+  collect 3404 x4 quest 703.1
+
+step Rigglefuzz
+  turnin 703
+
+step Supplies and Studies
+  interact 668003 quest 97663.2
+  interact 668004 quest 97663.3
+
+step Coyote Thieves
+  tip Coyotes, all over the western Badlands. Most carry more than one jawbone's worth, so it goes quickly.
+  collect 6166 x30 quest 1419.1
+
+step Neeka Bloodscar
+  turnin 1419
+  turnin 1418
+  accept 1420
+
+step Mus'hale
+  turnin 97663
+
+# ===========================================================================
+# Arathi Highlands
+# ===========================================================================
+
+step Fly to Hammerfall
+  label ara
+  fly "Hammerfall"
+
+step Zengu and Drum Fel
+  zone Arathi Highlands
+  turnin 638
+  accept 678
+
+step Doctor Gregory Victor
+  accept 97539
+
+step Silky Sutures
+  tip Spiders, in the west of the highlands.
+  collect 278225 x12 quest 97539.1
+
+step Doctor Gregory Victor
+  turnin 97539
+  accept 92519
+
+step Ward Restocking
+  tip The tonics stand in one of a few places around the Witherbark village.
+  collect 278462 quest 92519.1
+
+step Lolo the Lookout and Shakes O'Breen
+  accept 663
+  turnin 663
+  accept 662
+
+step Captain Steelgut and Professor Phizzlethorpe
+  accept 664
+  accept 665
+
+step Sunken Treasure
+  tip Phizzlethorpe goes for a swim, and things come for him. Stay on the beach beside him.
+  complete 665 @33.87,80.6
+
+step Doctor Draxlegauge
+  turnin 665
+  accept 666
+
+step Sunken Treasure and Deep Sea Salvage
+  tip The gems lie on the sea bed, around the sunken ship. Wear the goggles to see them.
+  tip Four papers, in two sunken ships.
+  tip Naga, out by the wrecks.
+  collect 4492 x10 quest 666.1
+  collect 4488 quest 662.3
+  collect 4490 quest 662.4
+  kill 2595 x10 quest 664.1
+  kill 2596 x3 quest 664.2
+  collect 4487 quest 662.1
+  collect 4489 quest 662.2
+
+step Doctor Draxlegauge and Captain Steelgut
+  turnin 666
+  turnin 664
+  accept 668
+  turnin 662
+
+step Shakes O'Breen
+  turnin 668
+  accept 669
+
+step Call to Arms
+  tip The brutes hold the Boulderfist Hall in the south.
+  kill 2566 x10 quest 678.1
+  kill 2567 x4 quest 678.2
+
+step No Honor Among Thieves
+  tip Illari waits on the far eastern shore. One fight, and the loot is yours.
+  kill 215655 quest 79242.1
+
+step Illari's Loot Cache
+  turnin 79242 object 418855
+
+step Doctor Gregory Victor
+  turnin 92519
+
+step Drum Fel
+  turnin 678
+
+step Fly to Tarren Mill
+  fly "Tarren Mill"
+
+step Krusk and WANTED
+  zone Hillsbrad Foothills
+  accept 503
+  accept 566 object 1763
+
+step On to Gol'dir
+  zone Alterac Mountains
+  goto 60.8,43.6 "Gol'dir" r 40
+
+step Gol'dir
+  tip Gol'dir is held below the ogre ruins. One of the jailors carries the key.
+  collect 3704 quest 503.1
+  complete 503 @60.8,43.6
+
+step Gol'dir
+  turnin 503
+
+step WANTED: Baron Vardus
+  tip Vardus moves between a few Syndicate camps in the north. Check them one by one.
+  collect 3626 quest 566.1
+
+step Gol'dir
+  accept 506
+
+step On to Tarren Mill
+  zone Hillsbrad Foothills
+  goto 63.2,20.7 "Tarren Mill" r 40
+
+step Krusk and High Executor Darthalia
+  turnin 506
+  accept 507
+  turnin 566
+
+step Into Alterac Mountains
+  zone Alterac Mountains
+  goto 51.2,65.6 "Into Alterac Mountains" r 40
+
+step Lord Aliden Perenolde
+  tip Aliden Perenolde lives in the mansion in the north. His mistress is upstairs, and she has a story to tell.
+  kill 2423 quest 507.1
+
+step Elysa
+  turnin 507
+  accept 508
+
+step To the Undercity flight master
+  zone Undercity
+  goto 63.1,48.3 "The flight master" r 15
+
+step Fly to Tarren Mill
+  fly "Tarren Mill"
+
+step Krusk
+  zone Hillsbrad Foothills
+  turnin 508
+
+# ===========================================================================
+# Rog'mar in the Riverglades
+# ===========================================================================
+
+step Fly to Kargath
+  label riv
+  fly "Kargath"
+
+step Into Riverglades
+  zone Riverglades
+  goto 30.5,35.5 "Into Riverglades" r 40
+
+step Krom'rosh
+  accept 93787
+  accept 93786
+
+step Sleebo Fizzlespout
+  accept 96063
+
+step Gaseous Gold
+  tip The vents bubble in the marsh south of the workshop.
+  collect 272004 x8 quest 96063.1
+
+step Food for the Taking and A Message in Blood
+  tip The satchels hang around the same farm.
+  tip The farmhands work the fields south-west of Rog'mar. Pull them away from each other.
+  collect 262640 x6 quest 93787.1
+  kill 256383 x12 quest 93786.1
+
+step Krom'rosh and Gorg
+  turnin 93786
+  turnin 93787
+  accept 94480
+  accept 94483
+  turnin 94480
+  accept 94481
+
+step A Serving of Strength
+  tip A lesson for the trainees on the practice ground. They give up before they die.
+  kill 256749 x8 quest 94481.1
+
+step Sleebo Fizzlespout
+  turnin 96063
+  accept 96067
+
+step Rock 'em and Sock 'em
+  tip The machine stands next to Sleebo. One fight.
+  kill 263369 quest 96067.1
+
+step Sleebo Fizzlespout
+  turnin 96067
+
+step Show Them How It's Done
+  tip The Farholde camp lies down the river. Priests first: they heal.
+  kill 257926 x12 quest 94483.2
+  kill 270667 x8 quest 94483.1
+
+step Krom'rosh and Gorg
+  turnin 94483
+  turnin 94481
+
+# ===========================================================================
+# Booty Bay
+# ===========================================================================
+
+step Into Swamp of Sorrows
+  label bay
+  zone Swamp of Sorrows
+  goto 55,93 "Into Swamp of Sorrows" r 40
+
+step Helgrum the Swift
+  turnin 1420
+
+step Fly to Booty Bay
+  fly "Booty Bay"
+
+step Drizzlik and "Sea Wolf" MacKinley
+  zone Stranglethorn Vale
+  accept 577
+  accept 606
+
+step First Mate Crazz
+  accept 595
+
+step Fly to Grom'gol
+  fly "Grom'gol"
+
+step Hemet Nesingwary
+  accept 196
+
+step Some Assembly Required
+  tip The bigger crocolisks, further down the river.
+  collect 4104 x5 quest 577.1
+
+step Raptor Mastery
+  tip Jungle stalkers, in the south-west of the jungle.
+  kill 687 x10 quest 196.1
+
+step Scaring Shaky
+  tip Gorillas, in the hills north of town. Expect around fifteen for the five giblets.
+  collect 3919 x5 quest 606.1
+
+step Bloodsail Correspondence
+  turnin 595 object 2083
+  accept 597 object 2083
+
+step "Shaky" Phillipe
+  turnin 606
+  accept 607
+
+step Booty Bay
+  turnin 597
+  accept 576
+  accept 599
+  turnin 607
+
+step Fleet Master Seahorn
+  turnin 669
+  turnin 599
+  accept 604
+
+step The Bloodsail Buccaneers and Keep An Eye Out
+  tip Two camps along the shore, and three ships. The charts and the orders lie in the camps.
+  tip One of the Bloodsail has Dizzy's eye. The papers are in the same camp.
+  kill 1563 x10 quest 604.1
+  collect 3920 quest 604.2
+  collect 3921 quest 604.3
+  collect 3897 quest 576.1
+
+step Drizzlik
+  turnin 577
+
+step Dizzy One-Eye
+  turnin 576
+
+step Fleet Master Seahorn
+  turnin 604
+
+step Fly to Grom'gol
+  fly "Grom'gol"
+
+step Hemet Nesingwary
+  turnin 196
+
+step Before you go on
+  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
+  tip Polestar's guides don't leave out the collecting quests. Skip any quest you don't like the look of.
+  task "I know how to go on"

@@ -16,7 +16,7 @@ con Slower than the solo route
 faction Horde
 race Orc, Troll, Tauren, Undead
 levels 11-25
-next forever/horde/07-ashenvale
+next forever-trails/fun-horde-2
 zone The Barrens
 
 step Where to start
@@ -522,8 +522,8 @@ step Muglash and Vorsha
   kill 12940 quest 6641.1
   turnin 6641
 
-step Before you go on
+step On to part two
   zone Ashenvale
-  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
-  tip Want dungeons later? Pick "Dungeons on the way" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
+  tip Part two goes on from right here, to level 40. A window offers it when this one ends: click Start. It opens in this same tab.
+  tip Want dungeons later? Pick "Dungeons on the way" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. Its stops follow Polestar's route, so until level 40 go by its levels and do a stop when you pass that place.
   task "I know how to go on"

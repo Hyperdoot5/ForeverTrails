@@ -19,6 +19,7 @@ A Horde leveling route for Orc, Troll, Tauren and Undead characters from
 level 1 to 25, in Kalimdor. Pick your race's starting guide; it leads into
 one shared guide for every race. At level 25 the shared guide hands over to
 Polestar's own Horde guides (Ashenvale onward), which take you to level 60.
+The fun and group routes go on to level 40 before they do the same.
 
 | Guide | Levels | Where |
 |---|---|---|
@@ -30,6 +31,8 @@ Polestar's own Horde guides (Ashenvale onward), which take you to level 60.
 | Durotar, Mulgore and Tirisfal Glades, the fun way | 1-12 | Race starts with little collecting, for the fun and group guides |
 | Forever Trails: Horde, the fun way | 11-25 | Stories, escorts and named enemies (see Fun and group) |
 | Forever Trails: Horde with friends | 11-25 | For two to five friends (see Fun and group) |
+| Forever Trails: Horde, the fun way, part two | 25-40 | Ashenvale to Booty Bay, with stops in both continents |
+| Forever Trails: Horde with friends, part two | 25-40 | The same zones for two to five friends |
 | Dungeons on the way | 30-59 | A companion for a second tab (see Dungeons) |
 | Polestar's own Horde guides | 25-60 | Not part of this addon: the shared guide's `next` leads into them |
 
@@ -51,16 +54,18 @@ instead.
 ## Fun and group
 
 Start with your race's "the fun way" guide. At its end, choose the fun route
-or the one with friends. Both hand over to Polestar's solo guides at 25.
+or the one with friends. Each has a part two from 25 to 40, offered when part
+one ends. After that, Polestar's solo guides take over.
 
 - **The fun way** is for one player and works in a group too. It leaves out
-  quests that need more than about five extra kills because of drop luck,
-  apart from a few that open a whole story. In Polestar's simulator it takes
+  quests that need more than about five extra kills because of drop luck (about
+  twenty from level 25 on), apart from a few that open a whole story. In Polestar's simulator it takes
   up to half an hour longer to 25 than the solo route.
 - **With friends** is for two to five. It leans on kills that count for the
   whole group, escorts and elites, and cuts most collecting. Meet at the
   Crossroads around level 11; Ragefire Chasm, Wailing Caverns and Blackfathom
-  Deeps follow. Dungeons want five players; they and the elites can be skipped.
+  Deeps follow, then Razorfen Kraul, Gnomeregan and the Scarlet Monastery in
+  part two. Dungeons want five players; they and the elites can be skipped.
 
 ## Dungeons
 
@@ -85,12 +90,15 @@ the gear and the company, not for speed.
 
 ## Switching guides
 
-- **At 25** our route ends at Zoram'gar Outpost and Polestar's own guides go
-  on to 60. When a leveling guide ends, a window offers the next one: click
+- **At 25** the solo route ends at Zoram'gar Outpost and Polestar's own guides
+  go on to 60. The fun and group routes do this at 40. When a leveling guide ends, a window offers the next one: click
   Start and it loads in the same tab. To skip the window, set "When a leveling
   guide ends" to "Continue automatically" in Polestar's settings.
 - **For dungeons from 30 on,** pick "Dungeons on the way" in the guide
   menu, under Community guides, Forever Trails, and click "Open in new tab".
+- **On the fun and group routes,** the dungeon guide's places come in another
+  order until level 40, because it follows Polestar's route. Go by its levels,
+  and do a stop when you pass that place.
 - **Back and forth.** Play your leveling guide. Every stop in the dungeon
   guide starts with a "Next" step that names the level and the place where
   your leveling guide should be. When you are there, switch tabs, tick that
