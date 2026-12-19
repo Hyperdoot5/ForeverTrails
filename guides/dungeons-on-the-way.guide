@@ -1,0 +1,874 @@
+# Forever Trails: the dungeons the leveling route passes, levels 30 to 59.
+# Quests, givers and places from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The text is our own.
+#
+# A companion for a second tab, beside Polestar's Horde guides from Ashenvale
+# on. Only dungeons in or next to the zone the route is in at that level, and
+# only quests from places the route goes to anyway.
+
+guide forever-trails/dungeons-on-the-way
+title Dungeons on the way 30-59
+category Dungeons
+faction Horde
+levels 30-59
+zone Arathi Highlands
+
+step How to use this guide
+  tip Keep your leveling guide in the first tab and this one in a second. Each stop waits for the level at which your route is in that place.
+  tip Every dungeon here is optional. Skip any you don't want or have no group for: your leveling guide doesn't need them. Each run says roughly how much time it adds.
+  tip Quests you never picked up are passed on their own.
+  level 30
+
+# Hammerfall, about level 30
+
+step Next: Hammerfall
+  tip The leveling route is in the Arathi Highlands now.
+  level 30
+
+step Zaruk
+  zone Arathi Highlands
+  accept 95663
+
+# Dungeon: Excavation Site: Wetlands (26-33), about level 30
+
+step Next: Excavation Site: Wetlands
+  tip Optional: by our estimate this run takes about an hour longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip Ride south over the Thandol Span into the Wetlands; the dig is in the middle of the zone. The agent by the entrance has the quest.
+  level 30
+
+step Deathstalker Agent
+  zone Wetlands
+  when onquest 95663
+  turnin 95663
+
+step Deathstalker Agent
+  zone Wetlands
+  when turnedin 95663
+  accept 95682
+
+step Excavation Site: Wetlands
+  zone Wetlands
+  tip A dungeon for a group of five, levels 26 to 33. No group, or not in the mood? Skip it.
+  enter "Excavation Site: Wetlands" @50.7,61.1
+
+step Excavation Site: Wetlands: Open the Maw
+  zone Wetlands
+  when onquest 95682
+  complete 95682 @50.7,61.1
+
+step Deathstalker Agent
+  zone Wetlands
+  when complete 95682
+  turnin 95682
+
+# Undercity, about level 30
+
+step Next: Undercity
+  tip For Razorfen Kraul, when the route stops in the Undercity.
+  level 30
+
+step Master Apothecary Faranell
+  zone Undercity
+  accept 1109
+
+# Booty Bay, about level 33
+
+step Next: Booty Bay
+  tip For the Drowned City, when the route stops in Booty Bay.
+  level 33
+
+step Krazek
+  zone Stranglethorn Vale
+  accept 95789
+
+step Krazek
+  zone Stranglethorn Vale
+  accept 95791
+
+# Dungeon: Razorfen Kraul (29-38), about level 33
+
+step Next: Razorfen Kraul
+  tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in the southern Barrens now, and the entrance is at the very south of the zone. Willix inside wants an escort out.
+  level 33
+
+step Razorfen Kraul
+  zone The Barrens
+  tip A dungeon for a group of five, levels 29 to 38. No group, or not in the mood? Skip it.
+  enter "Razorfen Kraul" @42.5,90
+
+step Razorfen Kraul: Going, Going, Guano!
+  zone The Barrens
+  when onquest 1109
+  complete 1109 @42.5,90
+
+step Razorfen Kraul: Willix the Importer
+  zone The Barrens
+  when onquest 1144
+  complete 1144 @42.5,90
+
+step Razorfen Kraul: Willix the Importer
+  zone The Barrens
+  when complete 1144
+  turnin 1144 @42.5,90
+
+# Thunder Bluff, about level 35
+
+step Next: Thunder Bluff
+  tip For the Scarlet Monastery and Razorfen Downs, when the route stops in Thunder Bluff. Sutara is below the city, in Mulgore.
+  level 35
+
+step Sage Truthseeker
+  zone Thunder Bluff
+  accept 1049
+
+step Sutara Plainstalker
+  zone Mulgore
+  accept 97196
+
+# Undercity, about level 35
+
+step Next: Undercity
+  tip For Dalaran and Uldaman.
+  level 35
+
+step Master Apothecary Faranell
+  zone Undercity
+  when complete 1109
+  turnin 1109
+
+step Varimathras
+  zone Undercity
+  when onquest 6522
+  turnin 6522
+
+step Doctor Martin Felben
+  zone Undercity
+  accept 96988
+
+step Patrick Garrett
+  zone Undercity
+  accept 2342
+
+# Dungeon: City of Dalaran (28-35), about level 35
+
+step Next: City of Dalaran
+  tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in Hillsbrad and Alterac now. Melisara is in the ruins by the lake; the entrance is in the west of Alterac.
+  level 35
+
+step Melisara
+  zone Alterac Mountains
+  accept 96986
+
+step City of Dalaran
+  zone Alterac Mountains
+  tip A dungeon for a group of five, levels 28 to 35. No group, or not in the mood? Skip it.
+  enter "City of Dalaran" @8.8,59.6
+
+step City of Dalaran: The Grave Knight
+  zone Alterac Mountains
+  when onquest 96986
+  complete 96986 @8.8,59.6
+
+step City of Dalaran: Source of Power
+  zone Alterac Mountains
+  when onquest 96988
+  complete 96988 @8.8,59.6
+
+step City of Dalaran: Opportunistic Education
+  zone Alterac Mountains
+  when onquest 96987
+  complete 96987 @8.8,59.6
+
+step City of Dalaran: Opportunistic Education
+  zone Alterac Mountains
+  when complete 96987
+  turnin 96987 @8.8,59.6
+
+step Melisara
+  zone Alterac Mountains
+  when complete 96986
+  turnin 96986
+
+# Dungeon: The Drowned City (35-42), about level 37
+
+step Next: The Drowned City
+  tip Optional: by our estimate this run takes half an hour or more longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is back in Stranglethorn. Do the Brinescale quests there first: Kin'weelay and Aggro'gosh only ask about the city after them.
+  level 37
+
+step Kin'weelay
+  zone Stranglethorn Vale
+  when turnedin 95770
+  accept 95775
+
+step Commander Aggro'gosh
+  zone Stranglethorn Vale
+  when turnedin 95770
+  when turnedin 95773
+  accept 95776
+
+step The Drowned City
+  zone Stranglethorn Vale
+  tip A dungeon for a group of five, levels 35 to 42. No group, or not in the mood? Skip it.
+  goto 21.6,27.7 "The entrance to The Drowned City" r 25
+
+step The Drowned City: The Drowned City
+  zone Stranglethorn Vale
+  when onquest 95775
+  complete 95775 @21.6,27.7
+
+step The Drowned City: The Only Good Brinescale...
+  zone Stranglethorn Vale
+  when onquest 95776
+  complete 95776 @21.6,27.7
+
+step The Drowned City: Shady Saltseers
+  zone Stranglethorn Vale
+  when onquest 95789
+  complete 95789 @21.6,27.7
+
+step The Drowned City: The Saltseer Captain
+  zone Stranglethorn Vale
+  when onquest 95791
+  complete 95791 @21.6,27.7
+
+step Kin'weelay
+  zone Stranglethorn Vale
+  when complete 95775
+  turnin 95775
+
+step Commander Aggro'gosh
+  zone Stranglethorn Vale
+  when complete 95776
+  turnin 95776
+
+step Krazek
+  zone Stranglethorn Vale
+  when complete 95789
+  turnin 95789
+
+step Krazek
+  zone Stranglethorn Vale
+  when complete 95791
+  turnin 95791
+
+# Orgrimmar, about level 40
+
+step Next: Orgrimmar
+  tip For Uldaman, when the route stops in Orgrimmar.
+  level 40
+
+step Dran Droffers
+  zone Orgrimmar
+  accept 2283
+
+# Dungeon: Krol'dok Stronghold (40-47), about level 41
+
+step Next: Krol'dok Stronghold
+  tip Optional: by our estimate this run takes about an hour longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in the Riverglades now. The moulding Kreza wants is found inside.
+  level 41
+
+step Krol'dok Stronghold
+  zone map 2548
+  tip A dungeon for a group of five, levels 40 to 47. No group, or not in the mood? Skip it.
+  enter "Krol'dok Stronghold" @37.5,38.2
+
+step Kreza Darkthorn
+  zone map 2548
+  when onquest 94973
+  turnin 94973
+
+# Dungeon: Uldaman (41-51), about level 42
+
+step Next: Uldaman
+  tip Optional: by our estimate this run takes a bit over an hour longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in the Badlands now, and the entrance is in the north of it.
+  level 42
+
+step Rigglefuzz
+  zone Badlands
+  accept 2418
+
+step Theldurin the Lost
+  zone Badlands
+  accept 709
+
+step Jarkal Mossmeld
+  zone Badlands
+  when turnedin 2258
+  accept 2202
+
+step Uldaman
+  zone Badlands
+  tip A dungeon for a group of five, levels 41 to 51. No group, or not in the mood? Skip it.
+  enter "Uldaman" @67.8,44.4
+
+step Uldaman: Necklace Recovery
+  zone Badlands
+  when onquest 2283
+  complete 2283 @67.8,44.4
+
+step Uldaman: Reclaimed Treasures
+  zone Badlands
+  when onquest 2342
+  complete 2342 @67.8,44.4
+
+step Uldaman: Power Stones
+  zone Badlands
+  when onquest 2418
+  complete 2418 @67.8,44.4
+
+step Uldaman: Solution to Doom
+  zone Badlands
+  when onquest 709
+  complete 709 @67.8,44.4
+
+step Uldaman: Uldaman Reagent Run
+  zone Badlands
+  when onquest 2202
+  complete 2202 @67.8,44.4
+
+step Uldaman: The Platinum Discs
+  zone Badlands
+  when onquest 2278
+  complete 2278 @67.8,44.4
+
+step Uldaman: The Platinum Discs
+  zone Badlands
+  when complete 2278
+  turnin 2278 @67.8,44.4
+
+step Rigglefuzz
+  zone Badlands
+  when complete 2418
+  turnin 2418
+
+step Theldurin the Lost
+  zone Badlands
+  when complete 709
+  turnin 709
+
+step Jarkal Mossmeld
+  zone Badlands
+  when complete 2202
+  turnin 2202
+
+# Undercity, about level 43
+
+step Next: Undercity
+  tip The monastery is a short ride east of the city, so run it while the route is here.
+  level 43
+
+step Doctor Martin Felben
+  zone Undercity
+  when complete 96988
+  turnin 96988
+
+step Patrick Garrett
+  zone Undercity
+  when complete 2342
+  turnin 2342
+
+step Varimathras
+  zone Undercity
+  accept 1048
+
+step Andrew Brownell
+  zone Undercity
+  accept 3341
+
+# Dungeon: Scarlet Monastery (30-46), about level 43
+
+step Next: Scarlet Monastery
+  tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
+  tip Four wings, each with its own door. Varimathras' quest needs all of them except the graveyard.
+  level 43
+
+step Scarlet Monastery
+  zone Tirisfal Glades
+  tip A dungeon for a group of five, levels 30 to 46. No group, or not in the mood? Skip it.
+  enter "Scarlet Monastery" @85.2,31.3
+
+step Scarlet Monastery: Into The Scarlet Monastery
+  zone Tirisfal Glades
+  when onquest 1048
+  complete 1048 @85.2,31.3
+
+step Scarlet Monastery: Compendium of the Fallen
+  zone Tirisfal Glades
+  when onquest 1049
+  complete 1049 @85.2,31.3
+
+step Scarlet Monastery: Vorrel's Revenge
+  zone Tirisfal Glades
+  when onquest 1051
+  complete 1051 @85.2,31.3
+
+step Varimathras
+  zone Undercity
+  when complete 1048
+  turnin 1048
+
+# Orgrimmar, about level 44
+
+step Next: Orgrimmar
+  tip When the route stops in Orgrimmar.
+  level 44
+
+step Dran Droffers
+  zone Orgrimmar
+  when complete 2283
+  turnin 2283
+
+# Dungeon: Razorfen Downs (37-46), about level 46
+
+step Next: Razorfen Downs
+  tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is around Dustwallow and the southern Barrens now. Myriam waits outside the entrance.
+  level 46
+
+step Myriam Moonsinger
+  zone The Barrens
+  accept 6626
+
+step Razorfen Downs
+  zone The Barrens
+  tip A dungeon for a group of five, levels 37 to 46. No group, or not in the mood? Skip it.
+  enter "Razorfen Downs" @49.8,93
+
+step Razorfen Downs: A Host of Evil
+  zone The Barrens
+  when onquest 6626
+  complete 6626 @49.8,93
+
+step Razorfen Downs: Bring the End
+  zone The Barrens
+  when onquest 3341
+  complete 3341 @49.8,93
+
+step Razorfen Downs: The Coldbringer's Eye
+  zone The Barrens
+  when onquest 97196
+  complete 97196 @49.8,93
+
+step Myriam Moonsinger
+  zone The Barrens
+  when complete 6626
+  turnin 6626
+
+# Dungeon: Zul'Farrak (44-54), about level 46
+
+step Next: Zul'Farrak
+  tip Optional: by our estimate this run takes half an hour or more longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in Tanaris now. Pick up the quests in Gadgetzan and at Steamwheedle Port on the way.
+  level 46
+
+step Tran'rek
+  zone Tanaris
+  when turnedin 2864
+  accept 2865
+
+step Trenton Lighthammer
+  zone Tanaris
+  accept 3042
+
+step Chief Engineer Bilgewhizzle
+  zone Tanaris
+  accept 2768
+
+step Yeh'kinya
+  zone Tanaris
+  when turnedin 3520
+  accept 3527
+
+step Zul'Farrak
+  zone Tanaris
+  tip A dungeon for a group of five, levels 44 to 54. No group, or not in the mood? Skip it.
+  enter "Zul'Farrak" @39.8,21.8
+
+step Zul'Farrak: Scarab Shells
+  zone Tanaris
+  when onquest 2865
+  complete 2865 @39.8,21.8
+
+step Zul'Farrak: Troll Temper
+  zone Tanaris
+  when onquest 3042
+  complete 3042 @39.8,21.8
+
+step Zul'Farrak: Divino-matic Rod
+  zone Tanaris
+  when onquest 2768
+  complete 2768 @39.8,21.8
+
+step Zul'Farrak: The Prophecy of Mosh'aru
+  zone Tanaris
+  when onquest 3527
+  complete 3527 @39.8,21.8
+
+step Tran'rek
+  zone Tanaris
+  when complete 2865
+  turnin 2865
+
+step Trenton Lighthammer
+  zone Tanaris
+  when complete 3042
+  turnin 3042
+
+step Chief Engineer Bilgewhizzle
+  zone Tanaris
+  when complete 2768
+  turnin 2768
+
+step Yeh'kinya
+  zone Tanaris
+  when complete 3527
+  turnin 3527
+
+# Tarren Mill, about level 48
+
+step Next: Tarren Mill
+  tip Monika is in Alterac, close to Tarren Mill.
+  level 48
+
+step Monika Sengutz
+  zone Alterac Mountains
+  when complete 1051
+  turnin 1051
+
+# Undercity, about level 49
+
+step Next: Undercity
+  tip When the route stops in the Undercity.
+  level 49
+
+step Andrew Brownell
+  zone Undercity
+  when complete 3341
+  turnin 3341
+
+# Thunder Bluff, about level 49
+
+step Next: Thunder Bluff
+  tip When the route stops in Thunder Bluff. Olana and Alaana are below the city, in Mulgore.
+  level 49
+
+step Sage Truthseeker
+  zone Thunder Bluff
+  when complete 1049
+  turnin 1049
+
+step Sutara Plainstalker
+  zone Mulgore
+  when complete 97196
+  turnin 97196
+
+step Sage Truthseeker
+  zone Thunder Bluff
+  when onquest 2280
+  turnin 2280
+
+step Olana Brighthoof
+  zone Mulgore
+  accept 96776
+
+step Alaana Stormwalker
+  zone Mulgore
+  accept 97197
+
+# Dungeon: Maraudon (46-55), about level 50
+
+step Next: Maraudon
+  tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in Feralas now; Desolace is next door, to the north. Pick up the quests on the ride to the entrance.
+  level 50
+
+step Centaur Pariah
+  zone Desolace
+  accept 7067
+
+step Willow
+  zone Desolace
+  accept 7028
+
+step Selendra
+  zone Desolace
+  accept 7064
+
+step Vark Battlescar
+  zone Desolace
+  accept 7029
+
+step Cavindra
+  zone Desolace
+  accept 7044
+
+step Maraudon
+  zone Desolace
+  tip A dungeon for a group of five, levels 46 to 55. No group, or not in the mood? Skip it.
+  enter "Maraudon" @31,60.8
+
+step Maraudon: Twisted Evils
+  zone Desolace
+  when onquest 7028
+  complete 7028 @31,60.8
+
+step Maraudon: Vyletongue Corruption
+  zone Desolace
+  when onquest 7029
+  complete 7029 @31,60.8
+
+step Maraudon: The Pariah's Instructions
+  zone Desolace
+  when onquest 7067
+  complete 7067 @31,60.8
+
+step Maraudon: Corruption of Earth and Seed
+  zone Desolace
+  when onquest 7064
+  complete 7064 @31,60.8
+
+step Maraudon: An'she's Radiance
+  zone Desolace
+  when onquest 96776
+  complete 96776 @31,60.8
+
+step Maraudon: Legends of Maraudon
+  zone Desolace
+  when onquest 7044
+  complete 7044 @31,60.8
+
+step Maraudon: Legends of Maraudon
+  zone Desolace
+  when complete 7044
+  turnin 7044 @31,60.8
+
+step Vark Battlescar
+  zone Desolace
+  when complete 7029
+  turnin 7029
+
+step Selendra
+  zone Desolace
+  when complete 7064
+  turnin 7064
+
+step Willow
+  zone Desolace
+  when complete 7028
+  turnin 7028
+
+step Centaur Pariah
+  zone Desolace
+  when complete 7067
+  turnin 7067
+
+# Ratchet, about level 53
+
+step Next: Ratchet
+  tip For the Sunken Temple, when the route stops in Ratchet.
+  level 53
+
+step Liv Rizzlefix
+  zone The Barrens
+  when turnedin 4147
+  accept 4146
+
+# Dungeon: Blackrock Depths (52-60), about level 54
+
+step Next: Blackrock Depths
+  tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is at Kargath and in the Searing Gorge now. It is a very long dungeon: agree with your group how far you go.
+  level 54
+
+step WANTED
+  zone Badlands
+  accept 4081
+
+step Galamav the Marksman
+  zone Badlands
+  when turnedin 3906
+  accept 3981
+
+step Thunderheart
+  zone Badlands
+  when turnedin 3906
+  accept 3907
+
+step Shadowmage Vivian Lagrave
+  zone Badlands
+  when turnedin 3906
+  accept 7201
+
+step Blackrock Depths
+  zone Searing Gorge
+  tip A dungeon for a group of five, levels 52 to 60. No group, or not in the mood? Skip it.
+  enter "Blackrock Depths" @26.8,72.6
+
+step Blackrock Depths: KILL ON SIGHT: Dark Iron Dwarves
+  zone Searing Gorge
+  when onquest 4081
+  complete 4081 @26.8,72.6
+
+step Blackrock Depths: Disharmony of Fire
+  zone Searing Gorge
+  when onquest 3907
+  complete 3907 @26.8,72.6
+
+step Blackrock Depths: The Last Element
+  zone Searing Gorge
+  when onquest 7201
+  complete 7201 @26.8,72.6
+
+step Blackrock Depths: Fragment of the Firelands
+  zone Searing Gorge
+  when onquest 97197
+  complete 97197 @26.8,72.6
+
+step Blackrock Depths: Commander Gor'shak
+  zone Searing Gorge
+  when onquest 3981
+  turnin 3981 @26.8,72.6
+
+step Warlord Goretooth
+  zone Badlands
+  when complete 4081
+  turnin 4081
+
+step Thunderheart
+  zone Badlands
+  when complete 3907
+  turnin 3907
+
+step Shadowmage Vivian Lagrave
+  zone Badlands
+  when complete 7201
+  turnin 7201
+
+# Dungeon: Sunken Temple (50-60), about level 54
+
+step Next: Sunken Temple
+  tip Optional: by our estimate this run takes close to two hours longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in the Swamp of Sorrows now. The entrance is under the lake in the east.
+  level 54
+
+step Fel'zerul
+  zone Swamp of Sorrows
+  when turnedin 1444
+  accept 1445
+
+step Sunken Temple
+  zone Swamp of Sorrows
+  tip A dungeon for a group of five, levels 50 to 60. No group, or not in the mood? Skip it.
+  enter "Sunken Temple" @69.9,53.5
+
+step Sunken Temple: The Temple of Atal'Hakkar
+  zone Swamp of Sorrows
+  when onquest 1445
+  complete 1445 @69.9,53.5
+
+step Sunken Temple: Zapper Fuel
+  zone Swamp of Sorrows
+  when onquest 4146
+  complete 4146 @69.9,53.5
+
+step Fel'zerul
+  zone Swamp of Sorrows
+  when complete 1445
+  turnin 1445
+
+# Thunder Bluff, about level 56
+
+step Next: Thunder Bluff
+  tip When the route stops in Thunder Bluff.
+  level 56
+
+step Olana Brighthoof
+  zone Mulgore
+  when complete 96776
+  turnin 96776
+
+step Alaana Stormwalker
+  zone Mulgore
+  when complete 97197
+  turnin 97197
+
+# Dungeon: Blackmaw Hold (55-60), about level 56
+
+step Next: Blackmaw Hold
+  tip Optional: by our estimate this run takes about an hour longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip The route is in Azshara now, and the entrance is in the north of it.
+  level 56
+
+step Ekkal
+  zone Azshara
+  accept 97327
+
+step Ogtinc
+  zone Azshara
+  accept 92069
+
+step Lorekeeper Nok
+  zone Azshara
+  accept 92066
+
+step Blackmaw Hold
+  zone Azshara
+  tip A dungeon for a group of five, levels 55 to 60. No group, or not in the mood? Skip it.
+  enter "Blackmaw Hold" @35,23.5
+
+step Blackmaw Hold: The Twin Bears
+  zone Azshara
+  when onquest 92066
+  complete 92066 @35,23.5
+
+step Blackmaw Hold: Blackmaw Pouches
+  zone Azshara
+  when onquest 97327
+  complete 97327 @35,23.5
+
+step Blackmaw Hold: Claws That Rend, Tusks that Gore
+  zone Azshara
+  when onquest 92069
+  complete 92069 @35,23.5
+
+step Lorekeeper Nok
+  zone Azshara
+  when complete 92066
+  turnin 92066
+
+step Ekkal
+  zone Azshara
+  when complete 97327
+  turnin 97327
+
+step Ogtinc
+  zone Azshara
+  when complete 92069
+  turnin 92069
+
+# Moonglade, about level 57
+
+step Next: Moonglade
+  tip If Zaetar's spirit in Maraudon gave you the seed.
+  level 57
+
+step Keeper Remulos
+  zone Moonglade
+  when onquest 7066
+  turnin 7066
+
+# Un'Goro Crater, about level 59
+
+step Next: Un'Goro Crater
+  tip When the route is back in Un'Goro.
+  level 59
+
+step Larion
+  zone Un'Goro Crater
+  when complete 4146
+  turnin 4146

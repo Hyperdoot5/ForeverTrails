@@ -19,7 +19,7 @@ faction Horde
 race Undead
 levels 1-11
 zone Tirisfal Glades
-next forever-trails/horde
+next forever-trails/horde, forever-trails/horde-dungeons
 
 # ---------------------------------------------------------------------------
 # Deathknell

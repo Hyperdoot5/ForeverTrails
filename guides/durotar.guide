@@ -17,7 +17,7 @@ faction Horde
 race Orc, Troll
 levels 1-12
 zone Durotar
-next forever-trails/horde
+next forever-trails/horde, forever-trails/horde-dungeons
 
 # ---------------------------------------------------------------------------
 # Valley of Trials

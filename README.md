@@ -26,6 +26,8 @@ Polestar's own Horde guides (Ashenvale onward), which take you to level 60.
 | Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
 | Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops, then the zeppelin to Orgrimmar |
 | Forever Trails: Horde 11-25 | 11-25 | The shared route, in three parts (below) |
+| Forever Trails: Horde 11-25 with dungeons | 11-25 | The same route with Wailing Caverns and Blackfathom Deeps (see Dungeons) |
+| Dungeons on the way 30-59 | 30-59 | A companion for a second tab (see Dungeons) |
 | Polestar's own Horde guides | 25-60 | Not part of this addon: the shared guide's `next` leads into them |
 
 The shared guide's parts:
@@ -42,6 +44,27 @@ Stonetalon). A character already past 25 can open Polestar's own guide for
 its level instead. Undead
 characters skip Silverpine Forest and take the zeppelin to Orgrimmar
 instead.
+
+## Dungeons
+
+For players with a group of five; the solo route stays the default. Only
+dungeons in or next to the zone the route is in at that level are here.
+
+- **11-25.** When your race's starting guide ends, the route choice offers
+  the shared route with or without dungeons. The version with dungeons adds
+  Wailing Caverns and Blackfathom Deeps.
+- **30-59.** Open "Dungeons on the way 30-59" in a second tab beside
+  Polestar's guides. In route order it has the pick-ups, the runs and the
+  hand-ins for the Excavation Site, Razorfen Kraul, Dalaran, the Drowned
+  City, Krol'dok Stronghold, Uldaman, the Scarlet Monastery, Razorfen Downs,
+  Zul'Farrak, Maraudon, Blackrock Depths, the Sunken Temple and Blackmaw
+  Hold.
+
+Every dungeon is optional: skip any you don't want or have no group for. The
+guides say so at each run, and the companion gives its rough extra time.
+
+Dungeons are slower than questing alone in Polestar's simulator. Run them for
+the gear and the company, not for speed.
 
 ## Credits and licence
 
