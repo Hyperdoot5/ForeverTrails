@@ -2,6 +2,7 @@
 	"id": "forever-trails",
 	"title": "Forever Trails",
 	"author": "Hyperdoot5",
-	"version": "0.1.0",
-	"license": "GPL-3.0-only"
+	"version": "0.2.0",
+	"license": "GPL-3.0-only",
+	"website": "https://github.com/Hyperdoot5/ForeverTrails"
 }
