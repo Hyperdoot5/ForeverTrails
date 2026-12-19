@@ -3,14 +3,14 @@
 # through Polestar's reference data). The route and every line of text are
 # our own.
 #
-# The same route as Forever Trails: Horde 11-25, with two dungeon runs on the
+# The same route as Forever Trails: Horde, with two dungeon runs on the
 # way: Wailing Caverns and Blackfathom Deeps, both in the zone the route is in.
 # The companion guide, Dungeons on the way, has the later ones. The runs are plain steps, not `when dungeon` ones:
 # this version of Polestar leaves those out of every route. A player without a
 # group skips the run's steps or takes the version without dungeons.
 
 guide forever-trails/horde-dungeons
-title Forever Trails: Horde 11-25 with dungeons
+title Forever Trails: Horde with dungeons
 pitch The same route with the two dungeons it passes.
 pro Wailing Caverns and Blackfathom Deeps
 pro Dungeon gear along the way
@@ -611,5 +611,5 @@ step Je'neu and the globe
 step Before you go on
   zone Ashenvale
   tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
-  tip For the later dungeons, pick "Dungeons on the way 30-59" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
+  tip For the later dungeons, pick "Dungeons on the way" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
   task "I know how to go on"

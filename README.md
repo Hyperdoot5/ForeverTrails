@@ -25,9 +25,9 @@ Polestar's own Horde guides (Ashenvale onward), which take you to level 60.
 | Durotar (Orc and Troll) | 1-12 | Valley of Trials, Razor Hill, Sen'jin and the Echo Isles, west and north Durotar, two short Orgrimmar stops |
 | Mulgore (Tauren) | 1-11 | Camp Narache, Bloodhoof Village loops, Thunder Bluff, the Venture Co. mine and Galak centaurs, out by Camp Taurajo |
 | Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops, then the zeppelin to Orgrimmar |
-| Forever Trails: Horde 11-25 | 11-25 | The shared route, in three parts (below) |
-| Forever Trails: Horde 11-25 with dungeons | 11-25 | The same route with Wailing Caverns and Blackfathom Deeps (see Dungeons) |
-| Dungeons on the way 30-59 | 30-59 | A companion for a second tab (see Dungeons) |
+| Forever Trails: Horde | 11-25 | The shared route, in three parts (below) |
+| Forever Trails: Horde with dungeons | 11-25 | The same route with Wailing Caverns and Blackfathom Deeps (see Dungeons) |
+| Dungeons on the way | 30-59 | A companion for a second tab (see Dungeons) |
 | Polestar's own Horde guides | 25-60 | Not part of this addon: the shared guide's `next` leads into them |
 
 The shared guide's parts:
@@ -53,7 +53,7 @@ dungeons in or next to the zone the route is in at that level are here.
 - **11-25.** When your race's starting guide ends, the route choice offers
   the shared route with or without dungeons. The version with dungeons adds
   Wailing Caverns and Blackfathom Deeps.
-- **30-59.** "Dungeons on the way 30-59" goes in a second tab beside
+- **30-59.** "Dungeons on the way" goes in a second tab beside
   Polestar's guides (see Switching guides). In route order it has the pick-ups, the runs and the
   hand-ins for the Excavation Site, Razorfen Kraul, Dalaran, the Drowned
   City, Krol'dok Stronghold, Uldaman, the Scarlet Monastery, Razorfen Downs,
@@ -72,7 +72,7 @@ the gear and the company, not for speed.
   on to 60. When a leveling guide ends, a window offers the next one: click
   Start and it loads in the same tab. To skip the window, set "When a leveling
   guide ends" to "Continue automatically" in Polestar's settings.
-- **For dungeons from 30 on,** pick "Dungeons on the way 30-59" in the guide
+- **For dungeons from 30 on,** pick "Dungeons on the way" in the guide
   menu, under Community guides, Forever Trails, and click "Open in new tab".
 - **Back and forth.** Play your leveling guide. Every stop in the dungeon
   guide starts with a "Next" step that names the level and the place where
