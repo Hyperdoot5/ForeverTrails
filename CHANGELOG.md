@@ -1,13 +1,18 @@
 # Change log
 
-## Unreleased
+## 0.3.0-beta1
 
-- The fun way and With friends now go to level 60. Part three runs from the
-  Riverglades to Mount Hyjal and is offered when part two ends. The friends
-  version has six optional dungeons.
+- The fun way and With friends now go to level 60, through the Riverglades to
+  Mount Hyjal. The friends version has six more optional dungeons.
+- Each of the two is now one guide from level 11 to 60, with no parts to
+  switch between. If you were in part two, its tab opens the new guide and
+  finds your place from your quest log. Steps you ticked or skipped by hand in
+  part two may come back.
+- A character past level 20 that opens either guide is sent ahead to the place
+  for its level.
 
-Part three passes Polestar's simulator, but nobody has played it through in
-the game yet.
+Levels 25 to 60 of these two routes pass Polestar's simulator, but nobody has
+played them through in the game yet. Please report anything that looks wrong.
 
 ## 0.2.0
 
