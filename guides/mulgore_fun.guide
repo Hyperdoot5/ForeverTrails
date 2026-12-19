@@ -1,0 +1,253 @@
+# Forever Trails: Mulgore the fun way, levels 1 to 11, for Tauren characters.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# Leaves out quests that need more than about five extra kills because of drop
+# luck, apart from a few that open a whole story.
+
+guide forever-trails/mulgore_fun
+title Mulgore, the fun way
+faction Horde
+race Tauren
+levels 1-11
+zone Mulgore
+next forever-trails/fun-horde, forever-trails/group-horde
+
+step Camp Narache
+  tip Grull and the chief are a few steps from where you wake up.
+  accept 747
+  accept 752
+
+step Plainstriders around camp
+  collect 4739 x7 quest 747.1
+  collect 4740 x7 quest 747.2
+
+step Grull Hawkwind
+  turnin 747
+  accept 3091 only Warrior
+  turnin 3091 only Warrior
+  accept 3092 only Hunter
+  turnin 3092 only Hunter
+  accept 3093 only Shaman
+  turnin 3093 only Shaman
+  accept 3094 only Druid
+  turnin 3094 only Druid
+  train class
+
+step Greatmother Hawkwind
+  tip Her tent is on the rise east of camp.
+  turnin 752
+  accept 753
+
+step The water pitcher
+  tip The pitcher sits by the well behind the Greatmother's tent.
+  collect 4755 quest 753.1
+
+step Greatmother Hawkwind
+  turnin 753
+  accept 755
+
+step Back in camp
+  accept 3376
+
+step Seer Graytongue
+  tip She sits on the ledge south of camp.
+  turnin 755
+  accept 757
+  accept 95805
+
+step The ritual fire
+  tip The fire burns on the bluff to the east. Carry the incense there before it burns out.
+  turnin 95805
+
+step Brambleblade Ravine
+  tip The quilboar fill the ravine east of camp; Sharptusk's hut is at its far end. The belts take some luck, but they open the Rites of the Earthmother, the story that runs through all of Mulgore.
+  collect 4770 x12 quest 757.1
+  collect 10459 quest 3376.1
+  collect 4851 optional
+  accept 781 optional
+
+step Camp Narache hand-ins
+  turnin 757
+  accept 763
+  turnin 3376
+  turnin 781 optional
+  accept 96659
+  train class
+
+step Antur Fallow
+  tip He camps just west of Camp Narache, beside the road north.
+  accept 1656
+
+step Bloodhoof Village
+  turnin 763
+  accept 767
+  turnin 767
+  accept 771
+  turnin 1656
+  turnin 96659
+  accept 96605
+  complete 96605
+  turnin 96605
+  accept 745
+  accept 746
+  accept 761
+  accept 99411
+  accept 99108
+  accept 96130
+  accept 99079
+  sethome "Bloodhoof Village"
+  train class
+
+step Around the village
+  tip Kyle runs loose among the tents. The novice warrior spars on the training ground.
+  kill 277154 quest 99411.1
+  kill 10721 quest 99108.1
+
+step Bloodhoof Village
+  turnin 99411
+  turnin 99108
+
+step The Winterhoof well
+  tip The well is on the road east of the village. Use the totem beside it; the well stones lie around it.
+  collect 4808 x2 quest 771.1
+
+step Longwalker Malah
+  turnin 99079
+  accept 99081
+
+step Morin Cloudstalker
+  tip He guards a wrecked caravan by the east road.
+  accept 749
+
+step The ravaged caravan
+  turnin 749
+  accept 751
+
+step Morin Cloudstalker
+  turnin 751
+  accept 764
+  accept 765
+
+step Bloodhoof Village
+  turnin 99081
+  accept 99101
+  turnin 99101
+  accept 99080
+
+step Chakuyak and the ambercorn
+  tip Chakuyak hunts in the grass west of the village; the ambercorn grows under the trees all over Mulgore.
+  collect 270302 quest 96130.1
+  collect 4809 x2 quest 771.2
+
+step Perith Stormhoof
+  tip He is held inside Palemane Rock. Clear his way out, then lead him to safety.
+  accept 98430
+  complete 98430
+
+step Palemane Rock
+  kill 2949 x10 quest 745.1
+  kill 2950 x8 quest 745.2
+  kill 2951 x5 quest 745.3
+  collect 4769 x8 quest 761.1
+
+step Bael'dun Digsite
+  tip The dwarves' broken tools are stacked by the forge in the middle of the dig.
+  collect 4703 x5 quest 746.1
+
+step Bloodhoof Village
+  turnin 745
+  turnin 746
+  turnin 761
+  turnin 96130
+  turnin 771
+  accept 772
+  train class
+
+step Seer Wiserunner
+  tip His tent is on the road north to Thunder Bluff.
+  turnin 772
+  accept 773
+
+step The Ancestral Spirit
+  zone Mulgore
+  tip The spirit waits atop the Red Rocks, east of Thunder Bluff.
+  turnin 773
+  accept 775
+
+step Lorekeeper Raintotem
+  tip He keeps the burial grounds just south of the Red Rocks; the quilboar dig among the graves.
+  accept 833
+  kill 3232 x8 quest 833.1
+  turnin 833
+
+step Up to Thunder Bluff
+  zone Mulgore
+  goto 42.0,22.5 "The north lift" r 25
+
+step Thunder Bluff
+  zone Thunder Bluff
+  tip Cairne's lodge is on the middle rise.
+  getfp "Thunder Bluff"
+  turnin 98430
+  train class
+  turnin 775
+  accept 776
+
+step Down from the bluff
+  zone Mulgore
+  goto 42.0,22.5 "Down the north lift" r 25
+
+step Arra'chea
+  zone Mulgore
+  tip The great black kodo walks the plain below the bluff. Cairne wants its horn.
+  collect 4841 quest 776.1
+
+step Up to Thunder Bluff
+  zone Mulgore
+  goto 42.0,22.5 "The north lift" r 25
+
+step Cairne Bloodhoof
+  zone Thunder Bluff
+  turnin 776
+  accept 886
+
+step Down from the bluff again
+  zone Mulgore
+  goto 42.0,22.5 "Down the north lift" r 25
+
+step The Venture Co. mine
+  tip The goblins work the mine at the foot of the eastern hills; Fizsprocket is at the bottom of it and the papers lie on the tables outside.
+  kill 2978 x14 quest 764.1
+  kill 2979 x6 quest 764.2
+  collect 4819 quest 765.1
+  collect 281031
+  accept 98424
+  collect 281035 quest 98424.1
+  collect 281036 quest 98424.2
+  collect 281037 quest 98424.3
+
+step Galak centaurs
+  tip The centaurs and Herak raid from the camp south of the mine.
+  kill 2967 x6 quest 99080.1
+  kill 2968 x4 quest 99080.2
+  collect 286075 quest 99080.3
+
+step Morin Cloudstalker
+  turnin 764
+  turnin 765
+  turnin 98424
+
+step Bloodhoof Village, last time
+  turnin 99080
+  accept 99082 optional
+
+step Into the Barrens
+  zone The Barrens
+  goto 42.5,58.8 "East along the road out of Mulgore" r 30
+
+step Camp Taurajo
+  zone The Barrens
+  tip The camp is the first town on the road.
+  getfp "Camp Taurajo"

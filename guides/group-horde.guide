@@ -1,0 +1,564 @@
+# Forever Trails: Horde for two to five friends, levels 11 to 25: the Barrens, Ragefire
+# Chasm, Wailing Caverns, Stonetalon and Blackfathom Deeps.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# Leaves out quests that need more than about five extra kills because of drop
+# luck, apart from a few that open a whole story.
+
+guide forever-trails/group-horde
+title Forever Trails: Horde with friends
+pitch Two to five friends from the Crossroads to Blackfathom Deeps.
+pro Kills that count for everyone
+pro Elites, escorts and three dungeons
+con Dungeons want a full group of five
+faction Horde
+race Orc, Troll, Tauren, Undead
+levels 11-25
+next forever/horde/07-ashenvale
+zone The Barrens
+
+step Where to start
+  tip For 2 to 5 friends. Each of you plays your own race's start, then you meet at the Crossroads. Kills count for the whole group when you stay close together, so this guide leans on those.
+  tip The three dungeons need five. With fewer friends, fill up with the group finder or skip them. At an elite the guide asks whether you want it.
+  skipto stonetalon when level>=22
+  skipto southbarrens when level>=19
+  level 11
+
+step Far Watch Post
+  only Orc,Troll
+  tip The outpost stands on the hill just past the bridge.
+  turnin 840
+  accept 842
+  turnin 809
+  accept 924
+
+step North from Camp Taurajo
+  only Tauren
+  tip Follow the road north out of Camp Taurajo to the Crossroads.
+  goto 52.0,31.0 "The Crossroads" r 30
+
+step East to the Crossroads
+  only Undead
+  tip Follow the road from the river west to the Crossroads.
+  goto 52.0,31.0 "The Crossroads" r 30
+
+step The Crossroads, your meeting point
+  turnin 842 only Orc,Troll
+  turnin 886 only Tauren
+  accept 871
+  accept 5041
+  accept 1492
+  accept 870
+  sethome "The Crossroads"
+  getfp "Crossroads"
+  task "Everyone is here and in the group"
+
+step Razormane and the supply crates
+  tip A short warm-up before the first dungeon. The camps line the road north-east of town; every one of you opens the crates.
+  kill 3267 x8 quest 871.1
+  kill 3268 x8 quest 871.2
+  kill 3265 x3 quest 871.3
+  collect 12708 quest 5041.1
+
+step The Crossroads
+  turnin 871
+  turnin 5041
+  accept 872
+
+step Kreenig and his guards
+  tip Kreenig Snarlsnout holds the same camp as the crates, now with tougher guards.
+  kill 3269 x8 quest 872.1
+  kill 3266 x8 quest 872.2
+  collect 5063 quest 872.3
+
+step The Crossroads
+  turnin 872
+
+step Ready for Ragefire Chasm
+  tip Your first dungeon wants level 13. Clear another quilboar camp together if you are short.
+  level 13
+
+step Fly to Orgrimmar
+  only Orc,Troll,Undead
+  fly "Orgrimmar"
+
+step The road to Orgrimmar
+  only Tauren
+  zone Durotar
+  tip East from the Crossroads, over the river, then north to the city gate.
+  goto 45.5,12.4 "Orgrimmar's front gate" r 25
+
+step Orgrimmar
+  zone Orgrimmar
+  tip Neeru Fireblade is in the Cleft of Shadow, close to the dungeon's entrance.
+  getfp "Orgrimmar"
+  accept 5761
+
+step Ragefire Chasm
+  zone Orgrimmar
+  tip Needs five, levels 13 to 18. Optional: to leave it out, skip to the flight back. Taragaman the Hungerer is the one Neeru wants.
+  enter "Ragefire Chasm" @52.0,49.5
+  complete 5761 @52.0,49.5
+
+step Neeru Fireblade
+  zone Orgrimmar
+  turnin 5761
+  train class
+
+step Fly back to the Crossroads
+  fly "Crossroads"
+
+step The Forgotten Pools
+  zone The Barrens
+  accept 850
+  complete 870
+  collect 5022 quest 850.1
+
+step Makaba Flathoof
+  tip Her camp is on the far west edge of the plain, past the Kolkar; the Grimtotem raiders are just north of it.
+  accept 6548
+
+step Grimtotem raiders
+  kill 11910 x8 quest 6548.1
+  kill 11911 x6 quest 6548.2
+
+step Makaba Flathoof
+  turnin 6548
+  accept 6629
+
+step Into the hills
+  zone The Barrens
+  goto 34.0,27.5 "The road west into Stonetalon" r 30
+
+step Grundig's camp
+  zone Stonetalon Mountains
+  tip Kaya is a captive in the same camp. Deal with Grundig and his brutes first, then take her home: more Grimtotem wait near the bonfire. Let everyone pick up the escort before it starts.
+  kill 11858 quest 6629.1
+  kill 11912 x6 quest 6629.2
+  accept 6523
+  complete 6523
+
+step Makaba Flathoof
+  zone Stonetalon Mountains
+  turnin 6629
+  turnin 6523
+  accept 6401
+
+step Back to the plain
+  zone The Barrens
+  goto 34.0,27.5 "The road out of Stonetalon" r 30
+
+step Regthar Deathgate
+  turnin 850
+  accept 851
+
+step The Crossroads
+  turnin 870
+  accept 877
+
+step Stagnant Oasis
+  tip The fissure bubbles at the north side of the oasis. Verog walks the Kolkar camp on its west shore.
+  interact 3737 quest 877.1
+  collect 5023 quest 851.1
+
+step Ratchet
+  getfp "Ratchet"
+  turnin 1492
+  accept 887
+  accept 895
+  accept 894
+  accept 891
+  accept 959 optional
+
+step The pirate shore
+  tip The Southsea camps run south along the coast from Ratchet. Longshore is in the last camp.
+  kill 3381 x12 quest 887.1
+  kill 3382 x6 quest 887.2
+  collect 5084 quest 895.1
+
+step Northwatch Hold
+  tip Captain Fairmount holds the main keep; the two cannoneers stand by their guns on the walls. Everyone needs their own medals, but every marine carries one.
+  kill 3393 quest 891.1
+  kill 3455 quest 891.2
+  kill 3454 quest 891.3
+  collect 5078 x10 quest 891.4
+
+step Gilthares Firebough
+  tip He is locked up in the hold. Clear the way out first, then lead him home to Ratchet. Let everyone pick it up before you set off.
+  accept 898
+  complete 898
+
+step Ratchet
+  turnin 898
+  turnin 891
+  turnin 887
+  turnin 895
+
+step WANTED: Bruuz
+  when group 92706
+  accept 92706
+
+step Bruuz
+  when group 92706
+  tip Bruuz is elite: grouping up is advised. It swims off the coast north-east of town.
+  collect 253710 quest 92706.1
+
+step Ratchet
+  when complete 92706
+  turnin 92706
+
+step Fly to the Crossroads
+  fly "Crossroads"
+
+step The Crossroads
+  turnin 877
+  accept 4921
+
+step The Sludge Fen console
+  tip The control console is on the platform in the middle of the fen.
+  turnin 894
+  accept 900
+  interact 4072 quest 900.1
+  interact 61936 quest 900.2
+  interact 61935 quest 900.3
+  turnin 900
+  accept 901
+  collect 5089 quest 901.1
+  turnin 901
+  accept 902
+
+step Wizzlecrank's shredder
+  tip The goblin is stuck in his shredder north of the fen. Supervisor Lugwizzle, on the platform above, has the key. Then walk Wizzlecrank out.
+  accept 858
+  collect 5050 quest 858.1
+  turnin 858
+  accept 863
+  complete 863
+
+step Ak'Zeloth
+  only Orc,Troll
+  when onquest 924
+  tip The altar of fire stands among the Burning Blade on Dreadmist Peak; Ak'Zeloth waits at Far Watch.
+  interact 3525 quest 924.1
+  turnin 924
+
+step Ratchet
+  turnin 863
+  turnin 902
+
+step Back to the Crossroads by air
+  fly "Crossroads"
+
+step Regthar Deathgate
+  turnin 851
+  accept 852
+
+step Lushwater Oasis
+  tip Hezrul holds the Kolkar camp on the east bank.
+  collect 5025 quest 852.1
+
+step Regthar Deathgate
+  turnin 852
+
+step Counterattack!
+  tip Krom'zar leads the Kolkar against Regthar's tower. Fight beside the guards, then each of you takes the banner he drops on the field.
+  accept 4021
+  collect 11227 quest 4021.1
+  turnin 4021
+
+step Ready for Wailing Caverns
+  tip The caverns want level 17. The centaur camps beside the oasis are good hunting together.
+  level 17
+
+step Ebru
+  tip She sits in a small cave on the hill above the dungeon's mouth. Climb up from the west.
+  accept 1487
+
+step Wailing Caverns
+  tip Needs five, levels 17 to 24. Optional: to leave it out, skip the steps until you reach Camp Taurajo.
+  enter "Wailing Caverns" @46.6,35.7
+  complete 1487 @46.6,35.7
+  complete 959 @46.6,35.7 optional
+
+step Ebru
+  turnin 1487
+
+step Hearth to the Crossroads
+  hearth "The Crossroads"
+
+step Fly to Ratchet
+  when complete 959
+  fly "Ratchet"
+
+step Bigglefuzz's port
+  when complete 959
+  turnin 959
+
+step Sputtervalve
+  when onquest 6981
+  tip The tinkerer in Ratchet knows something about the shard.
+  talk 3442 quest 6981.1
+
+step Falla Sagewind
+  when complete 6981
+  tip She stands above the caverns, on the hill.
+  turnin 6981
+
+step A fallen orc
+  tip The beaten corpse lies by the road on the way south.
+  talk 10668 quest 4921.1
+
+step Camp Taurajo
+  label southbarrens
+  tip Mangletooth is the caged quilboar in the middle of camp.
+  getfp "Camp Taurajo"
+  sethome "Camp Taurajo"
+  accept 878
+
+step Grunt Logmar
+  when group 97250
+  accept 97250
+
+step Bristleback camps
+  tip The camps sit on the plain west of the road between Taurajo and Lushwater Oasis. The water seekers stay near the pools, the geomancers further north.
+  kill 3260 x6 quest 878.1
+  kill 3261 x12 quest 878.2
+  kill 3263 x12 quest 878.3
+
+step Mangletooth
+  turnin 878
+  accept 5052
+
+step A blood shard
+  tip Back to the nearest camp: one shard for each of you.
+  collect 5075 quest 5052.1
+
+step Mangletooth
+  turnin 5052
+  accept 879
+
+step Sulhasa and Gann
+  tip Both camp beside the road south of Taurajo.
+  accept 98093
+  accept 843
+
+step Hecklefangs and stormhides
+  tip The hyenas and thunder lizards roam the grass west of the road.
+  kill 4128 x7 quest 98093.1
+  kill 3238 x7 quest 98093.2
+
+step The Outraged Pillager
+  when group 97250
+  tip Outraged Pillager is elite: grouping up is advised. A soldier stands watch too.
+  kill 268622 quest 97250.1
+  kill 268623 quest 97250.2
+
+step Kuz, Nak and Lok
+  tip The Razormane hold the hills south-west of the road. Each of the three leads one camp.
+  collect 5074 quest 879.1
+  collect 5073 quest 879.2
+  collect 5072 quest 879.3
+
+step Bael Modan
+  tip The excavators work the pit; Khazgorm walks among them.
+  kill 3374 x15 quest 843.1
+  kill 3375 x5 quest 843.2
+  collect 5006 quest 843.3
+
+step Gann Stonespire
+  turnin 98093
+  turnin 843
+
+step Camp Taurajo
+  turnin 879
+  accept 906
+  train class
+
+step Grunt Logmar
+  when complete 97250
+  turnin 97250
+
+step Ready for Stonetalon
+  tip Stonetalon expects level 22. Bael Modan's soldiers are good hunting for a group.
+  level 22
+
+step Fly to the Crossroads
+  label stonetalon
+  zone The Barrens
+  fly "Crossroads"
+
+step Thork
+  when onquest 906
+  zone The Barrens
+  turnin 906
+
+step Mankrik
+  when complete 4921
+  zone The Barrens
+  turnin 4921
+
+step West out of the Barrens
+  zone The Barrens
+  tip Take the road west from the Crossroads into the hills.
+  goto 34.0,27.5 "The road west into Stonetalon" r 30
+
+step Malaka'jin
+  zone Stonetalon Mountains
+  accept 6461
+
+step Piznik
+  tip The goblin miner works the mine on the crag north of Malaka'jin. Keep him alive while he mines.
+  accept 1090
+  complete 1090 @71.87,60.0
+  turnin 1090
+  accept 1092
+
+step Ziz Fizziks
+  tip His hut is west along the crag.
+  turnin 1092
+
+step The wanted poster
+  when group 6284
+  accept 6284
+
+step Besseleth
+  when group 6284
+  tip Besseleth is elite: grouping up is advised. She hides in the webbed woods.
+  collect 16192 quest 6284.1
+
+step Deepmoss creepers
+  tip They crawl through the same woods.
+  kill 4005 x10 quest 6461.1
+
+step Sun Rock Retreat
+  getfp "Sun Rock Retreat"
+  sethome "Sun Rock Retreat"
+  accept 6421
+  accept 6282
+  accept 1087
+  accept 6562
+  train class
+
+step Maggran Earthbinder
+  when complete 6284
+  turnin 6284
+
+step Tammra Windfield
+  when onquest 6401
+  turnin 6401
+
+step The Talon Den
+  tip The druids and their followers hold the grove at the far north end of the mountains. The venomspitters crawl around the lake on the way.
+  kill 4007 x7 quest 6461.2
+  kill 4057 x4 quest 1087.1
+  kill 4053 x4 quest 1087.2
+  kill 4051 x4 quest 1087.3
+
+step Bloodfury harpies
+  tip The harpies nest on the ridges west of Sun Rock, above the burned vale.
+  kill 4022 x7 quest 6282.1
+  kill 4025 x7 quest 6282.2
+  kill 4024 x7 quest 6282.3
+  kill 4023 x7 quest 6282.4
+
+step Sun Rock Retreat
+  turnin 1087
+  turnin 6282
+
+step The bloodline
+  when group 6283
+  accept 6283
+
+step The Bloodfury Ripper
+  when group 6283
+  tip Bloodfury Ripper is elite: grouping up is advised. She keeps to the western ridge.
+  collect 16190 quest 6283.1
+
+step Sun Rock Retreat
+  when complete 6283
+  turnin 6283
+
+step Boulderslide Ravine
+  tip The ravine is in the far south. Each of you gathers your own crystals; the cave is at the back.
+  collect 16581 x10 quest 6421.1
+  complete 6421 @58.22,89.51
+
+step Xen'Zilla
+  tip Malaka'jin is just up the hill from the ravine.
+  turnin 6461
+
+step Sun Rock Retreat
+  hearth "Sun Rock Retreat"
+  turnin 6421
+
+step Earthen Arise
+  when group 6481
+  accept 6481
+
+step Goggeroc
+  when group 6481
+  tip Goggeroc is elite: grouping up is advised. It sleeps in the cave at the ravine.
+  kill 11920 quest 6481.1
+
+step Sun Rock Retreat
+  when complete 6481
+  turnin 6481
+
+step The Talondeep Path
+  tip The tunnel starts in the north-east of the mountains.
+  goto 78.5,42.5 "The Talondeep Path" r 20
+
+step Out of the tunnel
+  zone Ashenvale
+  goto 42.0,71.0 "Out of the Talondeep Path" r 25
+
+step Zoram'gar Outpost
+  zone Ashenvale
+  tip Keep to the road west, past the Alliance town, down to the coast.
+  getfp "Zoram'gar Outpost"
+
+step Je'neu Sancrea
+  zone Ashenvale
+  turnin 6562
+  accept 6921
+
+step Ready for Blackfathom Deeps
+  zone Ashenvale
+  tip The run wants level 24. Hunt the naga on the beach if you are short.
+  level 24
+
+step Blackfathom Deeps
+  zone Ashenvale
+  tip Optional: to leave it out, skip to the end of this guide.
+  tip A dungeon for a group of five, levels 24 to 32. The Fathom Stone holds the core Je'neu wants. Baron Aquanis' globe and the damp note that drops in there start more quests for him.
+  enter "Blackfathom Deeps" @15.1,13.2
+  complete 6921 @15.1,13.2
+
+step Je'neu Sancrea
+  zone Ashenvale
+  turnin 6921
+
+step Je'neu and the old gods
+  zone Ashenvale
+  when onquest 6564
+  turnin 6564
+
+step Je'neu and the globe
+  zone Ashenvale
+  when onquest 6922
+  turnin 6922
+
+step Muglash and Vorsha
+  zone Ashenvale
+  tip Follow Muglash to the brazier on the shore. Naga come in waves, and Vorsha comes last.
+  accept 6641
+  kill 12940 quest 6641.1
+  turnin 6641
+
+step Before you go on
+  zone Ashenvale
+  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
+  tip For the later dungeons, pick "Dungeons on the way" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
+  task "I know how to go on"

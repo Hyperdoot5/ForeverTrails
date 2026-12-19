@@ -27,6 +27,9 @@ Polestar's own Horde guides (Ashenvale onward), which take you to level 60.
 | Tirisfal Glades (Undead) | 1-11 | Deathknell, Brill loops, then the zeppelin to Orgrimmar |
 | Forever Trails: Horde | 11-25 | The shared route, in three parts (below) |
 | Forever Trails: Horde with dungeons | 11-25 | The same route with Wailing Caverns and Blackfathom Deeps (see Dungeons) |
+| Durotar, Mulgore and Tirisfal Glades, the fun way | 1-12 | Race starts with little collecting, for the fun and group guides |
+| Forever Trails: Horde, the fun way | 11-25 | Stories, escorts and named enemies (see Fun and group) |
+| Forever Trails: Horde with friends | 11-25 | For two to five friends (see Fun and group) |
 | Dungeons on the way | 30-59 | A companion for a second tab (see Dungeons) |
 | Polestar's own Horde guides | 25-60 | Not part of this addon: the shared guide's `next` leads into them |
 
@@ -44,6 +47,20 @@ Stonetalon). A character already past 25 can open Polestar's own guide for
 its level instead. Undead
 characters skip Silverpine Forest and take the zeppelin to Orgrimmar
 instead.
+
+## Fun and group
+
+Start with your race's "the fun way" guide. At its end, choose the fun route
+or the one with friends. Both hand over to Polestar's solo guides at 25.
+
+- **The fun way** is for one player and works in a group too. It leaves out
+  quests that need more than about five extra kills because of drop luck,
+  apart from a few that open a whole story. In Polestar's simulator it takes
+  up to half an hour longer to 25 than the solo route.
+- **With friends** is for two to five. It leans on kills that count for the
+  whole group, escorts and elites, and cuts most collecting. Meet at the
+  Crossroads around level 11; Ragefire Chasm, Wailing Caverns and Blackfathom
+  Deeps follow. Dungeons want five players; they and the elites can be skipped.
 
 ## Dungeons
 

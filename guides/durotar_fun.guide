@@ -1,0 +1,299 @@
+# Forever Trails: Durotar the fun way, levels 1 to 12, for Orc and Troll characters.
+# Written for this pack from the quest data (Questie / QuestieDB, read
+# through Polestar's reference data). The route and every line of text are
+# our own.
+#
+# Leaves out quests that need more than about five extra kills because of drop
+# luck, apart from a few that open a whole story.
+
+guide forever-trails/durotar_fun
+title Durotar, the fun way
+faction Horde
+race Orc, Troll
+levels 1-12
+zone Durotar
+next forever-trails/fun-horde, forever-trails/group-horde
+
+step Kaltunk
+  tip You spawn right beside him at the mouth of the Den.
+  accept 4641
+
+step Gornek, inside the Den
+  turnin 4641
+  accept 788
+  accept 97279
+
+step Boars and lost training weapons
+  tip The weapons lie in the grass west of the Den, among the boars: loot them as you pass.
+  kill 3098 x10 quest 788.1
+  collect 277653 x6 quest 97279.1
+
+step Back at the Den
+  turnin 788
+  accept 2383 only Orc,Warrior
+  turnin 2383 only Orc,Warrior
+  accept 3087 only Orc,Hunter
+  turnin 3087 only Orc,Hunter
+  accept 3088 only Orc,Rogue
+  turnin 3088 only Orc,Rogue
+  accept 3089 only Orc,Shaman
+  turnin 3089 only Orc,Shaman
+  accept 98576 only Orc,Mage
+  turnin 98576 only Orc,Mage
+  accept 3090 only Orc,Warlock
+  turnin 3090 only Orc,Warlock
+  accept 3065 only Troll,Warrior
+  turnin 3065 only Troll,Warrior
+  accept 3082 only Troll,Hunter
+  turnin 3082 only Troll,Hunter
+  accept 3083 only Troll,Rogue
+  turnin 3083 only Troll,Rogue
+  accept 3085 only Troll,Priest
+  turnin 3085 only Troll,Priest
+  accept 3084 only Troll,Shaman
+  turnin 3084 only Troll,Shaman
+  accept 3086 only Troll,Mage
+  turnin 3086 only Troll,Mage
+  accept 98575 only Troll,Warlock
+  turnin 98575 only Troll,Warlock
+  turnin 97279
+  accept 4402
+  accept 792 only !Warlock
+  accept 1485 only Warlock
+  accept 5441
+
+step Hana'zua
+  tip He lies wounded just south of the Den.
+  accept 790
+
+step South and west of the valley
+  tip Sarkoth is the big scorpid in the far south-west corner. The cactus apples grow all along the way.
+  kill 3281 optional
+  collect 4905 quest 790.1
+  collect 11583 x10 quest 4402.1
+
+step Hana'zua again
+  turnin 790
+  accept 804
+
+step Familiars and sleeping peons
+  tip The familiars crowd the slope east of the Den. Peons doze under the trees on the way: the Blackjack wakes them.
+  kill 3101 x12 quest 792.1 only !Warlock
+  collect 6487 x6 quest 1485.1 only Warlock
+  use 16114 quest 5441.1 @44.98,69.13
+
+step Den hand-ins
+  turnin 4402
+  turnin 804
+  turnin 792 only !Warlock
+  turnin 1485 only Warlock
+  accept 1499 only Warlock
+  turnin 1499 only Warlock
+  accept 794
+  turnin 5441
+  accept 6394
+  train class
+
+step Burning Blade Coven
+  tip The cave is north of the Den. Yarrog waits at the very back; the pick leans by the entrance tunnel.
+  collect 16332 quest 6394.1
+  collect 4859 quest 794.1
+
+step Last stop in the valley
+  turnin 6394
+  turnin 794
+  accept 805
+  accept 96652
+
+step Ukor on the road
+  tip Leave the valley east. Ukor stands where the valley road meets the main road.
+  accept 2161
+
+step Razor Hill
+  turnin 2161
+  turnin 96652
+  accept 96604
+  complete 96604
+  turnin 96604
+  accept 96655
+  talk 3191 quest 96655.1
+  turnin 96655
+  accept 96825
+  accept 815
+  accept 784
+  accept 96822
+  sethome "Razor Hill"
+  train class
+
+step Tiragarde Keep
+  tip The keep is on the shore south-east of Razor Hill. Benedict is at the top of the main tower; his chest is beside him.
+  kill 3128 x10 quest 784.1
+  kill 3129 x8 quest 784.2
+  kill 3192 quest 784.3
+  collect 275713 quest 96822.1
+  collect 275716 quest 96822.2
+  collect 275717 quest 96822.3
+  interact 3239
+  accept 830
+
+step Sen'jin Village
+  turnin 805
+  accept 808
+  accept 826
+  accept 823
+  accept 786
+  accept 97225
+  accept 97223
+  accept 96821
+
+step Kolkar Crag
+  tip The centaur camp is west of Sen'jin. Burn the three attack plans, and free Pal'juh while you are there.
+  interact 3189 quest 786.1
+  interact 3190 quest 786.2
+  interact 3192 quest 786.3
+  accept 99123
+  complete 99123
+
+step The south coast
+  tip Work east along the shore: eggs and idols near the water, the matriarch last.
+  collect 4890 x3 quest 815.1
+  collect 277135 x8 quest 97225.1
+  collect 277128 quest 97223.1
+
+step Back in Sen'jin
+  turnin 786
+  turnin 97225
+  turnin 97223
+  turnin 99123
+
+step Echo Isles
+  tip Wade across to the islands south-east of Sen'jin. Zalazane and Minshina's cage are on the far island.
+  kill 3207 x8 quest 826.1
+  kill 3206 x8 quest 826.2
+  collect 4866 quest 826.3
+  collect 4864 quest 808.1
+
+step Sen'jin, done
+  turnin 808
+  turnin 826
+
+step Ridgeshade spiders on the road north
+  tip The spiders lurk in the brush on both sides of the road from Sen'jin to Razor Hill.
+  kill 266850 x6 quest 96821.1
+  kill 266849 x6 quest 96821.2
+
+step Razor Hill hand-ins
+  turnin 784
+  turnin 96822
+  turnin 830
+  accept 831
+  turnin 815
+  turnin 96821
+  turnin 823
+  accept 806
+  accept 825
+  accept 837
+  accept 99048
+  train class
+
+step Wreckage and Heglan
+  tip The gnome toolboxes lie in the shallows by the wrecked ship east of the keep; Heglan camps on the shore north of it.
+  collect 4863 x3 quest 825.1
+  turnin 99048
+  accept 99049
+  collect 286012 quest 99049.1
+  collect 286011 quest 99049.2
+  collect 286010 quest 99049.3
+
+step Razor Hill
+  turnin 825
+  turnin 99049
+
+step Prickly pears and Razormane
+  tip The pear cacti grow north of the valley road. The Razormane camps lie further west, near the river.
+  collect 275718 x8 quest 96825.1
+  kill 3111 x4 quest 837.1
+  kill 3112 x4 quest 837.2
+  kill 3113 x4 quest 837.3
+  kill 3114 x4 quest 837.4
+
+step Rezlak
+  accept 834
+
+step Stolen supplies
+  collect 4918 x5 quest 834.1
+
+step Rezlak
+  turnin 834
+  accept 835
+
+step Dustwind Cave harpies
+  tip Storm Witches drop a Dull Storm Orb: right-click it to start the next quest.
+  kill 3117 x12 quest 835.1
+  kill 3118 x8 quest 835.2
+  collect 277661
+  accept 97281
+
+step Rezlak
+  turnin 835
+  turnin 97281
+
+step The road to Orgrimmar
+  goto 45.5,12.4 "Orgrimmar's front gate" r 25
+
+step Orgrimmar, first stop
+  zone Orgrimmar
+  getfp "Orgrimmar"
+  turnin 831
+  train class
+
+step Out through the front gate
+  goto 52.0,86.0 "Orgrimmar's front gate" r 25
+
+step Thunder Ridge and Dranosh'ar
+  zone Durotar
+  tip Fizzle and his Burning Blade camp are in the blockade at Dranosh'ar.
+  collect 4869 quest 806.1
+
+step Razor Hill
+  turnin 806
+  accept 828
+  turnin 96825
+  turnin 837
+  accept 840
+  train class
+
+step Margoz
+  turnin 828
+  accept 827
+
+step Skull Rock
+  tip Every Burning Blade cultist in Skull Rock carries a collar; you need not go deep.
+  collect 4871 x6 quest 827.1
+
+step Margoz
+  turnin 827
+  accept 829
+
+step Back to Orgrimmar
+  goto 45.5,12.4 "Orgrimmar's front gate" r 25
+
+step Orgrimmar, second stop
+  zone Orgrimmar
+  tip Thatog's errand ends in a hunt for smooth boulders in the Valley of Honor.
+  turnin 829
+  accept 809
+  accept 97246
+  turnin 97246
+  accept 97249
+  turnin 97249
+  accept 97326
+  collect 277952 x8 quest 97326.1
+  turnin 97326
+
+step Leave by the front gate
+  goto 52.0,86.0 "Orgrimmar's front gate" r 25
+
+step Into the Barrens
+  tip Leave Durotar by the western road across the Southfury River.
+  goto 35.4,42.1 "The bridge to the Barrens" r 30
