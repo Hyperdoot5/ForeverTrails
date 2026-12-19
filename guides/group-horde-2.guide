@@ -11,7 +11,7 @@ con Dungeons want a full group of five
 faction Horde
 race Orc, Troll, Tauren, Undead
 levels 25-40
-next forever/horde/40-50/01-stranglethorn-vale
+next forever-trails/group-horde-3
 zone Ashenvale
 
 step Where to start
@@ -2303,7 +2303,6 @@ step Hemet Nesingwary
   when complete 208
   turnin 208
 
-step Before you go on
-  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
-  tip For the later dungeons, pick "Dungeons on the way" in the guide menu, under Community guides, Forever Trails, and click Open in new tab. It tells you when to switch to it and back.
-  task "I know how to go on"
+step On to part three
+  tip That is the second part done. Part three goes on from here, with the ogres of the Riverglades first, and takes all of you to 60. A window offers it when you tick this: click Start. It stays in this same tab.
+  task "I'm ready for part three"

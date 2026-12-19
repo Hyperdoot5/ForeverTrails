@@ -11,7 +11,7 @@ con Slower than the solo route
 faction Horde
 race Orc, Troll, Tauren, Undead
 levels 25-40
-next forever/horde/40-50/01-stranglethorn-vale
+next forever-trails/fun-horde-3
 zone Ashenvale
 
 step Where to start
@@ -1960,7 +1960,6 @@ step Fly to Grom'gol
 step Hemet Nesingwary
   turnin 196
 
-step Before you go on
-  tip From here Polestar's own guides take you to 60. A window offers the next guide when one ends: click Start. They follow each other in this same tab.
-  tip Polestar's guides don't leave out the collecting quests. Skip any quest you don't like the look of.
-  task "I know how to go on"
+step On to part three
+  tip That is the second part done. Part three goes on from here, with the Riverglades first, and takes you to 60. A window offers it when you tick this: click Start. It stays in this same tab.
+  task "I'm ready for part three"

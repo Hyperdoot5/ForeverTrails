@@ -33,6 +33,8 @@ The fun and group routes go on to level 40 before they do the same.
 | Forever Trails: Horde with friends | 11-25 | For two to five friends (see Fun and group) |
 | Forever Trails: Horde, the fun way, part two | 25-40 | Ashenvale to Booty Bay, with stops in both continents |
 | Forever Trails: Horde with friends, part two | 25-40 | The same zones for two to five friends |
+| Forever Trails: Horde, the fun way, part three | 40-60 | The Riverglades to Mount Hyjal |
+| Forever Trails: Horde with friends, part three | 40-60 | The same zones for two to five friends |
 | Dungeons on the way | 30-59 | A companion for a second tab (see Dungeons) |
 | Polestar's own Horde guides | 25-60 | Not part of this addon: the shared guide's `next` leads into them |
 
@@ -54,8 +56,8 @@ instead.
 ## Fun and group
 
 Start with your race's "the fun way" guide. At its end, choose the fun route
-or the one with friends. Each has a part two from 25 to 40, offered when part
-one ends. After that, Polestar's solo guides take over.
+or the one with friends. Each has a part two from 25 to 40 and a part three
+from 40 to 60, offered when the part before it ends.
 
 - **The fun way** is for one player and works in a group too. It leaves out
   quests that need more than about five extra kills because of drop luck (about
@@ -67,7 +69,9 @@ one ends. After that, Polestar's solo guides take over.
   whole group, escorts and elites, and cuts most collecting. Meet at the
   Crossroads around level 11; Ragefire Chasm, Wailing Caverns and Blackfathom
   Deeps follow, then Razorfen Kraul, Gnomeregan and the Scarlet Monastery in
-  part two. Dungeons want five players; they and the elites can be skipped.
+  part two, and Zul'Farrak, Uldaman, Maraudon, the Sunken Temple, Blackrock
+  Depths and Blackmaw Hold in part three. Dungeons want five players; they and
+  the elites can be skipped.
 
 ## Dungeons
 

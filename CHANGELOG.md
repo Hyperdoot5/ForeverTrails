@@ -1,5 +1,14 @@
 # Change log
 
+## Unreleased
+
+- The fun way and With friends now go to level 60. Part three runs from the
+  Riverglades to Mount Hyjal and is offered when part two ends. The friends
+  version has six optional dungeons.
+
+Part three passes Polestar's simulator, but nobody has played it through in
+the game yet.
+
 ## 0.2.0
 
 First public release. For Horde characters: Orc, Troll, Tauren and Undead.
