@@ -408,9 +408,60 @@ step Off the zeppelin
   zone Tirisfal Glades
   goto 60.7,58.9 "Off the zeppelin at Undercity" r 25
 
+# Optional: Shadowfang Keep. The answer for The Book of Ur decides the whole
+# stop; a player who skips it goes straight on to Hillsbrad.
+
+step Shadowfang Keep, if you have a group
+  zone Undercity
+  when group 1013
+  tip This starts an optional trip to Shadowfang Keep, a dungeon for a group of five, about levels 20 to 30. Playing alone? Choose Skip it: the route goes straight on to Hillsbrad.
+  accept 1013
+
 step Into Silverpine Forest
   zone Silverpine Forest
   goto 67.6,5.5 "Into Silverpine Forest" r 40
+
+step The Sepulcher
+  zone Silverpine Forest
+  when group 1013
+  tip Two more quests for the keep. Learn the flight point while you are here.
+  getfp "The Sepulcher"
+  accept 1098
+  accept 1014
+
+step Shadowfang Keep
+  zone Silverpine Forest
+  when group 1013
+  when onquest 1014
+  keep instance the dungeon run starts here
+  tip The keep stands on the hill south of the Sepulcher. Group fell apart? Skip the steps up to Dalar Dawnweaver.
+  enter "Shadowfang Keep" @45,67.9
+
+step Shadowfang Keep: Deathstalker Vincent
+  zone Silverpine Forest
+  when group 1013
+  when onquest 1098
+  tip Vincent lies just inside the courtyard, on the right. Hand the quest in to him there.
+  turnin 1098 @45,67.9
+
+step Shadowfang Keep: The Book of Ur
+  zone Silverpine Forest
+  when group 1013
+  when onquest 1013
+  tip Look for the book before you leave the keep.
+  complete 1013 @45,67.9
+
+step Shadowfang Keep: Archmage Arugal
+  zone Silverpine Forest
+  when group 1013
+  when onquest 1014
+  tip Arugal is the last boss, at the top of the keep. Take his head.
+  complete 1014 @45,67.9
+
+step Dalar Dawnweaver
+  zone Silverpine Forest
+  when complete 1014
+  turnin 1014
 
 step Into Alterac Mountains
   zone Alterac Mountains
@@ -547,6 +598,11 @@ step Into Tirisfal Glades
 step Undercity flight master
   zone Undercity
   getfp "Undercity"
+
+step Keeper Bel'dugur
+  zone Undercity
+  when complete 1013
+  turnin 1013
 
 step Master Apothecary Faranell
   turnin 513

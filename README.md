@@ -61,6 +61,8 @@ one ends. After that, Polestar's solo guides take over.
   quests that need more than about five extra kills because of drop luck (about
   twenty from level 25 on), apart from a few that open a whole story. In Polestar's simulator it takes
   up to half an hour longer to 25 than the solo route.
+  Part two has one optional dungeon, Shadowfang Keep, on the way to
+  Hillsbrad. The guide asks first: choose "Skip it" to stay on the solo route.
 - **With friends** is for two to five. It leans on kills that count for the
   whole group, escorts and elites, and cuts most collecting. Meet at the
   Crossroads around level 11; Ragefire Chasm, Wailing Caverns and Blackfathom
