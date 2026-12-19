@@ -19,6 +19,9 @@ step How to use this guide
   tip Every dungeon here is optional. Skip any you don't want or have no group for: your leveling guide doesn't need them. Each run says roughly how much time it adds.
   tip Quests you never picked up are passed on their own.
   tip There is nothing to do here before level 30, so go back to your leveling guide until then.
+  task "I'm level 30"
+
+step Level 30
   level 30
 
 # Hammerfall, about level 30
@@ -26,8 +29,10 @@ step How to use this guide
 step Next: Hammerfall
   tip Go back to your leveling guide's tab and play on. Come back here at about level 30, when it has you in Hammerfall.
   tip The leveling route is in the Arathi Highlands now.
+  task "I'm level 30 and my guide is in Hammerfall"
+
+step Level 30
   level 30
-  task "My leveling guide is in Hammerfall now"
 
 step Zaruk
   zone Arathi Highlands
@@ -39,8 +44,10 @@ step Next: Excavation Site: Wetlands
   tip Go back to your leveling guide's tab and play on. Come back here at about level 30, when it has you in the Arathi Highlands.
   tip Optional: by our estimate this run takes about an hour longer than questing on. To leave it out, skip the steps up to the next stop.
   tip Ride south over the Thandol Span into the Wetlands; the dig is in the middle of the zone. The agent by the entrance has the quest.
+  task "I'm level 30 and my guide is in the Arathi Highlands"
+
+step Level 30
   level 30
-  task "My leveling guide is in the Arathi Highlands now"
 
 step Deathstalker Agent
   zone Wetlands
@@ -72,8 +79,10 @@ step Deathstalker Agent
 step Next: Undercity
   tip Go back to your leveling guide's tab and play on. Come back here at about level 30, when it has you in the Undercity.
   tip For Razorfen Kraul, when the route stops in the Undercity.
+  task "I'm level 30 and my guide is in the Undercity"
+
+step Level 30
   level 30
-  task "My leveling guide is in the Undercity now"
 
 step Master Apothecary Faranell
   zone Undercity
@@ -84,8 +93,10 @@ step Master Apothecary Faranell
 step Next: Booty Bay
   tip Go back to your leveling guide's tab and play on. Come back here at about level 33, when it has you in Booty Bay.
   tip For the Drowned City, when the route stops in Booty Bay.
+  task "I'm level 33 and my guide is in Booty Bay"
+
+step Level 33
   level 33
-  task "My leveling guide is in Booty Bay now"
 
 step Krazek
   zone Stranglethorn Vale
@@ -101,8 +112,10 @@ step Next: Razorfen Kraul
   tip Go back to your leveling guide's tab and play on. Come back here at about level 33, when it has you in the southern Barrens.
   tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in the southern Barrens now, and the entrance is at the very south of the zone. Willix inside wants an escort out.
+  task "I'm level 33 and my guide is in the southern Barrens"
+
+step Level 33
   level 33
-  task "My leveling guide is in the southern Barrens now"
 
 step Razorfen Kraul
   zone The Barrens
@@ -129,8 +142,10 @@ step Razorfen Kraul: Willix the Importer
 step Next: Thunder Bluff
   tip Go back to your leveling guide's tab and play on. Come back here at about level 35, when it has you in Thunder Bluff.
   tip For the Scarlet Monastery and Razorfen Downs, when the route stops in Thunder Bluff. Sutara is below the city, in Mulgore.
+  task "I'm level 35 and my guide is in Thunder Bluff"
+
+step Level 35
   level 35
-  task "My leveling guide is in Thunder Bluff now"
 
 step Sage Truthseeker
   zone Thunder Bluff
@@ -145,8 +160,10 @@ step Sutara Plainstalker
 step Next: Undercity
   tip Go back to your leveling guide's tab and play on. Come back here at about level 35, when it has you in the Undercity.
   tip For Dalaran and Uldaman.
+  task "I'm level 35 and my guide is in the Undercity"
+
+step Level 35
   level 35
-  task "My leveling guide is in the Undercity now"
 
 step Master Apothecary Faranell
   zone Undercity
@@ -172,8 +189,10 @@ step Next: City of Dalaran
   tip Go back to your leveling guide's tab and play on. Come back here at about level 35, when it has you in Hillsbrad or Alterac.
   tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in Hillsbrad and Alterac now. Melisara is in the ruins by the lake; the entrance is in the west of Alterac.
+  task "I'm level 35 and my guide is in Hillsbrad or Alterac"
+
+step Level 35
   level 35
-  task "My leveling guide is in Hillsbrad or Alterac now"
 
 step Melisara
   zone Alterac Mountains
@@ -213,10 +232,12 @@ step Melisara
 
 step Next: The Drowned City
   tip Go back to your leveling guide's tab and play on. Come back here at about level 37, when it has you in Stranglethorn Vale.
-  tip Optional: by our estimate this run takes half an hour or more longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip Optional: by our estimate this run takes half an hour to an hour longer than questing on. To leave it out, skip the steps up to the next stop.
   tip The route is back in Stranglethorn. Do the Brinescale quests there first: Kin'weelay and Aggro'gosh only ask about the city after them.
+  task "I'm level 37 and my guide is in Stranglethorn Vale"
+
+step Level 37
   level 37
-  task "My leveling guide is in Stranglethorn Vale now"
 
 step Kin'weelay
   zone Stranglethorn Vale
@@ -279,8 +300,10 @@ step Krazek
 step Next: Orgrimmar
   tip Go back to your leveling guide's tab and play on. Come back here at about level 40, when it has you in Orgrimmar.
   tip For Uldaman, when the route stops in Orgrimmar.
+  task "I'm level 40 and my guide is in Orgrimmar"
+
+step Level 40
   level 40
-  task "My leveling guide is in Orgrimmar now"
 
 step Dran Droffers
   zone Orgrimmar
@@ -292,8 +315,10 @@ step Next: Krol'dok Stronghold
   tip Go back to your leveling guide's tab and play on. Come back here at about level 41, when it has you in the Riverglades.
   tip Optional: by our estimate this run takes about an hour longer than questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in the Riverglades now. The moulding Kreza wants is found inside.
+  task "I'm level 41 and my guide is in the Riverglades"
+
+step Level 41
   level 41
-  task "My leveling guide is in the Riverglades now"
 
 step Krol'dok Stronghold
   zone map 2548
@@ -311,8 +336,10 @@ step Next: Uldaman
   tip Go back to your leveling guide's tab and play on. Come back here at about level 42, when it has you in the Badlands.
   tip Optional: by our estimate this run takes a bit over an hour longer than questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in the Badlands now, and the entrance is in the north of it.
+  task "I'm level 42 and my guide is in the Badlands"
+
+step Level 42
   level 42
-  task "My leveling guide is in the Badlands now"
 
 step Rigglefuzz
   zone Badlands
@@ -387,8 +414,10 @@ step Jarkal Mossmeld
 step Next: Undercity
   tip Go back to your leveling guide's tab and play on. Come back here at about level 43, when it has you in the Undercity.
   tip The monastery is a short ride east of the city, so run it while the route is here.
+  task "I'm level 43 and my guide is in the Undercity"
+
+step Level 43
   level 43
-  task "My leveling guide is in the Undercity now"
 
 step Doctor Martin Felben
   zone Undercity
@@ -414,8 +443,10 @@ step Next: Scarlet Monastery
   tip Go back to your leveling guide's tab and play on. Come back here at about level 43, when it has you in the Undercity.
   tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
   tip Four wings, each with its own door. Varimathras' quest needs all of them except the graveyard.
+  task "I'm level 43 and my guide is in the Undercity"
+
+step Level 43
   level 43
-  task "My leveling guide is in the Undercity now"
 
 step Scarlet Monastery
   zone Tirisfal Glades
@@ -447,8 +478,10 @@ step Varimathras
 step Next: Orgrimmar
   tip Go back to your leveling guide's tab and play on. Come back here at about level 44, when it has you in Orgrimmar.
   tip When the route stops in Orgrimmar.
+  task "I'm level 44 and my guide is in Orgrimmar"
+
+step Level 44
   level 44
-  task "My leveling guide is in Orgrimmar now"
 
 step Dran Droffers
   zone Orgrimmar
@@ -461,8 +494,10 @@ step Next: Razorfen Downs
   tip Go back to your leveling guide's tab and play on. Come back here at about level 46, when it has you in Dustwallow or the southern Barrens.
   tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
   tip The route is around Dustwallow and the southern Barrens now. Myriam waits outside the entrance.
+  task "I'm level 46 and my guide is in Dustwallow or the southern Barrens"
+
+step Level 46
   level 46
-  task "My leveling guide is in Dustwallow or the southern Barrens now"
 
 step Myriam Moonsinger
   zone The Barrens
@@ -497,10 +532,12 @@ step Myriam Moonsinger
 
 step Next: Zul'Farrak
   tip Go back to your leveling guide's tab and play on. Come back here at about level 46, when it has you in Tanaris.
-  tip Optional: by our estimate this run takes half an hour or more longer than questing on. To leave it out, skip the steps up to the next stop.
+  tip Optional: by our estimate this run takes half an hour to an hour longer than questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in Tanaris now. Pick up the quests in Gadgetzan and at Steamwheedle Port on the way.
+  task "I'm level 46 and my guide is in Tanaris"
+
+step Level 46
   level 46
-  task "My leveling guide is in Tanaris now"
 
 step Tran'rek
   zone Tanaris
@@ -570,8 +607,10 @@ step Yeh'kinya
 step Next: Tarren Mill
   tip Go back to your leveling guide's tab and play on. Come back here at about level 48, when it has you in Tarren Mill.
   tip Monika is in Alterac, close to Tarren Mill.
+  task "I'm level 48 and my guide is in Tarren Mill"
+
+step Level 48
   level 48
-  task "My leveling guide is in Tarren Mill now"
 
 step Monika Sengutz
   zone Alterac Mountains
@@ -583,8 +622,10 @@ step Monika Sengutz
 step Next: Undercity
   tip Go back to your leveling guide's tab and play on. Come back here at about level 49, when it has you in the Undercity.
   tip When the route stops in the Undercity.
+  task "I'm level 49 and my guide is in the Undercity"
+
+step Level 49
   level 49
-  task "My leveling guide is in the Undercity now"
 
 step Andrew Brownell
   zone Undercity
@@ -596,8 +637,10 @@ step Andrew Brownell
 step Next: Thunder Bluff
   tip Go back to your leveling guide's tab and play on. Come back here at about level 49, when it has you in Thunder Bluff.
   tip When the route stops in Thunder Bluff. Olana and Alaana are below the city, in Mulgore.
+  task "I'm level 49 and my guide is in Thunder Bluff"
+
+step Level 49
   level 49
-  task "My leveling guide is in Thunder Bluff now"
 
 step Sage Truthseeker
   zone Thunder Bluff
@@ -628,8 +671,10 @@ step Next: Maraudon
   tip Go back to your leveling guide's tab and play on. Come back here at about level 50, when it has you in Feralas.
   tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in Feralas now; Desolace is next door, to the north. Pick up the quests on the ride to the entrance.
+  task "I'm level 50 and my guide is in Feralas"
+
+step Level 50
   level 50
-  task "My leveling guide is in Feralas now"
 
 step Centaur Pariah
   zone Desolace
@@ -716,8 +761,10 @@ step Centaur Pariah
 step Next: Ratchet
   tip Go back to your leveling guide's tab and play on. Come back here at about level 53, when it has you in Ratchet.
   tip For the Sunken Temple, when the route stops in Ratchet.
+  task "I'm level 53 and my guide is in Ratchet"
+
+step Level 53
   level 53
-  task "My leveling guide is in Ratchet now"
 
 step Liv Rizzlefix
   zone The Barrens
@@ -730,8 +777,10 @@ step Next: Blackrock Depths
   tip Go back to your leveling guide's tab and play on. Come back here at about level 54, when it has you in the Searing Gorge.
   tip Optional: by our estimate this run takes about as long as questing on. To leave it out, skip the steps up to the next stop.
   tip The route is at Kargath and in the Searing Gorge now. It is a very long dungeon: agree with your group how far you go.
+  task "I'm level 54 and my guide is in the Searing Gorge"
+
+step Level 54
   level 54
-  task "My leveling guide is in the Searing Gorge now"
 
 step WANTED
   zone Badlands
@@ -803,8 +852,10 @@ step Next: Sunken Temple
   tip Go back to your leveling guide's tab and play on. Come back here at about level 54, when it has you in the Swamp of Sorrows.
   tip Optional: by our estimate this run takes close to two hours longer than questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in the Swamp of Sorrows now. The entrance is under the lake in the east.
+  task "I'm level 54 and my guide is in the Swamp of Sorrows"
+
+step Level 54
   level 54
-  task "My leveling guide is in the Swamp of Sorrows now"
 
 step Fel'zerul
   zone Swamp of Sorrows
@@ -836,8 +887,10 @@ step Fel'zerul
 step Next: Thunder Bluff
   tip Go back to your leveling guide's tab and play on. Come back here at about level 56, when it has you in Thunder Bluff.
   tip When the route stops in Thunder Bluff.
+  task "I'm level 56 and my guide is in Thunder Bluff"
+
+step Level 56
   level 56
-  task "My leveling guide is in Thunder Bluff now"
 
 step Olana Brighthoof
   zone Mulgore
@@ -855,8 +908,10 @@ step Next: Blackmaw Hold
   tip Go back to your leveling guide's tab and play on. Come back here at about level 56, when it has you in Azshara.
   tip Optional: by our estimate this run takes about an hour longer than questing on. To leave it out, skip the steps up to the next stop.
   tip The route is in Azshara now, and the entrance is in the north of it.
+  task "I'm level 56 and my guide is in Azshara"
+
+step Level 56
   level 56
-  task "My leveling guide is in Azshara now"
 
 step Ekkal
   zone Azshara
@@ -910,8 +965,10 @@ step Ogtinc
 step Next: Moonglade
   tip Go back to your leveling guide's tab and play on. Come back here at about level 57, when it has you in Moonglade.
   tip If Zaetar's spirit in Maraudon gave you the seed.
+  task "I'm level 57 and my guide is in Moonglade"
+
+step Level 57
   level 57
-  task "My leveling guide is in Moonglade now"
 
 step Keeper Remulos
   zone Moonglade
@@ -923,8 +980,10 @@ step Keeper Remulos
 step Next: Un'Goro Crater
   tip Go back to your leveling guide's tab and play on. Come back here at about level 59, when it has you in Un'Goro Crater.
   tip When the route is back in Un'Goro.
+  task "I'm level 59 and my guide is in Un'Goro Crater"
+
+step Level 59
   level 59
-  task "My leveling guide is in Un'Goro Crater now"
 
 step Larion
   zone Un'Goro Crater
