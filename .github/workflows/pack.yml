@@ -34,14 +34,41 @@ jobs:
           npm link
           cargo build --release --locked --manifest-path rust/Cargo.toml -p forge
           rust/target/release/forge data build --no-web-xp --no-web-zones --questie "$RUNNER_TEMP/questiedb/QuestieDB"
+          # Inns and flight points (travel.json): without them the arrow has no place for getfp and sethome.
+          rust/target/release/forge data sources --only builders --forever-tables wago
+          rust/target/release/forge data travel --grid none --lua "$RUNNER_TEMP/TravelData.lua" --flight-lua "$RUNNER_TEMP/FlightPaths.lua"
           echo "$RUNNER_TEMP/polestar/rust/target/release" >> "$GITHUB_PATH"
       - name: Lint
         run: forge guide lint --format github
       - name: Playtest
         run: polestar playtest
       - name: Pack
-        if: startsWith(github.ref, 'refs/tags/v')
         run: forge release pack
+      - name: Check that every inn and flight point has a place
+        run: |
+          unzip -q -o dist/*.zip -d "$RUNNER_TEMP/built"
+          cat > "$RUNNER_TEMP/places.lua" <<'LUA'
+          local total, missing = 0, 0
+          local any = function() return true end
+          Polestar = setmetatable({ RegisterGuide = function(g)
+            for i, step in ipairs(g.steps) do
+              for _, goal in ipairs(step.goals) do
+                if goal.t == "getfp" or goal.t == "sethome" then
+                  total = total + 1
+                  if not (goal.map and goal.x and goal.y) then
+                    missing = missing + 1
+                    print(g.id .. " step " .. i .. ": " .. goal.t .. " " .. tostring(goal.location) .. " has no place")
+                  end
+                end
+              end
+            end
+            return true
+          end }, { __index = function() return any end })
+          assert(loadfile(arg[1]))("PolestarPack_ForeverTrails", {})
+          print(total .. " inns and flight points, " .. missing .. " without a place")
+          os.exit((total > 0 and missing == 0) and 0 or 1)
+          LUA
+          lua5.1 "$RUNNER_TEMP/places.lua" "$RUNNER_TEMP/built/PolestarPack_ForeverTrails/Guides.lua"
       - name: Keep the zip for the release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
