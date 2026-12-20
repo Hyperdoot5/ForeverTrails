@@ -3978,10 +3978,10 @@ step Mithera
   accept 93362
 
 step What They've Done to My Peonies
-  tip Flowers with teeth, in the overgrown garden. Roses and tulips.
+  tip Flowers with teeth, in the overgrown garden. Roses, tulips, and a lot of marigolds further north.
   kill 254566 quest 93362.1
   kill 254567 quest 93362.2
-  kill 254567 quest 93362.3
+  kill 254572 quest 93362.3
 
 step A Heart of Crystal
   tip The broken pylon guardians have the hearts.
@@ -7798,8 +7798,8 @@ step Tiala Whitemane
   accept 92833
 
 step Memory Mist
-  tip The guardian prowls among the cultists.
-  kill 249493 quest 96303.1
+  tip Use the Enchanted Branch on the wisps around Nordrassil, five in all.
+  use 273857 quest 96303.1
 
 step Ve'han's Fall
   when group 92833
