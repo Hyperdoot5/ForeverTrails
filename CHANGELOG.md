@@ -1,5 +1,24 @@
 # Change log
 
+## 0.3.0-beta2
+
+Corrections, checked against Polestar 0.5.1.
+
+- Kodo Roundup: tame the kodos and talk to them at Smeed's camp. The guide
+  said to kill them.
+- A Serving of Strength: feed the trainees, don't fight them.
+- See Ya, Scallywags!: the arrow now leads to the three ships.
+- Mana Mania: the guide now says how to call out the guardian.
+- Felflick in Mount Hyjal: the arrow leads to the cage.
+- Strange Pylons and Powering the Pylons: the arrow leads to every pylon, and
+  the steps say how to get the mana.
+- Clearer steps for All Along the Watchtowers, Of Lost Honor, Hand of Iruxos,
+  Book of the Ancients, The Black Shield, It Takes Guts, Krom'Grul, Barkskin
+  Breakout and the first campfire quest.
+
+These come from game data and player reports, not from playing the steps
+ourselves. Please report anything that still looks wrong.
+
 ## 0.3.0-beta1
 
 - The fun way and With friends now go to level 60, through the Riverglades to

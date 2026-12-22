@@ -110,6 +110,7 @@ step Ukor on the road
   accept 2161
 
 step Razor Hill
+  tip For the campfire quest, sit down (/sit) next to the fire until you get Boosted Rest.
   turnin 2161
   turnin 96652
   accept 96604

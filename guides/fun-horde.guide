@@ -1574,8 +1574,10 @@ step Takata Steelblade
   turnin 1434
 
 step Kodo Roundup
-  tip Find an old kodo, use the kombobulator and walk it to Smeed. One kodo at a time.
-  kill 4700 x5 quest 5561.1
+  tip Use the kombobulator on a kodo in the graveyard, but don't kill it. It follows you back.
+  tip Talk to it at Smeed's camp and it counts. Five kodos, one trip each.
+  goto 53.1,57.1 "The kodo graveyard" r 40
+  talk 4700 quest 5561.1 @60.6,61.6
 
 step Centaur Bounty and Carved Centaur Totems
   tip The Kolkar camps in the east. Not every centaur has both ears left.
@@ -1795,9 +1797,9 @@ step Loose Dirt
 
 step Theramore Spies and The Black Shield
   tip The spies sneak around Brackenwall itself. Watch for shapes between the trees.
-  tip Spiders, all around the south of the marsh. Expect around fifteen.
+  tip Darkfang spiders in the woods north of Brackenwall. Those further south are tougher. Expect around fifteen.
   kill 4834 x9 quest 1201.1
-  collect 5959 x6 quest 1322.1
+  collect 5959 x6 quest 1322.1 @40.9,18.71 era
 
 step Nazeer Bloodpike
   turnin 1201
@@ -2395,8 +2397,8 @@ step Krom'rosh and Gorg
   accept 94481
 
 step A Serving of Strength
-  tip A lesson for the trainees on the practice ground. They give up before they die.
-  kill 256749 x8 quest 94481.1
+  tip Lunch for the trainees on the practice ground. Use the stew on eight of them, no fighting.
+  use 265066 "Gorg's Hearty Stew" quest 94481.1 @59.23,39.35
 
 step Sleebo Fizzlespout
   turnin 96063
@@ -2723,13 +2725,15 @@ step Argo Brinewhistle and Wharfmaster Whizzbuzz
   accept 95123
 
 step It Takes Guts
-  tip Entrails come from the beasts here, and the mushrooms grow in the north-east.
+  tip Entrails come from the beasts here.
   collect 268632 x15 quest 95261.1
 
 step Na'zok
   turnin 95163
 
 step It Takes Guts
+  tip The mushrooms grow in Twilight Hollow, a cave you enter from the east.
+  goto 76.59,26.77 "The way into Twilight Hollow" r 15
   collect 268664 x8 quest 95261.2
 
 step A Blast Ye Scurvy Dogs!
@@ -2750,8 +2754,10 @@ step Argo Brinewhistle and Wharfmaster Whizzbuzz
   accept 95267
 
 step See Ya, Scallywags!
-  tip Three ships, three charges. Plant one on each.
-  complete 95165 @79.45,52.71
+  tip Three ships off the coast, three charges. Climb aboard and plant one on each.
+  use 268505 quest 95165.3 @90.9,39.5
+  use 268505 quest 95165.2 @90.6,29.5
+  use 268505 quest 95165.1 @88.4,25.8
 
 step Friz Frazzlespark
   turnin 95288
@@ -3165,14 +3171,16 @@ step Nataka Longhorn
   accept 5386
 
 step Hand of Iruxos
-  tip The demon spirit in the north has the box.
+  tip Use the pick on the red crystal in the biggest building of the fortress. The demon that comes out has the box.
+  use 14523 quest 5381.1 @54.95,26.66 era
   collect 13542 quest 5381.1
 
 step Azore Aldamort
   accept 6027
 
 step Book of the Ancients
-  tip Lord Kragaru is in the naga ruins on the northern coast.
+  tip Use the gem on the statue on the island off the north coast. Lord Kragaru rises, and he has the book.
+  use 15766 quest 6027.1 @28.24,6.67 era
   collect 15803 quest 6027.1
 
 step Azore Aldamort
@@ -3203,7 +3211,9 @@ step Shen'dralar Pylon
 
 step Strange Pylons
   tip Three pylons: to the west, to the east and at the temple.
-  complete 92914 @43.61,34.29
+  goto 43.61,34.29 "The western pylon" r 15
+  goto 73.01,23.64 "The eastern pylon" r 15
+  complete 92914 @47.6,76.66
 
 step Mordent Evenshade
   turnin 92914
@@ -3243,14 +3253,17 @@ step Mordent Evenshade
   accept 96018
 
 step Powering the Pylons
-  tip Charge both pylons with the sieve.
+  tip Pick up the sieve and keep it in your bags. It catches the mana for both pylons.
   collect 255662 quest 96018.1
 
 step Powering the Pylons
-  interact 577960 quest 96018.3
+  tip First walk through the blue sparks around the mana rifts until you have four crystals.
+  tip The pylon's guard is elite. Lure it away, you don't have to kill it.
+  use 271882 quest 96018.3 @73.62,23.07
 
 step Powering the Pylons
-  interact 577959 quest 96018.2
+  tip Four more crystals, then the same again here.
+  use 271882 quest 96018.2 @43.68,34.74
 
 step Mordent Evenshade
   turnin 96018
@@ -4839,7 +4852,8 @@ step Sha'ni Proudtusk
   accept 3822
 
 step Krom'Grul
-  tip Krom'Grul lives in one of the caves in the eastern rock.
+  tip Krom'Grul lives in the caves inside Dreadmaul Rock, not on top of it.
+  tip There is a way in on the north-east side and another on the south-west.
   collect 11058 quest 3822.1
 
 step Tablet of the Seven and Broodling Essence
@@ -5059,14 +5073,14 @@ step Scourge Cauldron
   accept 5232 object 177289
 
 step All Along the Watchtowers
-  tip Four towers around Andorhal. Throw the torch at the door and go.
-  kill 10904 quest 5098.3
+  tip Four towers around Andorhal. Stand in the doorway and use the torch, then go.
+  use 12815 quest 5098.3 @44.3,63.25 era
 
 step Chromie
   accept 4971
 
 step All Along the Watchtowers
-  kill 10905 quest 5098.4
+  use 12815 quest 5098.4 @46.62,71.05 era
 
 step Marlene Redpath
   turnin 5152
@@ -5083,10 +5097,10 @@ step The Wildlife Suffers Too
 step A Matter of Time and All Along the Watchtowers
   tip Use the device near the silos and the parasites come out.
   kill 10717 x15 quest 4971.1
-  kill 10903 quest 5098.2
+  use 12815 quest 5098.2 @42.33,66.24 era
 
 step All Along the Watchtowers
-  kill 10902 quest 5098.1
+  use 12815 quest 5098.1 @40.05,71.6 era
 
 step Chromie
   turnin 5153
@@ -5221,7 +5235,7 @@ step Carlin Redpath
   turnin 5210
 
 step Of Lost Honor
-  tip The symbol lies in the north of the eastern lands.
+  tip The symbol lies on the bottom of the lake by Northdale. Dive for it, and mind the trolls on the shore.
   collect 14625 quest 5845.1
 
 step Into Western Plaguelands
@@ -6140,6 +6154,8 @@ step Galvinquam Leafsyre
   accept 96991
 
 step Barkskin Matriarch
+  tip She is caged deep in Deadwood Den. The way in is at the north end of Malorne's Retreat.
+  goto 24.1,63.7 "The way into Deadwood Den" r 15
   accept 91698
 
 step Barkskin Breakout

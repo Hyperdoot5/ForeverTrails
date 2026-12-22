@@ -1692,7 +1692,8 @@ step Rackmore's Chest
   turnin 6161 object 177786
 
 step Book of the Ancients
-  tip The altar is on the island off the north coast. Lord Kragaru rises when you touch it.
+  tip Use the gem on the statue on the island off the north coast. Lord Kragaru rises, and he has the book.
+  use 15766 quest 6027.1 @28.24,6.67 era
   collect 15803 quest 6027.1
 
 step Azore Aldamort
@@ -1712,7 +1713,8 @@ step On to Hand of Iruxos
   goto 55,26.6 "Hand of Iruxos" r 40
 
 step Hand of Iruxos
-  tip The box stands in the Burning Blade's fortress. Its demon fights for it.
+  tip Use the pick on the red crystal in the biggest building of the fortress. The demon that comes out has the box.
+  use 14523 quest 5381.1 @54.95,26.66 era
   collect 13542 quest 5381.1
 
 step On to Shadowprey Village
@@ -1893,9 +1895,9 @@ step Loose Dirt
 
 step Theramore Spies and The Black Shield
   tip The spies sneak around Brackenwall itself. Watch for shapes between the trees.
-  tip Spiders, all around the south of the marsh. Expect around fifteen.
+  tip Darkfang spiders in the woods north of Brackenwall. Those further south are tougher. Expect around fifteen.
   kill 4834 x9 quest 1201.1
-  collect 5959 x6 quest 1322.1
+  collect 5959 x6 quest 1322.1 @40.9,18.71 era
 
 step Nazeer Bloodpike
   turnin 1201
@@ -2743,8 +2745,8 @@ step Krom'rosh and Gorg
   accept 94672
 
 step A Serving of Strength
-  tip A lesson for the trainees on the practice ground. They give up before they die.
-  kill 256749 x8 quest 94481.1
+  tip Lunch for the trainees on the practice ground. Use the stew on eight of them, no fighting.
+  use 265066 "Gorg's Hearty Stew" quest 94481.1 @59.23,39.35
 
 step Encroaching Twilight
   tip The Twilight cult camps in the west. Three kinds, one place.
@@ -3252,7 +3254,8 @@ step A Blast Ye Scurvy Dogs!
   collect 268346 x5 quest 95123.1
 
 step It Takes Guts
-  tip Entrails come from the beasts here, and the mushrooms grow in the north-east.
+  tip The mushrooms grow in Twilight Hollow, a cave you enter from the east. Beasts on the way have the entrails.
+  goto 76.59,26.77 "The way into Twilight Hollow" r 15
   collect 268664 x8 quest 95261.2
 
 step Na'zok
@@ -3452,8 +3455,10 @@ step Wharfmaster Whizzbuzz
   accept 95165
 
 step See Ya, Scallywags!
-  tip Three ships, three charges. Plant one on each.
-  complete 95165 @79.45,52.71
+  tip Three ships off the coast, three charges. Climb aboard and plant one on each.
+  use 268505 quest 95165.3 @90.9,39.5
+  use 268505 quest 95165.2 @90.6,29.5
+  use 268505 quest 95165.1 @88.4,25.8
 
 step Wharfmaster Whizzbuzz
   turnin 95124
@@ -3884,7 +3889,9 @@ step Shen'dralar Pylon
 
 step Strange Pylons
   tip Three pylons: to the west, to the east and at the temple.
-  complete 92914 @43.61,34.29
+  goto 43.61,34.29 "The western pylon" r 15
+  goto 73.01,23.64 "The eastern pylon" r 15
+  complete 92914 @47.6,76.66
 
 step Mordent Evenshade
   turnin 92914
@@ -3941,14 +3948,17 @@ step Mordent Evenshade
   accept 96018
 
 step Powering the Pylons
-  tip Charge both pylons with the sieve.
+  tip Pick up the sieve and keep it in your bags. It catches the mana for both pylons.
   collect 255662 quest 96018.1
 
 step Powering the Pylons
-  interact 577960 quest 96018.3
+  tip First walk through the blue sparks around the mana rifts until you have four crystals.
+  tip The pylon's guard is elite. Lure it away, you don't have to kill it.
+  use 271882 quest 96018.3 @73.62,23.07
 
 step Powering the Pylons
-  interact 577959 quest 96018.2
+  tip Four more crystals, then the same again here.
+  use 271882 quest 96018.2 @43.68,34.74
 
 step Mordent Evenshade
   turnin 96018
@@ -3999,8 +4009,10 @@ step Historian Biraxas
 
 step Mana Mania
   when group 99258
-  tip Nascent Pylon Protector is elite: grouping up is advised. A guardian that is still whole. They stand around the pylons.
-  kill 276401 quest 99258.1
+  tip Nascent Pylon Protector is elite: grouping up is advised.
+  tip Throw the crystal heart into a mana rift and the guardian comes out of it.
+  use 286648 quest 99258.1 @45.69,55.69
+  kill 276401 quest 99258.1 @45.69,55.69
 
 step Historian Biraxas
   when complete 99258
@@ -5943,7 +5955,8 @@ step Sha'ni Proudtusk
   accept 3822
 
 step Krom'Grul
-  tip Krom'Grul lives in one of the caves in the eastern rock.
+  tip Krom'Grul lives in the caves inside Dreadmaul Rock, not on top of it.
+  tip There is a way in on the north-east side and another on the south-west.
   collect 11058 quest 3822.1
 
 step Tablet of the Seven and Broodling Essence
@@ -6150,8 +6163,8 @@ step Shadow Priestess Vandis and Mickey Levine
   accept 5229
 
 step All Along the Watchtowers
-  tip Four towers around Andorhal. Throw the torch at the door and go.
-  kill 10902 quest 5098.1
+  tip Four towers around Andorhal. Stand in the doorway and use the torch, then go.
+  use 12815 quest 5098.1 @40.05,71.6 era
 
 step Marlene Redpath
   accept 5142
@@ -6270,9 +6283,10 @@ step Mulgris Deepriver
   turnin 4985
 
 step All Along the Watchtowers
-  kill 10904 quest 5098.3
-  kill 10903 quest 5098.2
-  kill 10905 quest 5098.4
+  tip The torch again, in the doorway of each tower.
+  use 12815 quest 5098.3 @44.3,63.25 era
+  use 12815 quest 5098.2 @42.33,66.24 era
+  use 12815 quest 5098.4 @46.62,71.05 era
 
 step Chromie
   turnin 5153
@@ -6378,7 +6392,7 @@ step Light's Hope Chapel flight master
   getfp "Light's Hope Chapel"
 
 step Of Lost Honor
-  tip The symbol lies in the north of the eastern lands.
+  tip The symbol lies on the bottom of the lake by Northdale. Dive for it, and mind the trolls on the shore.
   collect 14625 quest 5845.1
 
 step Carlin Redpath
@@ -7246,6 +7260,8 @@ step Galvinquam Leafsyre
   accept 96979
 
 step Barkskin Matriarch
+  tip She is caged deep in Deadwood Den. The way in is at the north end of Malorne's Retreat.
+  goto 24.1,63.7 "The way into Deadwood Den" r 15
   accept 91698
 
 step Barkskin Breakout
